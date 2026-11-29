@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:40:10.631482+00:00",
+  "generated_at": "2026-11-29T16:45:46.591571+00:00",
   "model": "climatebert/distilroberta-base-climate-sentiment",
   "sources": {
     "carbon_brief": "Carbon Brief",
@@ -19,406 +19,406 @@
     "google_news_climate": "Google News — Climate"
   },
   "aggregation": {
-    "window_date": "2026-11-28",
-    "avg_score": -0.1293,
-    "article_count": 41,
-    "min_score": -0.9567,
-    "max_score": 0.8688,
+    "window_date": "2026-11-29",
+    "avg_score": 0.0432,
+    "article_count": 43,
+    "min_score": -0.9335,
+    "max_score": 0.844,
     "label_counts": {
-      "risk": 14,
-      "neutral": 20,
-      "opportunity": 7
+      "opportunity": 11,
+      "risk": 9,
+      "neutral": 23
     }
   },
   "articles": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSXJLYXZiZEpQbjZWMFEwQ2FHbTJtVkZPSnhSWm9TOFVoc2RRblpBYk8xUTVXOGZQb1N6TU9uTXpZT3c3Y0R6ZEllZ1Q4VE9rb3JraHVPXzFnWmdNM19CMG1EckxYRHNIcjQ1Y3NzYkdDT0hFTXo4SmFEbFVkMWZpam5paGF5eWROcEd5UDdXdjhCZlg5ZGJWYjlCVXowY3BTVVJN?oc=5",
-      "source_id": "google_news_climate",
-      "title": "COP31 exposed the cracks in climate negotiation, not in cooperation - Eco-Business",
-      "published_at": "2026-11-28T16:12:00+00:00",
-      "sentiment_score": -0.5469,
-      "sentiment_label": "risk",
-      "probabilities": {
-        "opportunity": 0.032,
-        "neutral": 0.3892,
-        "risk": 0.5789
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkgwSTk0VW01UEZILWcwR21Qc0FlZFM1aWVMc3BoWlJocHlFTVJkcERsM1dPbHhSZWxkT3RIdExzb3I1UGlzSnl0MjhrYnBIUkl4bGk0RTFUemxXOFRKbElzNG5FbEFnZWZFcU5sZGpBNC03eDZCNjVyMFdoZmxpUkFvTGZVZXBEeWJzNDM1VWdKY0lzY2l2c0c3VjFvc0U?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis - The Guardian",
-      "published_at": "2026-11-28T16:02:00+00:00",
-      "sentiment_score": -0.3828,
-      "sentiment_label": "risk",
-      "probabilities": {
-        "opportunity": 0.1714,
-        "neutral": 0.2745,
-        "risk": 0.5542
-      }
-    },
-    {
-      "url": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
-      "source_id": "guardian_environment",
-      "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
-      "published_at": "2026-11-28T16:00:44+00:00",
-      "sentiment_score": -0.6251,
-      "sentiment_label": "risk",
-      "probabilities": {
-        "opportunity": 0.0879,
-        "neutral": 0.199,
-        "risk": 0.713
-      }
-    },
-    {
-      "url": "https://cleantechnica.com/2026/11/28/first-look-can-the-fanttik-cruise-v11-apex-keep-an-ev-and-rv-clean-on-the-road/",
+      "url": "https://cleantechnica.com/2026/11/29/first-look-can-the-fanttik-cafein-11-bring-real-espresso-to-off-grid-road-trips/",
       "source_id": "cleantechnica",
-      "title": "First Look: Can the Fanttik Cruise V11 APEX Keep an EV and RV Clean on the Road?",
-      "published_at": "2026-11-28T16:00:35+00:00",
-      "sentiment_score": 0.361,
+      "title": "First Look: Can the Fanttik CAFEIN 11 Bring Real Espresso to Off-Grid Road Trips?",
+      "published_at": "2026-11-29T16:22:20+00:00",
+      "sentiment_score": 0.8162,
       "sentiment_label": "opportunity",
       "probabilities": {
-        "opportunity": 0.4685,
-        "neutral": 0.424,
-        "risk": 0.1075
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUURaeEJZMXkzdFhkRTN1bmNJOVZ2cFlObTA0X2JmMjFvQlRJNk1nckY0ZXIyME9zSE9pS3B5Zno1akJqTy1iR0JJbzRwTlYwdDNUOTR2LUtHNjhpSDRIRmlOaFhBaHREbXlxN0FRYV9YcHNGNDdLalJXV3JvenFxZlc5WURHS3lRRXc4QjFHMkhTOS1EaXltVU92OUE?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Food Insecurity and Extreme Weather Linked to Climate Science Suspicion - Bioengineer.org",
-      "published_at": "2026-11-28T15:53:34+00:00",
-      "sentiment_score": -0.9567,
-      "sentiment_label": "risk",
-      "probabilities": {
-        "opportunity": 0.0065,
-        "neutral": 0.0303,
-        "risk": 0.9632
-      }
-    },
-    {
-      "url": "https://cleantechnica.com/2026/11/28/first-look-why-the-fanttik-x9-ultra-is-staying-in-my-evs-frunk-this-winter/",
-      "source_id": "cleantechnica",
-      "title": "First Look: Why the Fanttik X9 Ultra Is Staying in My EV’s Frunk This Winter",
-      "published_at": "2026-11-28T15:37:52+00:00",
-      "sentiment_score": 0.8507,
-      "sentiment_label": "opportunity",
-      "probabilities": {
-        "opportunity": 0.8662,
-        "neutral": 0.1184,
+        "opportunity": 0.8317,
+        "neutral": 0.1528,
         "risk": 0.0155
       }
     },
     {
-      "url": "https://cleantechnica.com/2026/11/28/europe-industrial-inputs-hydrogen-strategy/",
-      "source_id": "cleantechnica",
-      "title": "Europe’s Industrial Future Does Not Depend on Making Every Ton of Hydrogen",
-      "published_at": "2026-11-28T15:28:07+00:00",
-      "sentiment_score": 0.536,
-      "sentiment_label": "opportunity",
-      "probabilities": {
-        "opportunity": 0.5519,
-        "neutral": 0.4322,
-        "risk": 0.0159
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mOWZUUW5FeXBHZDlKQl9tZUFWdFZveExOSThqRVduWmZ1SHV6SnRsN2FmbzJtUGI3ZWRDMi1xQTBNQWNpMHdNcjhPZVpkLXRjWlRHMEJIS1VQMzFaQ2I0ZnpLSkF6UnBOblVScnlkTnM1T2NTeEZVUWstSVBsdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcXNOQWt1cUZqOU1YLTN2dkRjLWdCNVkybnlReHVIa2R5T3J5WEJCQVpua25WRDBRY3BSLXBNN3Nkdkw3NnEzSlhvTUk0aWFURkZzQ1Q2ZWUzeGRfcFlsaGw3RHI3V3ZCTHpTVmtTUVp1d3QtYmNONEk2cFl2UmNQMU9MYU1CYUtm?oc=5",
       "source_id": "google_news_climate",
-      "title": "‘Grand Theft Auto VI’ Used To Study Climate - Yahoo",
-      "published_at": "2026-11-28T14:53:00+00:00",
-      "sentiment_score": -0.0112,
+      "title": "Why climate adaptation plans do not automatically become action - The Watchers - Watching the world evolve and transform",
+      "published_at": "2026-11-29T16:16:00+00:00",
+      "sentiment_score": 0.0694,
       "sentiment_label": "neutral",
       "probabilities": {
-        "opportunity": 0.1206,
-        "neutral": 0.7476,
-        "risk": 0.1318
+        "opportunity": 0.114,
+        "neutral": 0.8414,
+        "risk": 0.0446
       }
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONTNBemI0a2FvdWlhcVFLbzVpaXBEOUNneU1KcksxODMwWVRaRzJPZ3RnUG5vWVRXdTJKMWtuaXZpcEpHWjNhSS1reTFaM21ra08yMmZHZ2FNbG50UzNDeEVSeWhScXoxU3Z5Z25JbmRFS0N3WW1MY1dnMEhUTFFyaWtMSWRURzdfakRWTG53anZnaVBjeTBud0w3NWo4a3pTR1plN05YUldrci1fSFQw0gG0AUFVX3lxTE5BMjhfX3JoMU1feExBcDBlcmlGbjZwWmliQmhyYlJCM3pOc0dIWF94ME5yTXc4bjc5QUN1bFBWbkNSdlNlUllzZ2FzZHFKTnZ5Qm11ZTVqbUdlZUxpSkdTT0syV0lva2s4V1MwQVh6VVphazZtZHZMZ3ZncGJGOVRwUFM5UXEtSHVzSmJ3V0N3b2I4MTF4S2FneHdHaVUydE9nTHd5RG9Qak1VQ2x6bnpfbllOaQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOT3ZxZ1pOUDd5empfTjhPV0lSVWNRRlVoYjRfSnZqZ2g1SmdVRmc3Z181a3A1UmtXN05JTm5ySktWZ3JtRXNtMlMxeFRSQ2EzVkFBRGlVWHdhV2tjNENpZU85QWU3SUViam9FZkwxcWxWZWdiMGlORk1rcmZEWFdIWWdOT2V1SWx0UXprd2E5Tm5GYmJFVVZzQjM4dzhWQnF4Z1Qyb21QclNkT2FpN0tuTnlRX3Q1VE1WdXBNSFhqNnY?oc=5",
       "source_id": "google_news_climate",
-      "title": "New college rankings factor in Israel-Hamas war fallout and ideological climate on campuses - Fox News",
-      "published_at": "2026-11-28T14:30:24+00:00",
-      "sentiment_score": -0.4648,
+      "title": "Compensating Trough/Ridge/Trough Pattern Cools Europe - Climate Impact Company",
+      "published_at": "2026-11-29T16:07:53+00:00",
+      "sentiment_score": 0.1005,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.1802,
+        "neutral": 0.7401,
+        "risk": 0.0797
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcUdhaWgyOUFEc2pKTmFtMkpMM0lSVHdIVjNiX0VEVndnMDJlRHI5dWdkUTJXdHdpVDdRU1Rlbjc2TlRLUVFJZG1xZ1pXUGpCUkx2WWlDYW1QcXJTeUxhYk9FblhyV0QzUVJXQWhkNlNtZk0wRnI3Nk5BaEs3ZEkyMDN4RTRKRnJNdExmelBBZUZXbmhpYjd3X0FiWHphVHFXdnFhMDZn?oc=5",
+      "source_id": "google_news_climate",
+      "title": "How did Cop31 go so wrong? Fossil fuels and global north ‘hypocrisy’ are just the start of it - The Guardian",
+      "published_at": "2026-11-29T15:38:00+00:00",
+      "sentiment_score": -0.2593,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.0773,
+        "neutral": 0.5861,
+        "risk": 0.3366
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVG1jVVNkRnc2clh3VFpxOTNiVkhpeS1PM2dNNnpGNk5kVUpiLTF4TWhqN3dlM0RFclpGb0hVN0VGVEMzU3VUeFhKbFQyaTdwclVCbEJxVTlmeTVnXzNTXzNMUjBkd2lWWklZOFA3UGg0djFBamVyaHU5RmdQdVZ6WnFwU1U?oc=5",
+      "source_id": "google_news_climate",
+      "title": "School politics class: COP31 climate talks fail after stand-off over fossil fuels - Financial Times",
+      "published_at": "2026-11-29T15:33:38+00:00",
+      "sentiment_score": -0.3335,
       "sentiment_label": "risk",
       "probabilities": {
-        "opportunity": 0.1087,
-        "neutral": 0.3178,
-        "risk": 0.5735
+        "opportunity": 0.1377,
+        "neutral": 0.3911,
+        "risk": 0.4712
       }
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xNUJhYzYyRlMzZ0I5LU5wY3JEYkd3YjhCTXlUMS1hcjQxbEdlUVBmSi1maWppMGM2d2VfaTg0RDc3ZTZqcWppbzNvUVZta2FKTFByc1BUV2ZKN0g5RnF5QmlqM0pxb1JPM25BVjhmUXJfVno0U2c?oc=5",
-      "source_id": "google_news_climate",
-      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language - NPR",
-      "published_at": "2026-11-28T14:28:45+00:00",
-      "sentiment_score": -0.2754,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.0816,
-        "neutral": 0.5614,
-        "risk": 0.357
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNX053WUlqd2g0WmtibTJKM3pFSlNvb1M1ZDlDOThLc2puX2pHdElNd2FxcFhTWjZmSmJhWWhta0tIVDV0bTRwbEZPek5TTl9OQmc4WllaOFJXOXJ6c1AxVEJxOWdPOGNMMWI0WGZpRFpITmR0Wk9JdkVoUDVHaGx3SGxNMGNUcnlyR3k4S0I0aEpyQWEyeTlnekxRWkQ5UlB6UU5HTQ?oc=5",
-      "source_id": "google_news_climate",
-      "title": "COP31 climate talks fail to reach an agreement on fossil fuel language - WUFT",
-      "published_at": "2026-11-28T14:28:00+00:00",
-      "sentiment_score": -0.2982,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.0699,
-        "neutral": 0.562,
-        "risk": 0.3681
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBwcG1HZUdUWG50Y2ZTZERCVG9TM0JZdC04OUJQc2FyZTBYQWFNSVZpWDdRVW0wdnZnc2tqZGN1UHRnZWM5NzVOWXM1QXBhb25YRk91NHI0em9Ec2xZMEhLNTFWQU9LbTktUnQ4Ukl1dk5OSWFKLWg0UElzcw?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Mount Desert's Future Plan Tackles Housing, Growth, Climate Resilience, and More. - Bar Harbor Story | Carrie Jones | Substack",
-      "published_at": "2026-11-28T14:22:21+00:00",
-      "sentiment_score": 0.3985,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.4494,
-        "neutral": 0.4997,
-        "risk": 0.0509
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRGVHQzg3WlFEUmFNbUpLRDJqM05neWxNeWE1d3hqeTVOZllrcnczU3NlRG1zZzhjZnJlVGJfOEVMUzNFY05iQTFWbzk1TGE4aU5nU2hoME9UUFdqRTVKa1NqaEg0Zjh2bUFVdDJackRjY25sTXhJNFpicWg3Z3ZNaE1vMTd3U1lfSEJkU0E4ZkRrQUVGd2h5N084VnBUSW8?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Amid climate of scrutiny, this Tampa Muslim school is thriving - Tampa Bay Times",
-      "published_at": "2026-11-28T14:15:04+00:00",
-      "sentiment_score": 0.1127,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.2682,
-        "neutral": 0.5763,
-        "risk": 0.1555
-      }
-    },
-    {
-      "url": "https://grist.org/wildfires/8-years-after-a-deadly-wildfire-young-families-are-returning-to-this-california-school-district/",
-      "source_id": "grist",
-      "title": "8 years after a deadly wildfire, young families are returning to this California school district",
-      "published_at": "2026-11-28T14:00:00+00:00",
-      "sentiment_score": 0.2796,
-      "sentiment_label": "opportunity",
-      "probabilities": {
-        "opportunity": 0.4583,
-        "neutral": 0.363,
-        "risk": 0.1787
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMHNzYlZyY0Fyckk0OG10bzY2cVRZeEd6SDMwTDlVNGhPM1JhdHhZd01GOGg5cUhrdW5uaHN6Z0xiUHQtRFdndXh4blVTN0VLN1hfZ3JiSUR1LV9ZZFBGeU9pa2FPdTI3X2RoWG1mbm1SWTdQNHNYT052ZTR1Zzl6V3pzTDJ1RVJiMXQ0ckN4ai1mODZrWk40dHFhMVcwUFoxRlM4aVFHLUtLZnRnd0dKbE13?oc=5",
-      "source_id": "google_news_climate",
-      "title": "UK-South Africa Science and Climate Partnership - CASRAI",
-      "published_at": "2026-11-28T13:23:11+00:00",
-      "sentiment_score": 0.1792,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.2699,
-        "neutral": 0.6394,
-        "risk": 0.0907
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQaEVzSjgydFc3WTlGN0VyVnlzYWV4VXFESVJGZHVEZkVBdl94TE5HQjFKemlhcFVTOFU4RHlER2pQVEE3TGVNeFdxcG11MDJMVkR2Q002VlRCbFZhbEhhUkEwMlBtbVZpU2VKUksyZXg1Q09jdGJtQnN0Q1RtRmZOU3pjMUJyYWpwblpxeVlfNnZlYWI2RlZuZjVSNnRycndzR3pnTlZfYTlUSTF1blVBekFxckw5MjhXaHpuYmNYenJfUlVwR2R5ZnR1UnlmTWUtQkNHUTQwY0R0U0tmdEZYalNIYUo3VnFUOGZHVjQxTlVCOWhnWVRzOEo3cGtNOThX?oc=5",
-      "source_id": "google_news_climate",
-      "title": "From Play to Climate Action: SDG Hero Brings Youth Creativity to COP31 - WBOC TV",
-      "published_at": "2026-11-28T13:05:03+00:00",
-      "sentiment_score": 0.8688,
-      "sentiment_label": "opportunity",
-      "probabilities": {
-        "opportunity": 0.8785,
-        "neutral": 0.1117,
-        "risk": 0.0097
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NUUdheThFbE9kQmJKakxpVHljSXNYMi1zWVBHN1lfUUw2NG96YUJpT1FmRGN4Q2hZQnI2M1I2WDNHTzhTNllnWk5ieDFZOW1YODZzYkV0NFRPM2FOTk9QbVpuSlN6WWE5ek12Tw?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Opinion | If the EU Wants to Lead on Climate, It Must Fund a Global Just Transition - Common Dreams",
-      "published_at": "2026-11-28T12:46:41+00:00",
-      "sentiment_score": 0.435,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.4631,
-        "neutral": 0.5088,
-        "risk": 0.0281
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOGI5YWg5TnJTY3BqVGl6azVScEJpSTZDOHgwN3NOOUtPNDJyVzVzX0NmcTB4eFhaeWZIbFA2NFRvT0ZnLWM5eEVucW42TUhjdll2OFJEek5Rb2tsOC1LejN0MHp6bFZic0txd3Q0S0RvdC1XajVPa1I2aTRMSVU1dENkRGVtLWdyZ1g5NUstdXkyeUt3ZlBEZHc4eHIyZGhhb0pvaGduUVdhNGhlTXQtMjJTSQ?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Climate change is throwing off the timing of fall bird migrations - NPR",
-      "published_at": "2026-11-28T12:39:38+00:00",
-      "sentiment_score": -0.7391,
-      "sentiment_label": "risk",
-      "probabilities": {
-        "opportunity": 0.0403,
-        "neutral": 0.1802,
-        "risk": 0.7794
-      }
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/nov/28/california-panther-beach-danger",
+      "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
       "source_id": "guardian_environment",
-      "title": "The picture-perfect California beach where visitors keep dying",
-      "published_at": "2026-11-28T12:00:40+00:00",
-      "sentiment_score": -0.3002,
-      "sentiment_label": "risk",
-      "probabilities": {
-        "opportunity": 0.1922,
-        "neutral": 0.3155,
-        "risk": 0.4924
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXliNzYybDFqLUJUSjBvbWc0eDJMYzJ3WTZPb3dZZVR5U2lTRFA0Zl9FdEpGaUNMOGxFbWl3MG80eVcxUUZJVklNMUFzZ3MwZ3RxaFNvS0tOTkdLVk5lNlFRbmY2RlYxN2RZTWh4NmR1WmtZcGVMZUs5bmdsb0JPckNDcFJWVlhMYzhVUWZaV04zOU9iOHc?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Shipping Climate Talks Face Pressure as IMO Committee Meets - Global Trade Magazine",
-      "published_at": "2026-11-28T11:52:47+00:00",
-      "sentiment_score": -0.2214,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.0508,
-        "neutral": 0.677,
-        "risk": 0.2722
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObzNwTF9xZEw1b0VsNm9wOFd5a3o0QmxoOU12NzlMZjU1RzhiUFRWVS1QSGtTUm1JaXhKWm9reXBjYzdScVV2ZmJDcnFFRnhHUi1KaGF2QXNHNzJkQ094WUwyYlBSLTNWdEIydWhiaERXTHh4cWM5cHdMaDVVb09ucTFKOVZqdjZPa1BHYnhSdDdzY3ZMMDR6ZHhvX2VCbWxCOUNJWDRJdXVoZw?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Cobb climate summary & weather forecast for Saturday, November 28, 2026 - Cobb Courier",
-      "published_at": "2026-11-28T11:41:07+00:00",
-      "sentiment_score": -0.1192,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.1792,
-        "neutral": 0.5224,
-        "risk": 0.2984
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQmZCYUZmZ0NLa0tpYzdKMUozZzJoUXV6QVpGN045dk9BZzIyMUhlMnpCSTVRdi1IbTljQXoyMXFwaE1ETmNPbTJEcVhLSlJvNEx5ZUpQUFVZeF9ybHVkaFdHQmV1c21faDVLYTAxOTZhRHN6RlA5SDJEWFBjcmRDYW4xZE9Xdlh2aFpaTlp4a191RXBMS090WXNTaTM1LUppUHltdVBkNzhoT0NOTUE?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Advanced Seed Priming Modalities Boost Climate Resilience Across Cereals and Legumes - Bioengineer.org",
-      "published_at": "2026-11-28T11:13:23+00:00",
-      "sentiment_score": 0.8119,
+      "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+      "published_at": "2026-11-29T15:00:12+00:00",
+      "sentiment_score": 0.792,
       "sentiment_label": "opportunity",
       "probabilities": {
-        "opportunity": 0.8385,
-        "neutral": 0.1349,
-        "risk": 0.0266
+        "opportunity": 0.8122,
+        "neutral": 0.1676,
+        "risk": 0.0202
       }
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMGtkeHplN1loengtQlRtZW9TVTJjNUhKTm81Tm1fSlViUlRaUXg4aU55RnFQMVczc3FVeGc1eEE0eWRWVnN5Z1BMRXNlS0s0bE1KMXZzN2dieG5PMjRmQVp4TS1FeDlBU1NFaExxSnhaQkFyRGozODBWRG50OHJYSlZOcTU2WkE?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Global analysis finds glacial lakes amplify ice loss while climate and glacier geometry remain dominant - The Watchers - Watching the world evolve and transform",
-      "published_at": "2026-11-28T10:41:00+00:00",
-      "sentiment_score": -0.3545,
+      "url": "https://cleantechnica.com/2026/11/29/resato-hydrogen-refuelling-stations-closure-risk/",
+      "source_id": "cleantechnica",
+      "title": "Resato Had 35% of Europe’s Hydrogen Fuelling Market. Now Its Stations Face Closure Risk.",
+      "published_at": "2026-11-29T14:58:06+00:00",
+      "sentiment_score": 0.0387,
       "sentiment_label": "neutral",
       "probabilities": {
-        "opportunity": 0.054,
-        "neutral": 0.5375,
-        "risk": 0.4085
+        "opportunity": 0.299,
+        "neutral": 0.4407,
+        "risk": 0.2603
       }
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeGRDRm1yM3lWNnFfcnFvZ1NoZXFicHR1aUtUS2JqX1dua3V5QW9yVVdVLS1BckNfWnAxblAwVEZfaS1qTDZmTDNOOWZlMFRHSENBZFdZWXlmUnNCbHpvZkZBRkNxcEtSa2pwUnhIZkdVbm9zUzBMRzQxY3hiNnRaQlFsd0k2Wm1UVnpGV0tuZHF4UXYyTFo5eGFWTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdmpLbkNmaTZISE5PeFBTRmh3YTVKblpsdjlOanViakpVQmJhZGFDcTBGdDlrckt4b1E1NnVmOEhYb1JRLTc0c1hNbUVTdHl3azE4VFhldnZ5MFNMVHRtdFozUTVPZkJVUG45Q0dBeUZoQlZ6VHB4U2pyQ2lmdkd3ZEUxclNCTTNSeV9rcWRQR2k4cTlhdFU4?oc=5",
       "source_id": "google_news_climate",
-      "title": "EU Climate Policy Report: Emissions Continue to Decline - Hungarian Conservative",
-      "published_at": "2026-11-28T10:36:47+00:00",
-      "sentiment_score": -0.1616,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.0384,
-        "neutral": 0.7615,
-        "risk": 0.2
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR0pTVHlnX1hhZXNsUktjTVh0aE1CRldNbGdjeU9uNXU3dXhMdlZzd3FCUTFEdjdVaXZCTUpoVHVnYk1TaUE1NGYxS3BJYVVzbmlBbzBidTlMcmdxV2xOWVBaSEJydXpLRlBkZkJ2YXRMU0wwcmwzTlFfcHp2MmZBenlLSTZMT2hfeVhn?oc=5",
-      "source_id": "google_news_climate",
-      "title": "California Cities Are Adding Extra Insurance Against El Niño - The New York Times",
-      "published_at": "2026-11-28T10:01:53+00:00",
-      "sentiment_score": -0.6727,
+      "title": "Ancient El Niños left a trail of devastation and human sacrifice - USA Today",
+      "published_at": "2026-11-29T14:27:00+00:00",
+      "sentiment_score": -0.1042,
       "sentiment_label": "risk",
       "probabilities": {
-        "opportunity": 0.0779,
-        "neutral": 0.1715,
-        "risk": 0.7506
+        "opportunity": 0.2898,
+        "neutral": 0.3162,
+        "risk": 0.394
       }
     },
     {
-      "url": "https://insideclimatenews.org/news/28112026/kauai-honeycreepers-mosquito-risk/",
-      "source_id": "inside_climate_news",
-      "title": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests",
-      "published_at": "2026-11-28T10:00:00+00:00",
-      "sentiment_score": -0.0215,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.2702,
-        "neutral": 0.4381,
-        "risk": 0.2917
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNlIzS1dlcFM4aXFvMWYzNjUzWXNIdFdhdS1CMFlHZ1ZqLWhTWlJnUjJLYVoxQWlSUU9YR0Y4Q3ZvZG90UDNsRnk5a29BMGdUVE1RbWpnZG50UFpTTWI1T3N6My04a1FmeFV5YngyM20taV93QnVBUUNBOHhVZ05DcnpOSWI?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Some Hawaiian Birds Face Extinction as Mosquitoes Spread Avian Malaria to Higher Forests - Inside Climate News",
-      "published_at": "2026-11-28T10:00:00+00:00",
-      "sentiment_score": -0.8536,
+      "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+      "source_id": "guardian_environment",
+      "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+      "published_at": "2026-11-29T14:00:13+00:00",
+      "sentiment_score": -0.8681,
       "sentiment_label": "risk",
       "probabilities": {
-        "opportunity": 0.0217,
-        "neutral": 0.1031,
-        "risk": 0.8753
+        "opportunity": 0.0232,
+        "neutral": 0.0855,
+        "risk": 0.8913
       }
     },
     {
-      "url": "https://insideclimatenews.org/news/28112026/kelp-forest-climate-hero/",
-      "source_id": "inside_climate_news",
-      "title": "The Climate Hero Hiding Beneath the Ocean’s Surface",
-      "published_at": "2026-11-28T09:55:00+00:00",
-      "sentiment_score": -0.0796,
+      "url": "https://grist.org/energy/how-the-bipartisan-permitting-bill-could-drive-up-natural-gas-exports/",
+      "source_id": "grist",
+      "title": "How the bipartisan permitting bill could drive up natural gas exports",
+      "published_at": "2026-11-29T14:00:00+00:00",
+      "sentiment_score": 0.0889,
       "sentiment_label": "neutral",
       "probabilities": {
-        "opportunity": 0.1632,
-        "neutral": 0.594,
-        "risk": 0.2428
+        "opportunity": 0.3258,
+        "neutral": 0.4372,
+        "risk": 0.2369
       }
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pdWFsTTVFVzBsM3dhSVZQaUNzMWNId0JFa2djOHRWQXhmdF9JMTRZcUJIQzA3aXZidFRleTZKRnRrMGt0SVdXd3UxYnJrcmFFT3Q5OElfQ0ZUUzQ4YTJSaVVqZThyb1ZLNDZOaGVPczliNDRWbFBKRQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGoxVl81Nk9wd3p2R3BzLWFrWndSX2VqU0R4UnlPRG02NXIyNEZyOERDRTl0QUswLXRZTF9WTmdlT1dJMDRuNG1qNXFROW1wSTFMLXdjRUlBb3lJalBPNGNTSUdRT1pyRlR4RTlveE1mbDVSRElBejYtTEZMSkVSemtZRUt1bWpKRHlZdGxZQUhVaGg4TXI3aWd3?oc=5",
       "source_id": "google_news_climate",
-      "title": "The Climate Hero Hiding Beneath the Ocean’s Surface - Inside Climate News",
-      "published_at": "2026-11-28T09:55:00+00:00",
-      "sentiment_score": 0.3384,
-      "sentiment_label": "neutral",
+      "title": "Climate AI in 2027: Buyers Will Demand Proof of Net Environmental Benefit - Unite.AI",
+      "published_at": "2026-11-29T14:00:00+00:00",
+      "sentiment_score": 0.8084,
+      "sentiment_label": "opportunity",
       "probabilities": {
-        "opportunity": 0.3709,
-        "neutral": 0.5966,
-        "risk": 0.0325
+        "opportunity": 0.8314,
+        "neutral": 0.1456,
+        "risk": 0.023
       }
     },
     {
-      "url": "https://news.mongabay.com/2026/11/will-my-glacier-go-extinct-interview-with-lander-van-tricht/",
-      "source_id": "mongabay",
-      "title": "Will my glacier go extinct? Interview with Lander Van Tricht",
-      "published_at": "2026-11-28T08:10:22+00:00",
-      "sentiment_score": -0.1587,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUt5N25yR1hzTWk2ZFF0NXRrcUw0QUZsV21tbXZHWjNIeFlyS1ZEQXVRZzJhcElZMnRYNGpnWlgzak94Tm01MXVDeTZmY1RoRGVqSkhXa1JSUlFIY3dRVGN3aVRQZFo4V0UtUlJHWnd2VkdVaHh1bWtkZ2ZXMGFYbks3S0ZrdVpQMVdwMnBRbHVGTkZZLXpfU0FBb2VDZktISk1ka01Qd1Q1VmE3a2FKeWNmdnc?oc=5",
+      "source_id": "google_news_climate",
+      "title": "112726_seal_1600 - Yale Climate Connections",
+      "published_at": "2026-11-29T13:30:48+00:00",
+      "sentiment_score": 0.2921,
       "sentiment_label": "neutral",
       "probabilities": {
-        "opportunity": 0.17,
-        "neutral": 0.5013,
-        "risk": 0.3287
+        "opportunity": 0.4074,
+        "neutral": 0.4773,
+        "risk": 0.1153
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NVUtXTkpsV01JS0pGa0UySUhEeVBqbG91YjFOMUVqR0NQQngzdUFVeG9xcl9GVjQ4d2FNdHpkc2Z1OE1HS3BYbVpSUDZzaGRJQ05vXzNNN3JGMEhKUGtDYk1WNGhHQWhyLVkxUlNaTHM?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Opinion | Insurers Are Backing Climate Pollution and Leaving Americans Holding the Bag - Common Dreams",
+      "published_at": "2026-11-29T13:24:46+00:00",
+      "sentiment_score": -0.046,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.1141,
+        "neutral": 0.7258,
+        "risk": 0.1601
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaG85ZXNEZGlDeVdGOVNscTBKY3hiemRfamR1TW1xSHlkdFlaa0h1ZWp1dC1lZ0dBblEzYWlnOHpBenA2UjY3UkRQX2hlRlZfTnJoX1Z6YmpxRUJpUWVoQWg3Q19oVkY4ZVkwa0xKdmhUSUkyS0JhT2lhMjNYMlVIWTNiWnQ0RGlxMkp3SGdHbjRES2E0UlpmUWlsNnFHcWhvV3NkeDhxWQ?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Greenpeace welcome PM to Merseyside derby with giant climate warning - Greenpeace UK",
+      "published_at": "2026-11-29T13:16:56+00:00",
+      "sentiment_score": 0.0079,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.2453,
+        "neutral": 0.5173,
+        "risk": 0.2374
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXY2U3lRb0FkVHJpazlvVzlfaDBzNFBUelFlV0pld2RHRWRLcDRMSkQyeEhxUnhkUEpJNXlwU3RzNWxxQmVKRmhfMTRJMzhjeW9vSjJvTDIyQklVUXhjT1Jjd0wwS2lURXNZbGNLSTJsUVl3ZjZ2RVlJazNETzQ0SHVhcVg2ZkhtWkY3Tk1uSndVN0NfTVcxMGF6eUk3YS1wWmVIR2F1aEs?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Storyline Attribution Study Quantifies Climate Drivers of 2025 Mediterranean Fire Weather - CASRAI",
+      "published_at": "2026-11-29T13:08:15+00:00",
+      "sentiment_score": -0.5776,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.0308,
+        "neutral": 0.3608,
+        "risk": 0.6084
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZG5NbGdKS0JQdU1pc3NvT1dITjVpY3VNNWdFbW5GNmhlS3FjM3hWLWhDLUU2clJKeFVJUHJGTzRacVNKSjNCMFVMWTk4NVpXLS1feVJmVmdIYXlOVTkxb1ptckpJQWlLSWwzYlJER0lSeGVLVVNrbGIya3d2R1ptVUNyU19nb2pON1E?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Climate Clash (White Variant) Framed (2024) by Shepard Fairey - For Sale - Artsy",
+      "published_at": "2026-11-29T12:56:53+00:00",
+      "sentiment_score": 0.3365,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.4521,
+        "neutral": 0.4323,
+        "risk": 0.1156
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2VacFNmUTU5Vnd1aS1WWlVXbEJkb3pKRDFIS3FZOVNtd0lySTI2RXU5WUZKWENUai1XRXRkWUJGOHZCcWh1TjJ3Sko5d1UwaTBjS3NoZ1pSTVlqSkhVR3N4WE96bnhqd0UxOWJtcFdZOVNlSlEtOVhmSm9rYkFQZnJsMHRfa1ZLZ1RONUJYSnhxREJBSVA4YWJieFVMcGlMUEVGVVkxSHBLRkNBRmdUcNIBsAFBVV95cUxNd2VacFNmUTU5Vnd1aS1WWlVXbEJkb3pKRDFIS3FZOVNtd0lySTI2RXU5WUZKWENUai1XRXRkWUJGOHZCcWh1TjJ3Sko5d1UwaTBjS3NoZ1pSTVlqSkhVR3N4WE96bnhqd0UxOWJtcFdZOVNlSlEtOVhmSm9rYkFQZnJsMHRfa1ZLZ1RONUJYSnhxREJBSVA4YWJieFVMcGlMUEVGVVkxSHBLRkNBRmdUcA?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Machine learning model predicts optimal barley haplotypes for future climates | Newswise - Newswise",
+      "published_at": "2026-11-29T12:55:00+00:00",
+      "sentiment_score": 0.5017,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.5714,
+        "neutral": 0.3589,
+        "risk": 0.0697
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd1dWTmVCNHJpaTdFY05jSGJxLWlJcm9za2pURmFTZzQxZlF1aTRlOFdrTDNhVTBxOFBsOEJlRUJBdnNUb3lvd1RjLU84cmhLY1F1N25YckVGNUczSHFiUmRCMnd5RFFiX2lVLUo3RWg5VG05N0VXMkRUUU5Sb1MtZUlrM0J4b2h0SFZSZ0FfeDFaUmQxSVFtR01fYXNsRjc0SGNGcjBnTQ?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Cobb climate summary & weather forecast for Sunday, November 29, 2026 - Cobb Courier",
+      "published_at": "2026-11-29T12:31:24+00:00",
+      "sentiment_score": -0.1091,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.1862,
+        "neutral": 0.5186,
+        "risk": 0.2953
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNHZ1VHI4b2lOUlNNSTlQcjI2cnFxdUJYTWt1SEEtWGJhVm92ZnNzdkI3ZjJ0YkVOSFdzTERXOTdsRTVsNDJpQ2pPWEZDVmpSbElqb3BZbERuWUREcDVFbU5ndlJvMmxNV2IyZkdIVVZ1M0pRQWpDV3VZUWtWZlRvVlRxU0pJME1hNDR2WXZJaXd4R2VXaFFlZUowUDkzMFZ5bjVQaG5B?oc=5",
+      "source_id": "google_news_climate",
+      "title": "COP31 Failed. Cambodia Cannot Afford to Wait for Another Climate Summit - Cambodianess",
+      "published_at": "2026-11-29T12:15:21+00:00",
+      "sentiment_score": -0.2567,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.1085,
+        "neutral": 0.5263,
+        "risk": 0.3652
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYm1IYW9pTjd0aTRQUVpJWlZobzBuTW1yRWFscE5yRWMxcmtMbGVBUjZPTmhNRjRGTWhZbEpLM2d0UnF3TTBzMGRDQkJJTWlYUFQzY29YZzNiVlVWS1pVSHQ2SW9DcFN6YzZGcmNlM2xoV19kSW5DYzBlZHpLTl9YSk10TmJnbmFJX2c?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Don Wooten: ‘And another thing ...’ COP31 failure raises climate concerns - The Quad-City Times",
+      "published_at": "2026-11-29T12:00:00+00:00",
+      "sentiment_score": -0.7039,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.0218,
+        "neutral": 0.2526,
+        "risk": 0.7257
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNW0tU0xibkVoeDRaSFVPcTFYODlJdFp6X3Zkb1QtSnRMMUZqNC1uVmU5VXBlVEVpcldtZklSSUwySzhhaERMT29iNzNlUEhYYTYxQVNhVHV5Y096WFkyeFIwYnRuRWpQcEgwYUJzWG5iY3lORHZDYUFVdFR3ODN1UXpqQ09TMDNZb2hubjFObHlYZERkRmt4MFFtU05JU2lmcmluU2d0VVdPNnFBRmRFQlBsX2RFM2laTlc4?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Vermont Climate Assessment details flood risks as researchers seek to help towns adapt - VTDigger",
+      "published_at": "2026-11-29T11:42:00+00:00",
+      "sentiment_score": -0.7966,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.0437,
+        "neutral": 0.116,
+        "risk": 0.8403
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92R2hSLVU2b3ZycmVKWGNYR3E3S3JTblJIb2U3ZU51UTEwVExuRW1UVUZ2U2dyNXdVY1NlcU12Rk4wYmtMVzZmOEdjRGFKNWJlcE1CRS0tVHcydE1GbEVNYkE2Sy1KZXdjMExnMG9qS3hsamtTNjd6bFFmQWV6Z1E?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Climate MPs Would Do PM Carney a Favour By Refusing Major Projects Bill - The Energy Mix Weekender",
+      "published_at": "2026-11-29T11:01:41+00:00",
+      "sentiment_score": 0.103,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.2194,
+        "neutral": 0.6643,
+        "risk": 0.1164
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWklrcWlheVNoMGNNdkV3QVZVWXozYWVnamV6M3dKM1hMTXEwZG91OEcxUzItQzVTdmRQU3hnSDk2bjJUR09OMTFUTU9HM1RucU5DVHMwdV9laVRrdHA2aFU4UUtNY2VIZ0RCYkdnamZPMGtJQ044UWR2MmpqODBrMTREbHpiZw?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Contributor: What the midterm results mean for our climate - Los Angeles Times",
+      "published_at": "2026-11-29T11:00:00+00:00",
+      "sentiment_score": -0.0049,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.0331,
+        "neutral": 0.9289,
+        "risk": 0.038
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX3Bta0NSWjNLTjdYV2FYZ1lUN0ZIZV9pbHZ4V3dJSHZ2eGFZS2htT19ERjdpYzVKbU5acVBRNHFLUVl3S2M5TTYxZWtla2I4TVEwRmVad202aXdsZjN6T0pJYVJZcmZ5eDlidTJLZENHWGhrR3FTWGV4bG1VQjJ6YWMxQnMzajZEWWgxWE1FZkR3UjR0WEd4SFMtOXFtLVBzR3ZkX0VVX0k0bVZnRlpzZWFYYmRoeUx1QWpwOU84cUc?oc=5",
+      "source_id": "google_news_climate",
+      "title": "OPINION: BAAJA Will Lower Costs, Create Jobs, and Combat Climate Change in Pennsylvania - Bucks County Beacon",
+      "published_at": "2026-11-29T11:00:00+00:00",
+      "sentiment_score": 0.844,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.8622,
+        "neutral": 0.1196,
+        "risk": 0.0182
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMHAyNVRmenB1dXFmWnpPS1hWdGNVYkRFbWxLdlJwbTlvTFdmdjhTUjF6MFJkS1RBLTRYRVhHTE5lM2VEY1IyWF80QXZYM0JxYW53TUlEOTlSMC0tV2Z0Q1F4TWdWQ1NLR3lfTG5CRjJXRE9ZWlo4bkxySGViM0dzYXFGcklWWnlOWTdkejZ3RnFmemZLcXozcEVGdldZLVRZa2RnZW14NDRyUU5Yc2ljQ2hXeUxsbEwxT3I0OW1QUWdrQTRWWUoyM29CUmdRQQ?oc=5",
+      "source_id": "google_news_climate",
+      "title": "UN climate delegation in Israel to examine progress on cutting global warming emissions - The Times of Israel",
+      "published_at": "2026-11-29T10:05:56+00:00",
+      "sentiment_score": 0.1616,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.2159,
+        "neutral": 0.7298,
+        "risk": 0.0543
+      }
+    },
+    {
+      "url": "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/",
+      "source_id": "inside_climate_news",
+      "title": "What’s Bringing Tropical Sea Turtle Nests North?",
+      "published_at": "2026-11-29T10:00:00+00:00",
+      "sentiment_score": 0.2099,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.4051,
+        "neutral": 0.3998,
+        "risk": 0.1952
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaU9SRW9Tdm54ZEVSUlB2RldRMUNXRHBEU3BfVTBqajhCMmh4c1dpR2ZhZGJXYnJ3RGNxVWNydmhkUkZDODNmdDJjZHVWTzNSYWdLRUNac0JaVkxGYkpvRnhqdnBiTEtIZWpuY0p3OHJ3YldSYU9BaUdiLUZGZmc2ZW5xMjhiMWc5UEJn?oc=5",
+      "source_id": "google_news_climate",
+      "title": "What’s Bringing Tropical Sea Turtle Nests North? - Inside Climate News",
+      "published_at": "2026-11-29T10:00:00+00:00",
+      "sentiment_score": 0.097,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.3165,
+        "neutral": 0.464,
+        "risk": 0.2195
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ1U4NWtocGRHUGZzYTRkTzl1VmRDZjc1eXY1cC1fd01VLUxXdmo4N1dTbUh3ZlBvNWVYNEVQbkJMRVRlNG05bzJiazdKNXVuWDZaWVNzbU5yQTBzTzRjdGRwRV9zU293aS1RTm1ONVVkSmtsbC05TF9OcUlsczZLWlREMXFBWFFNTGFYWmJ1VVR2dDJDLXlHQ3ZHNjhHQQ?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Hedgehog rescue helps tiny patients face climate - The Arkansas Democrat-Gazette",
+      "published_at": "2026-11-29T10:00:00+00:00",
+      "sentiment_score": 0.5673,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.6678,
+        "neutral": 0.2317,
+        "risk": 0.1005
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ3BiaGt3T0VmaUY1bjdMbjQzZGdWRTZOeHA0MUFWa2pCN2RmazBPbnFqN3ZaWG13RHBGeF9fbjVCUVNNaGJhWDhlTUIxalc5NjlyX2tQcm5KSEdYU2VhaUxqTHJkYm9sY3JIa0J0NVZxUVRCVndKMWd1U2V0bkZacDhCR2kwNVptUGxwOTJac044dFJtODJzMURZWDJZQmQ1NHZJRGRNUTQ0TkFyeTFLdFBER1ZMUGFOSGE0Zk1vOTnSAcYBQVVfeXFMUGozdWYyY29aQTVFNzl6NWh0N01YRzl3SHhmRWVFLW5pdjJib3dRT0F2Ylp4Q2x4MTR2QndvNGRiNVllOWo5U3V5LVRaTU5xaGdwNFY3UXdOYWM5Z19HSnk2SXB1bmo2czFfNnBKVF9WZDJCZ1JERzd3QVpBVTM4cGhvNzdlSGdYVHp4eDRxajRZYjNEQUU2Rk8xTUtQLTgyQVJhNzBvMV9YZTZHdTFpODNRd1Mzc3hNaThIczRaVXlhSnlrcE13?oc=5",
+      "source_id": "google_news_climate",
+      "title": "NEWS: Shakespeare’s Globe Announces the Winner of the Climate Playwriting Prize - Love London Love Culture",
+      "published_at": "2026-11-29T09:43:00+00:00",
+      "sentiment_score": 0.6169,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.6659,
+        "neutral": 0.2851,
+        "risk": 0.049
+      }
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
+      "source_id": "guardian_environment",
+      "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
+      "published_at": "2026-11-29T08:00:04+00:00",
+      "sentiment_score": -0.0245,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.2903,
+        "neutral": 0.3948,
+        "risk": 0.3148
       }
     }
   ]
