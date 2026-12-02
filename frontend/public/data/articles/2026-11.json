@@ -1,5 +1,133 @@
 [
   {
+    "url": "https://news.mongabay.com/2026/11/as-rare-earth-mining-expands-in-myanmar-endangered-red-pandas-are-trafficked-and-killed/",
+    "source_id": "mongabay",
+    "title": "As rare earth mining expands in Myanmar, endangered red pandas are trafficked and killed",
+    "published_at": "2026-11-30T23:55:01+00:00",
+    "summary": "In July of this year, Min Htin caught a red panda at a rare earth mining site near the town of Pangwa, in Myanmar’s northern Kachin state. He and other workers at the site killed the animal, cooked it over a fire and ate it. “We felt pity for it after finding out that this [&#8230;]",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": -0.5214,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.1296,
+      "neutral": 0.2193,
+      "risk": 0.651
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://insideclimatenews.org/news/30112026/november-warmest-global-temperatures/",
+    "source_id": "inside_climate_news",
+    "title": "Global Temperatures Surpass 2 Degrees Above Pre-Industrial Levels for First Consecutive Week on Record",
+    "published_at": "2026-11-30T23:40:32+00:00",
+    "summary": "Average global temperatures surged to over 2 degrees Celsius above pre-industrial levels for the first consecutive week on record in late November, according to data from the European Union’s Copernicus Climate Change Service. It puts this month on track to be the hottest November on record and represents the longest streak of global temperatures exceeding [&#8230;]",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": 0.2118,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3315,
+      "neutral": 0.5489,
+      "risk": 0.1197
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/11/30/commission-undercuts-eu-car-talks-with-plug-in-hybrid-greenwashing-loophole/",
+    "source_id": "cleantechnica",
+    "title": "Commission Undercuts EU Car Talks with Plug-in-Hybrid Greenwashing Loophole",
+    "published_at": "2026-11-30T22:54:04+00:00",
+    "summary": "This proposal is essentially cutting the European Parliament out of the process decision. The European Commission’s latest proposal to delay more realistic emissions for plug-in hybrids until 2030 would allow carmakers to continue to greenwash their highly polluting cars. T&#38;E criticizes that the proposal comes in the middle of the   ... [continued]\nThe post Commission Undercuts EU Car Talks with Plug-in-Hybrid Greenwashing Loophole appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": -0.1099,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0424,
+      "neutral": 0.8053,
+      "risk": 0.1523
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/11/30/sierra-club-responds-washington-becomes-first-state-to-adopt-air-conditioner-to-heat-pump-residential-energy-code/",
+    "source_id": "cleantechnica",
+    "title": "Sierra Club Responds: Washington Becomes First State to Adopt Air Conditioner-to-Heat Pump Residential Energy Code",
+    "published_at": "2026-11-30T22:49:41+00:00",
+    "summary": "Code update unlocks opportunities for long-term energy affordability OLYMPIA, Washington — Today, the Washington State Building Code Council (SBCC) voted to adopt the 2024 Washington State Energy Code (WSEC) for residential construction, making Washington the first state in the nation to incorporate an Air Conditioner-to-Heat Pump (AC2HP) replacement policy into   ... [continued]\nThe post Sierra Club Responds: Washington Becomes First State to Adopt Air Conditioner-to-Heat Pump Residential Energ",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": 0.7065,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.7199,
+      "neutral": 0.2667,
+      "risk": 0.0134
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/11/30/duke-doubles-down-on-coal-and-wants-hoosiers-to-cover-the-costs/",
+    "source_id": "cleantechnica",
+    "title": "Duke Doubles Down on Coal and Wants Hoosiers to Cover the Costs",
+    "published_at": "2026-11-30T22:37:17+00:00",
+    "summary": "Duke Energy’s residential rate increase of 13 percent is largely attributed to coal INDIANA — Duke Energy has filed at the Indiana Utility Regulatory Commission (IURC) for an increase of 13 percent for residential electric bills, stating that its “primary driver” for Hoosiers paying more is Duke’s “substantial capital investment   ... [continued]\nThe post Duke Doubles Down on Coal and Wants Hoosiers to Cover the Costs appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": 0.3707,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3915,
+      "neutral": 0.5877,
+      "risk": 0.0208
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSTJKeVdTa2hqNWp4ZHVBTHR6MVZfVkd5U2wtNkpJZnhwMU1HSkNDZXRrOVdSWUM0cmxOT0tSNWowdnpkUldmbXZTMW5lUmlwNnlWNUlhQlNzZDBOMk5fZHh5NkFwN1d1enZVMldSczkxcElPbExESk4xazFrbXNUeEwwSGxPdHVKdkI4VmFwSkdyV2R6UzJNMUxCZnNRWXJUN3ZIUnlselROd0hYMXJhMtIBtgFBVV95cUxQdUl5LWsxdEVEUk9KVkQ1b0Y4bjFGTnJiTldkbkxMNjhZZ1lHNDhfblpLWkl1ZlN4dWF0OXFOdE9KLTEtS1p3Smx0RFhBVVN1OXlLRUZ2V3N2bEdkZ29MbF9OYWhKZHZuN1lqTUZlTVRGbWhPb1U4bXJubW5OaFNGcHJBVDhoVDhrT0s3MFNIYkJYWHpZQ2N1djFKRENRQ0RDd1NEa1BiZmRVOGZJN2xvV0JXZGM4Zw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "US warns of ‘significant deterioration in China’s investment climate’ - Al Jazeera",
+    "published_at": "2026-11-30T22:12:23+00:00",
+    "summary": "US warns of ‘significant deterioration in China’s investment climate’&nbsp;&nbsp;Al Jazeera",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": -0.902,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0076,
+      "neutral": 0.0828,
+      "risk": 0.9096
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/",
+    "source_id": "mongabay",
+    "title": "Hidden bat diversity in the tropical Americas points to overlooked conservation risks",
+    "published_at": "2026-11-30T21:57:19+00:00",
+    "summary": "There’s a reason they’re called “cryptic.” While visibly indistinguishable from known and named animals, mysterious cryptic species have unique genomes that set them apart from their doppelganger relatives. This means that millions of species have potentially flown under the scientific radar, assumed to be something they’re not. At the same time, describing new species means [&#8230;]",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": -0.3252,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1158,
+      "neutral": 0.4432,
+      "risk": 0.441
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.mongabay.com/2026/11/liberia-lost-billions-in-past-mining-revenues-will-the-next-boom-benefit-local-communities-commentary/",
+    "source_id": "mongabay",
+    "title": "Liberia lost billions in past mining revenues. Will the next boom benefit local communities? (commentary)",
+    "published_at": "2026-11-30T21:49:56+00:00",
+    "summary": "A recent assessment by our team at Forest Trends uncovered a staggering discrepancy: in the last 15 years, countries importing minerals from Liberia reported receiving at least $2.7 billion more than Liberia itself reported exporting. A gap of this magnitude raises questions about how Liberia monitors its mineral production, exports, and revenues, and who is [&#8230;]",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": 0.0708,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1346,
+      "neutral": 0.8016,
+      "risk": 0.0638
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://yaleclimateconnections.org/2026/11/the-arguments-for-and-against-baaja/",
     "source_id": "yale_climate_connections",
     "title": "The arguments for and against BAAJA",
@@ -124,6 +252,22 @@
       "opportunity": 0.0141,
       "neutral": 0.0512,
       "risk": 0.9347
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbUpDX2U2a1ZIUEhHd2YtNWE1ejIxV3lfOV9JeUVBeXVTU1V6aHpqUnMwVXhGOUpDUGpHNjJrcjI5RDZDU1pPV2FBa2JGZGZuVnFSRW8tNWVHTzV4UXBrUXhqRDFMb19jTng1YXFNM0kxcUZDc3BUX1VvVHhKRjhENy1mWnhIZnRYRFk0NTVTNzhRS1RNZ1dxbEsyT0VvWnBMMDM4dEstWkU1Rkh5ekx5YmlqV0cwVFQ4cEJSeVRn?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Nov. 30 - Annual report details $726 million in Climate Commitment Act spending - Washington State Department of Ecology (.gov)",
+    "published_at": "2026-11-30T20:00:57+00:00",
+    "summary": "Nov. 30 - Annual report details $726 million in Climate Commitment Act spending&nbsp;&nbsp;Washington State Department of Ecology (.gov)",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": 0.7138,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.732,
+      "neutral": 0.2498,
+      "risk": 0.0182
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
@@ -268,6 +412,22 @@
       "opportunity": 0.0314,
       "neutral": 0.134,
       "risk": 0.8346
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMkpjR3ExeEg0UGFEYWxKdnNReXZVaHNrWXU0ZkRIUlZrMlJ5U1dtbzFTbHBFOGN0OEg3WkxIYnc4d21ydHd4aHpMamV1REt5QXZGY2JORE9scDN0SkdtWHNTN05HSWxSd2FkTm1jeTYxelptTS1YVUNkUEd5UUlJS29vRGNMbnpJbXUtdVZHTXpDTWd2MVVHN3ZQVFAzeHhOV3gxOG10Q3VpR1lnVHpUeU01RGhCMWFJUElRa2hB?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Earth just shattered a worrying temperature record—mere days after setting it - Scientific American",
+    "published_at": "2026-11-30T19:00:00+00:00",
+    "summary": "Earth just shattered a worrying temperature record—mere days after setting it&nbsp;&nbsp;Scientific American",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": -0.3009,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.1361,
+      "neutral": 0.4269,
+      "risk": 0.437
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
@@ -540,6 +700,22 @@
       "opportunity": 0.333,
       "neutral": 0.5446,
       "risk": 0.1224
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9GSGlrb2FKLWZtQ0RNeFk1Mks5bjdvZjh6R2NtYlNhM0N1WnZSNmJfaWFiOURCLUprRXVYYmVvQnpNNm5tTEZEMzBZZWI0VG9NNUVodjdOdUNwRHRJVXVqYm9B?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Why This Climate Scientist Is Betting on BAAJA - Federation of American Scientists",
+    "published_at": "2026-11-30T17:01:08+00:00",
+    "summary": "Why This Climate Scientist Is Betting on BAAJA&nbsp;&nbsp;Federation of American Scientists",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": -0.2051,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0199,
+      "neutral": 0.7551,
+      "risk": 0.225
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
@@ -1488,6 +1664,38 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZUWN2c1RIU1VJVzJ3YWU4bFhaaWpzNHZXSVdNRXBjV0VoaU1BcGNuZTJXeF9FMGRES3Zmd3ZBUWxqS21WOGZsb1hXdGFkdjFYUVZHMGFNZ3pmeG16cmtr?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Exploring stratospheric aerosol injection to mask methane-driven warming - Nature",
+    "published_at": "2026-11-30T11:20:19+00:00",
+    "summary": "Exploring stratospheric aerosol injection to mask methane-driven warming&nbsp;&nbsp;Nature",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": 0.1021,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.2985,
+      "neutral": 0.5051,
+      "risk": 0.1964
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVbDRhaXlPOW9PV2xzQUdjNzltNHZrSGd1V0ljUTNKU21KQzR0ZjR6Ui1IYXdRcm1CY29za3pYT1hpZE9NMERib2JIeFEtZkdLeHlCWGxLX0ZNTXlQNURB?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Solar geoengineering to offset short-lived greenhouse gases - Nature",
+    "published_at": "2026-11-30T11:20:19+00:00",
+    "summary": "Solar geoengineering to offset short-lived greenhouse gases&nbsp;&nbsp;Nature",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": 0.8254,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.8437,
+      "neutral": 0.1381,
+      "risk": 0.0183
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUkJqcHctMk1SOVhfNFpxeUUydGUydmxfLVhPN1BPRTNWNGZUMXJHa0NSb1ZURnNCMVBxYnNHUXZmVVhpOVRwVThjcXI3UXR0a0ZYbmhVcmZkZlBlU25DeWI5eldXbVowUkt1alVQWnVSUHVsckpPVkRwMm1JZEVnS0ZBcGMwUDdVamFrUDhmZWMzZ2d1aXNIUEROS2lxRkl3ampwTURxcWNKZlc2eTh6aEtXV0RncW81Sl9TUQ?oc=5",
     "source_id": "google_news_climate",
     "title": "The Hotspot | British horse racing takes the reins in challenge against climate crisis - The Guardian",
@@ -1760,6 +1968,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://insideclimatenews.org/news/30112026/florida-quiet-hurricane-season/",
+    "source_id": "inside_climate_news",
+    "title": "Damaging Rains in Florida Cap One of the Quietest Hurricane Seasons on Record",
+    "published_at": "2026-11-30T10:00:00+00:00",
+    "summary": "Damaging back-to-back rain events that swamped Florida this month coincided with the end of one of the quietest hurricane seasons on record, with only one storm, Isaias, reaching hurricane strength—the fewest since 1925. Parts of the state were drenched with up to 20 inches of rain the week before Thanksgiving, flooding homes and forcing the [&#8230;]",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": -0.7821,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0603,
+      "neutral": 0.0973,
+      "risk": 0.8424
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYzloUkQwVGE1VGFlQlpKOV9pa05uZkFsdlltQl9BcGpaaG9XS3J5RGpxNGtEZnNrZDJrOVg3eFRGOXdLLWZaUktxSE9aOG1iMnVreXI4MXZpeGp0aVU4X2gtb0NMU2JQS1I2UmVlY3NkdGl1TEFheG9vRkpYcGZGcTVVajBqbWFENHhsQ0doS2NuemdCNS1QSnNiR3NtVlh1YWc?oc=5",
     "source_id": "google_news_climate",
     "title": "The surprising climate benefits of modernizing air traffic control - Grist",
@@ -1916,6 +2140,22 @@
       "opportunity": 0.7523,
       "neutral": 0.1708,
       "risk": 0.0769
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWmtVeXN4UjlYZW9vVjhiNzJPZHlHZzFKc05UYkhOLWU5Wmp5bnFGRklGTFhaM3BhV3E4NU16Q0ZneTN6V2lLOGhMZnl6bE9sMThtQ01YZHFJUjNNd25CN0lyY2RoVDNYNTdOS3hxNFM4cDNTbF9aVHFvRnpxNmFET1hZLU84bXlsUndCVHlSLVUyaUdMZk15UlM4cDY0NkVobFhsWHA2eEcxVlJ2WjJ2bGNqcDRoY0NGcE9QSnRmRXBaSnRMYUtfOFdJSUoyUQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Tracking $656 billion in climate adaptation and resilience spending - S&P Global",
+    "published_at": "2026-11-30T08:00:00+00:00",
+    "summary": "Tracking $656 billion in climate adaptation and resilience spending&nbsp;&nbsp;S&amp;P Global",
+    "fetched_at": "2026-12-02T05:27:23.621980+00:00",
+    "sentiment_score": 0.9038,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.9109,
+      "neutral": 0.0821,
+      "risk": 0.0071
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
