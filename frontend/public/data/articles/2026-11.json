@@ -1776,6 +1776,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://www.climatechangenews.com/2026/11/30/after-taking-on-fossil-fuels-at-cop31-panama-fronts-trumps-attack-on-green-shipping/",
+    "source_id": "climate_home_news",
+    "title": "After taking on fossil fuels at COP31, Panama fronts Trump’s attack on green shipping",
+    "published_at": "2026-11-30T10:56:16+00:00",
+    "summary": "Climate campaigners and a Pacific minister call on Panama to bring its COP31 leadership to crunch IMO talks on cutting emissions from the maritime sector \nThe post After taking on fossil fuels at COP31, Panama fronts Trump&#8217;s attack on green shipping appeared first on Climate Home News.",
+    "fetched_at": "2026-12-03T09:52:57.242946+00:00",
+    "sentiment_score": -0.0884,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0971,
+      "neutral": 0.7174,
+      "risk": 0.1855
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVGFDT01XdE9NU3d1MDVUc19ieUZ3cndJMWFZcXh5ZUFpWmxVeXV3WGpLNEJPbTd6bFBRVVRYVEpfU2tZQ0FUSEJ6OHhCaU9tZFJWdjViSm1yX1lhUkhrTTZUcVlDd0phSHhES05UanNIdHg3Vkd5R2h1ZXVaX0JtaFZRQ2dHTHd5d2VTRE80azF6R1BTNGt2S2IzN01lSFU?oc=5",
     "source_id": "google_news_climate",
     "title": "Berlin is Still Behind on Climate Adaptation Act - The Berliner",
@@ -4464,6 +4480,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://www.climatechangenews.com/2026/11/27/flood-hit-nepal-faces-gap-in-global-climate-solidarity-after-cop31-letdown/",
+    "source_id": "climate_home_news",
+    "title": "Flood-hit Nepal faces gap in climate solidarity after COP31 letdown",
+    "published_at": "2026-11-27T16:12:21+00:00",
+    "summary": "A draft deal at the UN summit included a work programme on mountains and climate change, but that is now in limbo after the pact was abandoned\nThe post Flood-hit Nepal faces gap in climate solidarity after COP31 letdown appeared first on Climate Home News.",
+    "fetched_at": "2026-12-03T09:52:57.242946+00:00",
+    "sentiment_score": -0.1899,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0977,
+      "neutral": 0.6148,
+      "risk": 0.2876
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaHhDQ1JUOFJpN0Jiemg3bzVZZG9RcWVkZ0ZFdmtGbnEzRkQ0ajVwaF9JZDFCMXV5R1JDai03QU82c1FjNjdhaUFFdWY1TmRoSDFjRWNwTDJmWGxnaS1LZi16alNXb3JCNkh5SzFHVGE2R25hZDlaN1JoNk1hQldxUmxnRGg2RDZWczBhM1FiNkhPMzB2cks0Tjc0cw?oc=5",
     "source_id": "google_news_climate",
     "title": "How Risilience Turns Climate Risk into Operational Value - Sustainability Magazine",
@@ -5120,6 +5152,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://www.climatechangenews.com/2026/11/27/how-cop31s-unusual-joint-presidency-unravelled/",
+    "source_id": "climate_home_news",
+    "title": "How COP31’s unusual joint presidency unravelled",
+    "published_at": "2026-11-27T11:08:43+00:00",
+    "summary": "Negotiators say the split partnership between Türkiye and Australia left them unsure who was in charge, adding to the chaos as COP31 ended without a deal\nThe post How COP31&#8217;s unusual joint presidency unravelled appeared first on Climate Home News.",
+    "fetched_at": "2026-12-03T09:52:57.242946+00:00",
+    "sentiment_score": -0.4966,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.06,
+      "neutral": 0.3834,
+      "risk": 0.5566
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9heHR3T2JmRllLekNzSmQtWEVfNlJtMi1tRXU5LXFtQXVSdTVmSUlqdzJWNUR0Sm9hcTVFRmwtRkhEWjlvRWMtUTliN2s0ek51aXdLajh0dDRDM3FnOFg3LXhqRGpWYzd3N1l6Mk11ZlVmbVYzODhmalhqUQ?oc=5",
     "source_id": "google_news_climate",
     "title": "The US climate scientists who left - DW.com",
@@ -5260,6 +5308,22 @@
       "opportunity": 0.5862,
       "neutral": 0.3467,
       "risk": 0.0671
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://www.climatechangenews.com/2026/11/27/indias-clean-energy-goals-face-new-test-in-us-trade-deal/",
+    "source_id": "climate_home_news",
+    "title": "India’s clean energy goals face new test in US trade deal",
+    "published_at": "2026-11-27T10:21:04+00:00",
+    "summary": "US investment and clean-tech could aid India’s energy transition, but potential fuel trade contracts and coking coal purchases risk extending the country’s fossil fuel dependence\nThe post India&#8217;s clean energy goals face new test in US trade deal appeared first on Climate Home News.",
+    "fetched_at": "2026-12-03T09:52:57.242946+00:00",
+    "sentiment_score": -0.4267,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.1256,
+      "neutral": 0.322,
+      "risk": 0.5523
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
@@ -6016,6 +6080,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://www.climatechangenews.com/2026/11/26/nine-news-stories-you-may-have-missed-at-cop31/",
+    "source_id": "climate_home_news",
+    "title": "Nine news stories you may have missed at COP31",
+    "published_at": "2026-11-26T17:08:00+00:00",
+    "summary": "While the breakdown of negotiations dominated headlines, there were plenty of significant announcements at COP31 in Antalya\nThe post Nine news stories you may have missed at COP31 appeared first on Climate Home News.",
+    "fetched_at": "2026-12-03T09:52:57.242946+00:00",
+    "sentiment_score": 0.0,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0728,
+      "neutral": 0.8544,
+      "risk": 0.0728
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQUhCUUNuVkZFd1pRSFl5WnlSSzZILXN3bWxvcjNVVk44SXhGeXB4MVJaR2hJeVZCMXlvZDUyTnR2NjRCWVlDME43SnprNmhWdUxnS25oaWFULVJlVHZKR2hUNDVWdXpKVGtZVHdOMnZNVDlRdDR2eWNIODEyamJ1V2tHMHBhOUUxTWRMVQ?oc=5",
     "source_id": "google_news_climate",
     "title": "How South Jersey cranberry farmers adapt to new climate threats - Audacy",
@@ -6524,6 +6604,22 @@
       "opportunity": 0.9243,
       "neutral": 0.0688,
       "risk": 0.0069
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://www.climatechangenews.com/2026/11/26/despite-political-divisions-cop31-showed-the-real-economy-does-not-wait/",
+    "source_id": "climate_home_news",
+    "title": "Despite political divisions, COP31 showed the real economy does not wait",
+    "published_at": "2026-11-26T11:40:43+00:00",
+    "summary": "Governments, businesses, finance and technical expertise are coming together to accelerate solutions with the potential to reach positive tipping points\nThe post Despite political divisions, COP31 showed the real economy does not wait appeared first on Climate Home News.",
+    "fetched_at": "2026-12-03T09:52:57.242946+00:00",
+    "sentiment_score": 0.8855,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.895,
+      "neutral": 0.0955,
+      "risk": 0.0095
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
