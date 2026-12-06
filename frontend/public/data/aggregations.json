@@ -682,24 +682,24 @@
     },
     {
       "window_date": "2026-11-23",
-      "avg_score": -0.0928,
-      "article_count": 138,
+      "avg_score": -0.0953,
+      "article_count": 139,
       "min_score": -0.9721,
       "max_score": 0.9601,
       "label_counts": {
         "neutral": 65,
-        "risk": 46,
+        "risk": 47,
         "opportunity": 27
       }
     },
     {
       "window_date": "2026-11-24",
-      "avg_score": -0.0543,
-      "article_count": 133,
+      "avg_score": -0.0612,
+      "article_count": 134,
       "min_score": -0.9699,
       "max_score": 0.9496,
       "label_counts": {
-        "risk": 41,
+        "risk": 42,
         "opportunity": 27,
         "neutral": 65
       }
@@ -802,38 +802,50 @@
     },
     {
       "window_date": "2026-12-03",
-      "avg_score": 0.0063,
-      "article_count": 115,
+      "avg_score": 0.0021,
+      "article_count": 117,
       "min_score": -0.9575,
       "max_score": 0.9639,
       "label_counts": {
-        "neutral": 50,
+        "neutral": 51,
         "opportunity": 31,
-        "risk": 34
+        "risk": 35
       }
     },
     {
       "window_date": "2026-12-04",
-      "avg_score": 0.0341,
-      "article_count": 92,
+      "avg_score": 0.0362,
+      "article_count": 96,
       "min_score": -0.9597,
       "max_score": 0.9691,
       "label_counts": {
-        "risk": 28,
-        "opportunity": 28,
-        "neutral": 36
+        "neutral": 38,
+        "opportunity": 29,
+        "risk": 29
       }
     },
     {
       "window_date": "2026-12-05",
-      "avg_score": 0.0424,
-      "article_count": 48,
+      "avg_score": 0.0148,
+      "article_count": 57,
       "min_score": -0.9525,
       "max_score": 0.9661,
       "label_counts": {
+        "risk": 17,
+        "opportunity": 15,
+        "neutral": 25
+      }
+    },
+    {
+      "window_date": "2026-12-06",
+      "avg_score": -0.123,
+      "article_count": 36,
+      "min_score": -0.9206,
+      "max_score": 0.8973,
+      "label_counts": {
         "risk": 14,
-        "opportunity": 14,
-        "neutral": 20
+        "opportunity": 9,
+        "neutral": 13
       }
     }
   ]
