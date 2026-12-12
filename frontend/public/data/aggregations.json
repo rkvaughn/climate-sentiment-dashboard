@@ -879,33 +879,43 @@
       "min_score": -0.9751,
       "max_score": 0.9578,
       "label_counts": {
-        "neutral": 53,
         "opportunity": 31,
+        "neutral": 53,
         "risk": 48
       }
     },
     {
       "window_date": "2026-12-10",
-      "avg_score": 0.0217,
-      "article_count": 138,
+      "avg_score": 0.026,
+      "article_count": 146,
       "min_score": -0.9765,
       "max_score": 0.9749,
       "label_counts": {
-        "risk": 43,
-        "opportunity": 44,
-        "neutral": 51
+        "neutral": 56,
+        "opportunity": 46,
+        "risk": 44
       }
     },
     {
       "window_date": "2026-12-11",
-      "avg_score": -0.0199,
-      "article_count": 5,
+      "avg_score": -0.0014,
+      "article_count": 114,
       "min_score": -0.9597,
-      "max_score": 0.8135,
+      "max_score": 0.949,
       "label_counts": {
-        "risk": 1,
-        "opportunity": 2,
-        "neutral": 2
+        "risk": 30,
+        "opportunity": 30,
+        "neutral": 54
+      }
+    },
+    {
+      "window_date": "2026-12-12",
+      "avg_score": -0.3383,
+      "article_count": 1,
+      "min_score": -0.3383,
+      "max_score": -0.3383,
+      "label_counts": {
+        "risk": 1
       }
     }
   ]
