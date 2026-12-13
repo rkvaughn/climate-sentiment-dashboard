@@ -1,5 +1,213 @@
 [
   {
+    "url": "https://cleantechnica.com/2026/12/13/thanks-to-donald-trump-theres-a-new-world-order-in-energy/",
+    "source_id": "cleantechnica",
+    "title": "Thanks To Donald Trump, There’s A New World Order In Energy",
+    "published_at": "2026-12-13T16:44:34+00:00",
+    "summary": "Actions have consequences, even for those who think they are above the law. In 2023, Donald Trump told a group of oil and gas executives &#8212; lead by Harold Hamm, the tycoon who spearheaded the use of fracking to unlock hard to reach oil and gas reserves &#8212; to pony   ... [continued]\nThe post Thanks To Donald Trump, There&#8217;s A New World Order In Energy appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": -0.2187,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0616,
+      "neutral": 0.658,
+      "risk": 0.2803
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/13/tesla-investors-are-jumping-to-spacex-just-as-teslas-good-news-piles-up/",
+    "source_id": "cleantechnica",
+    "title": "Tesla Investors Are Jumping To SpaceX Just As Tesla’s Good News Piles Up",
+    "published_at": "2026-12-13T16:21:33+00:00",
+    "summary": "A quick disclaimer before I start, this article has some negative thoughts about Elon Musk and about Tesla. I still support both of them, I&#8217;m a Tesla shareholder, I&#8217;ve driven electric for 15 years, and I believe in their future. But a fair look at this month needs both the   ... [continued]\nThe post Tesla Investors Are Jumping To SpaceX Just As Tesla&#8217;s Good News Piles Up appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": 0.589,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.6172,
+      "neutral": 0.3547,
+      "risk": 0.0282
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/13/iran-war-fracking-wastewater-fuel-price-us-ev-sales/",
+    "source_id": "cleantechnica",
+    "title": "Enjoy Those (Relatively) Low Gas Prices While You Can…",
+    "published_at": "2026-12-13T16:05:23+00:00",
+    "summary": "An end to the Iran war is nowhere in sight, but drivers in the US are still clinging to their gasmobiles despite the high cost of fuel.\nThe post Enjoy Those (Relatively) Low Gas Prices While You Can&#8230; appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": 0.425,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.5057,
+      "neutral": 0.4136,
+      "risk": 0.0807
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/13/american-samoa-seabed-auction-revenue-share/",
+    "source_id": "cleantechnica",
+    "title": "A $6 Million Seabed Mining Auction, and No Revenue Share for American Samoa",
+    "published_at": "2026-12-13T15:19:37+00:00",
+    "summary": "The company that pushed Washington to open seabed leases near American Samoa did not show up to bid. When the auction closed on November 19, Wetstone U.S. Ventures was the sole bidder, offering the $3 million minimum on each of two areas covering 31.5 million acres. The provisional federal high   ... [continued]\nThe post A $6 Million Seabed Mining Auction, and No Revenue Share for American Samoa appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": 0.8619,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.8694,
+      "neutral": 0.1231,
+      "risk": 0.0075
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://grist.org/international/global-carbon-emissions-from-fossil-fuel-companies-hit-record-high-last-year-data-shows/",
+    "source_id": "grist",
+    "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+    "published_at": "2026-12-13T14:00:00+00:00",
+    "summary": null,
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": -0.0027,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0877,
+      "neutral": 0.8219,
+      "risk": 0.0904
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/13/germanys-grid-overhaul-unlocks-a-4-gigawatt-hour-battery-at-a-former-coal-plant/",
+    "source_id": "cleantechnica",
+    "title": "Germany’s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant",
+    "published_at": "2026-12-13T12:06:25+00:00",
+    "summary": "Eastern German utility LEAG signed an agreement in early December 2026 to build a 1-gigawatt, 4-gigawatt-hour battery energy storage facility at its Boxberg power plant in Saxony. Once completed, the installation will rank among the largest single-site battery systems in Europe. Utility press releases across Europe routinely cite multi-gigawatt pipelines,   ... [continued]\nThe post Germany&#8217;s Grid Overhaul Unlocks a 4-Gigawatt-Hour Battery at a Former Coal Plant appeared first on CleanTechn",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": 0.9436,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.9489,
+      "neutral": 0.0458,
+      "risk": 0.0053
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/13/philippine-ev-bus-company-wants-to-fix-local-public-transportation/",
+    "source_id": "cleantechnica",
+    "title": "Philippine EV Bus Company Wants to Fix Local Public Transportation",
+    "published_at": "2026-12-13T11:51:59+00:00",
+    "summary": "With better electric buses, software defined operations and efficient fleet management &#8220;IMAGINE, during my master&#8217;s classes in Transport and City Planning, the professor showed photos of &#8216;how not to engineer roads,&#8217; and &#8216;how not to operate public transportation,&#8217; and I immediately recognized where that place was&#8211;it was right here in   ... [continued]\nThe post Philippine EV Bus Company Wants to Fix Local Public Transportation appeared first on CleanTechni",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": 0.7482,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.761,
+      "neutral": 0.2262,
+      "risk": 0.0128
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/13/vingroup-taxi-company-expands-to-sweden/",
+    "source_id": "cleantechnica",
+    "title": "VinGroup Taxi Company Expands to Sweden",
+    "published_at": "2026-12-13T11:21:01+00:00",
+    "summary": "The VinFast-backed Green SM electric taxi operator enters its 10th country GREEN SM has expanded its international operations to Sweden, launching a fully electric taxi service in Stockholm as the Vietnamese mobility company continues its push into North America and Europe. The launch represents the latest high power move of   ... [continued]\nThe post VinGroup Taxi Company Expands to Sweden appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": 0.9559,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.9625,
+      "neutral": 0.0309,
+      "risk": 0.0066
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://insideclimatenews.org/news/13122026/california-factory-farms-air-pollution/",
+    "source_id": "inside_climate_news",
+    "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
+    "published_at": "2026-12-13T10:00:00+00:00",
+    "summary": "Feeding the Beast: Fourth in a series about factory farms in America and lax regulation of California’s powerful and heavily polluting dairy industry.&#160; PIXLEY, Calif.—Guadalupe Lopez says she prays that her youngest son doesn’t one day suffer from chronic bronchitis like his father and brother.&#160; But with electricity bills increasing this summer, Lopez, 32, realized [&#8230;]",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": -0.5425,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0569,
+      "neutral": 0.3437,
+      "risk": 0.5994
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+    "source_id": "guardian_environment",
+    "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
+    "published_at": "2026-12-13T06:00:01+00:00",
+    "summary": "As farms are abandoned due to the bandit crisis, huge flocks of birds have moved north in search of crops, pushing parts of the country into acute food insecurityIn the early hours of an October morning, Jibrin Inusa, 45, strolls through the rows of rice plants on his farm in Gurdo, a farming community in Kano state, northern Nigeria. The thriving crops provide a sharp contrast with his land eight months ago.It was a Friday morning when he set out alongside his labourers to harvest the ripe crop",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": -0.7502,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.059,
+      "neutral": 0.1319,
+      "risk": 0.8092
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/12/is-rivian-going-to-really-compete-with-tesla-with-50-point-to-point-driving-assistance/",
+    "source_id": "cleantechnica",
+    "title": "Is Rivian Going to Really Compete with Tesla with $50 Point-to-Point Driving Assistance?",
+    "published_at": "2026-12-13T02:30:40+00:00",
+    "summary": "Tesla has been talking about point-to-point self-driving for about a decade. Remember that Elon Musk tweeted the following in January of 2016: &#8220;In ~2 years, summon should work anywhere connected by land &#38; not blocked by borders, eg you&#8217;re in LA and the car is in NY.&#8221; Later in the   ... [continued]\nThe post Is Rivian Going to Really Compete with Tesla with $50 Point-to-Point Driving Assistance? appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": 0.8426,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.8532,
+      "neutral": 0.1362,
+      "risk": 0.0106
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+    "source_id": "guardian_environment",
+    "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+    "published_at": "2026-12-13T01:13:28+00:00",
+    "summary": "Severe heat warnings in place for every mainland state and territory as 2026 predicted to be in the top two hottest years on record for the planet Get our breaking news email, free app or daily news podcastThe second multi-state heatwave just two weeks into summer has continued to build on Sunday, as millions of Australians were warned of severe heat – and worse to come on Monday for most of New South Wales.Temperatures were expected to be between 6C and 15C above average across heatwave-affecte",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": -0.9451,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0088,
+      "neutral": 0.0372,
+      "risk": 0.9539
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/12/andrew-carnegie-and-the-great-green-wall/",
+    "source_id": "cleantechnica",
+    "title": "Andrew Carnegie And The Great Green Wall",
+    "published_at": "2026-12-13T00:34:55+00:00",
+    "summary": "How would you like to be known and remembered as the greatest person of the 21st century? Would you like to be a person who showed others how they can become great? Would you like to be a person who gave some benefit for everyone alive, now and for the   ... [continued]\nThe post Andrew Carnegie And The Great Green Wall appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-13T23:31:00.495941+00:00",
+    "sentiment_score": 0.856,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.8685,
+      "neutral": 0.119,
+      "risk": 0.0125
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOemdyZ3JYY2ExY3c3d0VJbndkUUZMNk9LeGJOXy1hOXpJMWliNmlrUGtUTkt3bnhvRlhMYkUxbjdQQjF4eTNMbkZIbVFHRjVlZkRnSmhTMGotOTF4OGhJTVlJSEIyc3NISndFSlRYVVplUXQ5Ul9Dakk0Mk96YzJ6c1RHWkY4SC1hYXcxM2dwYzdSM1NBN2VTd05Yc3hISm96VFE?oc=5",
     "source_id": "google_news_climate",
     "title": "Waters are warming, storms are forming: Where El Niño’s peak will have the most impact - The Washington Post",

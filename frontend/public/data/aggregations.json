@@ -903,9 +903,9 @@
       "min_score": -0.9597,
       "max_score": 0.949,
       "label_counts": {
+        "risk": 31,
         "neutral": 56,
-        "opportunity": 30,
-        "risk": 31
+        "opportunity": 30
       }
     },
     {
@@ -918,6 +918,18 @@
         "risk": 14,
         "opportunity": 18,
         "neutral": 20
+      }
+    },
+    {
+      "window_date": "2026-12-13",
+      "avg_score": 0.2895,
+      "article_count": 13,
+      "min_score": -0.9451,
+      "max_score": 0.9559,
+      "label_counts": {
+        "risk": 3,
+        "neutral": 2,
+        "opportunity": 8
       }
     }
   ]
