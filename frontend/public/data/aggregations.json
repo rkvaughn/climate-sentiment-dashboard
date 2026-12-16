@@ -862,12 +862,12 @@
     },
     {
       "window_date": "2026-12-08",
-      "avg_score": 0.047,
-      "article_count": 143,
+      "avg_score": 0.0466,
+      "article_count": 144,
       "min_score": -0.9778,
       "max_score": 0.9616,
       "label_counts": {
-        "neutral": 64,
+        "neutral": 65,
         "risk": 35,
         "opportunity": 44
       }
@@ -898,14 +898,14 @@
     },
     {
       "window_date": "2026-12-11",
-      "avg_score": -0.0027,
-      "article_count": 117,
+      "avg_score": -0.0014,
+      "article_count": 120,
       "min_score": -0.9597,
       "max_score": 0.949,
       "label_counts": {
-        "risk": 31,
-        "neutral": 56,
-        "opportunity": 30
+        "risk": 32,
+        "neutral": 57,
+        "opportunity": 31
       }
     },
     {
@@ -927,33 +927,45 @@
       "min_score": -0.9461,
       "max_score": 0.9559,
       "label_counts": {
+        "risk": 4,
         "neutral": 4,
-        "opportunity": 10,
-        "risk": 4
+        "opportunity": 10
       }
     },
     {
       "window_date": "2026-12-14",
-      "avg_score": -0.0105,
-      "article_count": 120,
+      "avg_score": -0.0064,
+      "article_count": 126,
       "min_score": -0.9787,
       "max_score": 0.9566,
       "label_counts": {
-        "neutral": 53,
-        "risk": 33,
-        "opportunity": 34
+        "neutral": 55,
+        "risk": 35,
+        "opportunity": 36
       }
     },
     {
       "window_date": "2026-12-15",
-      "avg_score": 0.134,
-      "article_count": 22,
-      "min_score": -0.9565,
-      "max_score": 0.9528,
+      "avg_score": -0.0319,
+      "article_count": 129,
+      "min_score": -0.9764,
+      "max_score": 0.9749,
       "label_counts": {
-        "risk": 6,
-        "opportunity": 7,
-        "neutral": 9
+        "opportunity": 31,
+        "risk": 41,
+        "neutral": 57
+      }
+    },
+    {
+      "window_date": "2026-12-16",
+      "avg_score": -0.2694,
+      "article_count": 15,
+      "min_score": -0.957,
+      "max_score": 0.8068,
+      "label_counts": {
+        "risk": 7,
+        "opportunity": 3,
+        "neutral": 5
       }
     }
   ]
