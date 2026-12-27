@@ -1,5 +1,773 @@
 [
   {
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaVVPS3hJVE9mM0xRSHpGSk9Jek9OeW8wSlNsQS1ZMlVONHlaenlfNTVMcHp4REQtRFM1ektQOUdZdEJWczNLdGlGX3J5a3QtSGNtTEUwVERmNGtGdm1SOFBGOEZfdjg0YnFVaDVoRkhETDY0bjB2YW1OcWd6WjlVZmxVaXlRM0dxVkl4elZENThER2YyZlJhUm1DMndDZzlDZDRUU2R2ei1yM1htZmJzbS1vWEZ3c3Br?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Heated Rivalry: Climate Change Could Produce a Surplus of Male Alligators - The Good Men Project",
+    "published_at": "2026-12-27T15:02:35+00:00",
+    "summary": "Heated Rivalry: Climate Change Could Produce a Surplus of Male Alligators&nbsp;&nbsp;The Good Men Project",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.7054,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.7375,
+      "neutral": 0.2303,
+      "risk": 0.0321
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2JPU2JCc29hWENNcC0wN3JKazUtZGtmWTA2MXdPeWk2dVdyai1pT1ZBdUhyQjgzb2FtSlN4eE40ZFhMMU1Obm5wdTFNeEwya0xCVWZzQVg3azZEQzdxVDBHU3lUazhhTUktZTNnNjZHUHV5TGd3cS1lRElHdjIycGxJdl9nS2lQYUJzWWd3ekRPdnROMGJaalFTdVRGMkJMZElUcDlPSXZ2cmZ6anQ1ZDYwOW4?oc=5",
+    "source_id": "google_news_climate",
+    "title": "The Late Don McLean On Climate Change, Touring As An Old Guy, More - Forbes",
+    "published_at": "2026-12-27T15:00:55+00:00",
+    "summary": "The Late Don McLean On Climate Change, Touring As An Old Guy, More&nbsp;&nbsp;Forbes",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.1274,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.2641,
+      "neutral": 0.5991,
+      "risk": 0.1367
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPUWhIdG82NFQwRm00Y3pXSzBSTEgwWV93UktBS0t1TGpDeGYzTW9tLXVRMnJHWklQSjZMYmpnOFRqb3YzazdPaU5TanNxTm5oWmw4WEZZN2x5TE9LanVrTUFTdzBWcXRjUmJYdXV1TklLNTlxZ3hHdkNYTVQzZWp0MU0wRGtNZ3ZaZFJwLUtGQ29HWDFtY1lqdE4xelNhN1VOMEpsVlk3ZlVnc1h0c0hIdTFseHFmOHppSm11alcxWFk2QUpjS3FGbTkyM0VoajExX1JlUFY2OVU0d3FYTlp0UXpRcUZmaThIa0ZzWGdWVmQ5bnJhamZxMGFpVFdxSGFlcVhxbGQtVTd6Ynh4OTNZUjIxS3dlSzd5V25XelhRWS1QeFFDTlBJaQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Strong +SOI = Intense El Nino Climate BUT Subsurface Waters Are Cooling...An End to El Nino on Horizon? - Climate Impact Company",
+    "published_at": "2026-12-27T14:56:25+00:00",
+    "summary": "Strong +SOI = Intense El Nino Climate BUT Subsurface Waters Are Cooling...An End to El Nino on Horizon?&nbsp;&nbsp;Climate Impact Company",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.2826,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3801,
+      "neutral": 0.5224,
+      "risk": 0.0975
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDVkTFkzeUhXbnNmQTJmVDVzT00tUnZIQ1l4R3l2aUFIeGdNR0xleWlCWXJud09LWTNyXzNiam1YQnlzQjdLVXJCZU8td1F1czVYRU5FZEk4ZC1IQmNwUE1qZWRyQWdkaWNPdkl1dk5QLVRIYjZUQjI5cVZQaXJNMmx0WG0xdzlKSDM2aWlhQzFSZ1E?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Northern Hemisphere Soil Richness Varied With Canopy and Climate - Bioengineer.org",
+    "published_at": "2026-12-27T14:51:05+00:00",
+    "summary": "Northern Hemisphere Soil Richness Varied With Canopy and Climate&nbsp;&nbsp;Bioengineer.org",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.2058,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3272,
+      "neutral": 0.5514,
+      "risk": 0.1214
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPblg5UFVnb0RSMXdOQjI2WVpIY3lvYlBfZnl4aFQyWWpYVE5NM19aYVZfUVFZekpTSklFVDlicFE1X3BOUDBvRDZhMlNFd0NHLW1aNWo0aXhIR3BJcFNtbWxHYnZBSTcxdGtYV0I3Q3dhU0RGTEZ2V09ZbkZPUWFpTkVqUm9QR25qbmRyTjl6VkhRMG84d1pvQUtjejZwUGFIWVFHSklJaEpMejhiS01oS2dwOXBib3JEbm9DMGJib2lwd0ZrRXd0aGx6dV9KVEdOc1RfeWh0cTllcUF0Ml84bEEySGZMb05ZdDZfb0tRQ2xOMHNOSzBCSWpTRUF0TWVNUlNqdHgwUHFSbDB4UXFLNGozZVp0MVBSVVRyNHZ3?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Howard Lutnick, Commerce Department Secretary, is seen in a screenshot from a video about climate change posted on his X account on Dec. 21, 2026. - The Lufkin Daily News",
+    "published_at": "2026-12-27T14:34:43+00:00",
+    "summary": "Howard Lutnick, Commerce Department Secretary, is seen in a screenshot from a video about climate change posted on his X account on Dec. 21, 2026.&nbsp;&nbsp;The Lufkin Daily News",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.0131,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1026,
+      "neutral": 0.8079,
+      "risk": 0.0895
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeHUwdkpZZGlBamNNN09ORFZ2Q2lBbVBDU2JtSG1BU0NkVzdrWW9xam4wR3BOS3BiU0doTEVHWnFUbzZCcExqT0NaZGJYQmg5VVRKY0JJRy1QLWstd3NrS3hyTzJldmlGVDU1N21JdDdKQkc5T1lXaWtEc1BQSE5EYnNYVE92MThMekRXOTlRQXZfNFBIV1lTY19jMzN6cDc0N0UxcW01ZW4?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Howard Lutnick mocks climate science. Scientists push back - USA Today",
+    "published_at": "2026-12-27T14:34:00+00:00",
+    "summary": "Howard Lutnick mocks climate science. Scientists push back&nbsp;&nbsp;USA Today",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.2808,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0365,
+      "neutral": 0.6463,
+      "risk": 0.3173
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hSVBFcGRjWTNBZXB5QTg1VVlnV1pueGF0NDh4N0VZemlEMnRkWGgzOU1qejFjaUVUQ2FKdDF2VGE4Q2ktOXlDLUllTGVUTnVBV0pSUHRlNzR2MU1mUWJnbmljX25ZRGtuZHpEaTNacm5FdWVmUHdMOWw0RlFqQQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Bangladesh’s climate migrants - New Age BD",
+    "published_at": "2026-12-27T13:15:35+00:00",
+    "summary": "Bangladesh’s climate migrants&nbsp;&nbsp;New Age BD",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.006,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.2421,
+      "neutral": 0.5218,
+      "risk": 0.2361
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDlrVVpocVROaXd0Sk5iNFZMdGktaEdYM1BlRTd3YWtMSGZnV2ZGYmw4LUREdVUzMlZOZ0w2YXcwWTZMNnFyUUFBa3JlcWZyZHdlbWpUNWFzQU1RUU01RXJnVVJjemR4ZWdicjRDNktXeV9BWmwwLXZnUWRvNEZhS2VWdXI3X1BpMEduWEFRT2RncVJkeHlmSGxCaW9wczRRRG9CN0xfcw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Cobb climate summary & weather forecast for Sunday, December 27, 2026 - Cobb Courier",
+    "published_at": "2026-12-27T13:01:22+00:00",
+    "summary": "Cobb climate summary & weather forecast for Sunday, December 27, 2026&nbsp;&nbsp;Cobb Courier",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.1238,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1828,
+      "neutral": 0.5106,
+      "risk": 0.3066
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
+    "source_id": "guardian_environment",
+    "title": "Natural return: New Yorkers can now choose to be composted after death",
+    "published_at": "2026-12-27T13:00:51+00:00",
+    "summary": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique pathAbout 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more attractively termed by Green-Wood Cemetery as “natural return”.Four years after the practice was legalized by the state of New York, the majestic, neo-gothic, gated, 193-hectare (478-acre) Brooklyn cemetery, resting place to 580,000 people s",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.9245,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.933,
+      "neutral": 0.0585,
+      "risk": 0.0085
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vdE9jOUJRQXNUQ1puaE5aem1wbEhrTWNzWHVpNXdTTzZ2QkhtOFFRUU9tc2ZOcXZ6Yy1rN2E4Nm1kRllRSUpRT3BZbTJjZVBYNE9JdVkxZjdocDlCZ29DUnJKcGpwUmR1OEs3ZlF2SnNSX3d0T2c?oc=5",
+    "source_id": "google_news_climate",
+    "title": "From Climate Ambition to Delivery: Building Systems Needed for Transition - Business Plus",
+    "published_at": "2026-12-27T12:03:43+00:00",
+    "summary": "From Climate Ambition to Delivery: Building Systems Needed for Transition&nbsp;&nbsp;Business Plus",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.341,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3653,
+      "neutral": 0.6104,
+      "risk": 0.0243
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUUtNTVVnZENsOFcyaFRkUGIycmRKMnRWX0ZEOEhKWFMxT3NGX1ZiejRlNmpGeDZ5M2tMNmx0dTBCQks0RVp0SndTOGJOdVRIbFI3RkE5d01NOTl1Y0g1LTI1SFBLMU9vdUtjV0RudjBkU21HWVJIQmg2Wnp4NmdqVkNNSTdWdzVYMThEeFFVMGpraEFRanhHWlZjNjhfNXZLR3BNeVdTdFgyNFFHaU9RZtIBsAFBVV95cUxOUUtNTVVnZENsOFcyaFRkUGIycmRKMnRWX0ZEOEhKWFMxT3NGX1ZiejRlNmpGeDZ5M2tMNmx0dTBCQks0RVp0SndTOGJOdVRIbFI3RkE5d01NOTl1Y0g1LTI1SFBLMU9vdUtjV0RudjBkU21HWVJIQmg2Wnp4NmdqVkNNSTdWdzVYMThEeFFVMGpraEFRanhHWlZjNjhfNXZLR3BNeVdTdFgyNFFHaU9RZg?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate change could reshape where Chinese milk vetch thrives in rice paddies | Newswise - Newswise",
+    "published_at": "2026-12-27T10:55:00+00:00",
+    "summary": "Climate change could reshape where Chinese milk vetch thrives in rice paddies | Newswise&nbsp;&nbsp;Newswise",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.6252,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0643,
+      "neutral": 0.2462,
+      "risk": 0.6895
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU0F4bkEtYTB5V2taVnNTcTkyVGl3QmlnTE5Ybk1RU1RhaFVNTEpVN28yN2kyWnE1X21QVGM4ck5CdzlDeXFVLXRyYVdjWVhqT0VvdnB3MzVvX0ZMWF9DVThHUXRaYXZtVWFzOE15eDNCT19qc3ZRbnd1U3VoMjZRNV9R?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change Is Coming for Your Cup of Coffee - WIRED",
+    "published_at": "2026-12-27T10:30:00+00:00",
+    "summary": "Climate Change Is Coming for Your Cup of Coffee&nbsp;&nbsp;WIRED",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.1272,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1597,
+      "neutral": 0.5534,
+      "risk": 0.2869
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN1dXdHp3czQwTUNnZjliUm03Q09JdTZXX2wtQkhXSUZjMHJVcF94UEI4VTdkcDZpSkkwUC1jUllhMmx6Y1VNdlBqYXVDYTJJLUFsbFNVamY3RHBMejg0RS0xLUh5Y2UwZzZNYzN3T0Z3MHRGQVVSeHJuRG9obTdlWkt5M0ptTU9oY1cyRXdOMjVadk5wemtuUHlFRQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate - The New York Times",
+    "published_at": "2026-12-27T10:01:40+00:00",
+    "summary": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate&nbsp;&nbsp;The New York Times",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.4128,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0418,
+      "neutral": 0.5036,
+      "risk": 0.4546
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNEJGb284bFhsMC16SUxuYlQ3UWk2em1HQ096WkFhUWpxTFYxLTB3aW9lZWhRUjRMMEFlTlJ1ajVSVlE4SDlCRDAyd0lrM2p3SzJSYmszWUI5UzR0VV9GVi1Jak9fcEd6SHdHbkdPTU5ENzFXTjVqNXgzdE5UdV92SmJJWWtPQ3QxcFB2QldqZHdFcV9sbTc5dS1JVWRIb2hwYzlMamJVSEdzWjN5?oc=5",
+    "source_id": "google_news_climate",
+    "title": "What cuts to agricultural funding mean for your food - The Washington Post",
+    "published_at": "2026-12-27T10:01:35+00:00",
+    "summary": "What cuts to agricultural funding mean for your food&nbsp;&nbsp;The Washington Post",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.3335,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1065,
+      "neutral": 0.4535,
+      "risk": 0.44
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVGZQa3hYam9ObFdMaHF2RjJ4NDR2MnIyTk5fMFRITnZtOWtiZDVwcWRJdnBfMUZYVU9UMjR3b1A5MS1uQmJhRDJzSnp6TmJpRGJZLUl6TXJpY2VQQXhYQ0pwYXhmTWNlZ1BnNDhYbzVLcFVxMkpVMkpMb09xbDExMkk4WU5GQQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek - Inside Climate News",
+    "published_at": "2026-12-27T10:00:00+00:00",
+    "summary": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek&nbsp;&nbsp;Inside Climate News",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.4377,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.5079,
+      "neutral": 0.4219,
+      "risk": 0.0702
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
+    "source_id": "inside_climate_news",
+    "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
+    "published_at": "2026-12-27T10:00:00+00:00",
+    "summary": "MISSOULA, Mont.—The recent history of Montana’s Ninemile Valley is, as with so many other places in the West, one of extraction. In the late 19th century, settlers discovered gold in northwestern Montana, deposited in the remains of the prehistoric Lake Missoula by the massive receding glaciers at the end of the last ice age. Miners [&#8230;]",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.6069,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.6602,
+      "neutral": 0.2866,
+      "risk": 0.0533
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWx4a3prdnF1QjdFb25ZeHl2MmJ3aDU3d1JyWFd1R05xTkIwaWZJblZCbDQ1TU5MbVRGV1dnYmJ1bzRFVExKWkFDX0k1RVZNN0FHaWpLUDIyaUJLYk1PWXRFSXowNWhVTVNfZFJyTkU1bU5MWVhxR2JtTmt0eWo0VEttV1p4UzA0?oc=5",
+    "source_id": "google_news_climate",
+    "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas - Inside Climate News",
+    "published_at": "2026-12-27T09:55:00+00:00",
+    "summary": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas&nbsp;&nbsp;Inside Climate News",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.182,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.2641,
+      "neutral": 0.6539,
+      "risk": 0.0821
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+    "source_id": "inside_climate_news",
+    "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
+    "published_at": "2026-12-27T09:55:00+00:00",
+    "summary": "Read this article in Chinese 阅读本文中文版. Near the banks of the Yellow River in China’s Inner Mongolia, a chemical plant recently began operations that could alter Earth’s atmospheric chemistry for the next 1,000 years. Located in an industrial park on the outskirts of Hohhot, the plant started producing sulfur hexafluoride—known as SF6—in September. The synthetic gas [&#8230;]",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.8076,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.8216,
+      "neutral": 0.1644,
+      "risk": 0.014
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93/",
+    "source_id": "inside_climate_news",
+    "title": "中国大幅扩产全球最强效温室气体",
+    "published_at": "2026-12-27T09:50:00+00:00",
+    "summary": "Read this article in&#160;English. 在中国内蒙古的黄河岸边，一座化工厂最近刚刚投产。这里生产的气体一旦进入大气，就会改变地球大气的化学组成，影响长达千年。 9月投产这座新工厂位于呼和浩特郊外的一处工业园区，主要产品之一是六氟化硫（SF₆）。这种合成气体是高压电气设备的绝缘介质，在半导体芯片制造中的应用也越来越多。然而，六氟化硫是全球最强效的温室气体。按相同重量计算，它滞留热量的能力是二氧化碳的24,300倍，而且可在大气中存留约一千年。 内蒙古科美特电子材料公司的这座工厂六氟化硫年产能为1.2万公吨，这只是两期项目的一期工程。如果工厂满负荷生产，且其产出的气体最终全部进入大气，那么一年产量所造成的气候影响，相当于6800万辆汽车或77座燃煤电厂每年的温室气体排放。 不仅于此，过去一年，中国有三个六氟化硫新建或扩建项目投产，内蒙古科美特是其中规模最大的一座。中国东部的山东省最近批准了一个扩建项目，东南沿海的福建省还有一个项目正在申请运营许可。 这些新建成和拟建的工厂加在一起，将使中国的六氟化硫产能接近翻倍。如果所有拟建项目全部建成，现有和新增工厂全部满负",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.0942,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.2646,
+      "neutral": 0.565,
+      "risk": 0.1704
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3B6YjdyM3dIbDkzdFNNMW4zU1RnVEtvNDZPbC1BMjRNNWJMVU8tUzlpTVcyelczZGlLdTNOOWQ2ZUk2M0FFMGFZN1dBc1ZyaDNUY3NZTzlRUmdfejgwU0xMYkxwMDV2V0Z1WGhrUWd1VVI5UUZOanZJWEVVekVlbHVKVi01OGpFbzdHUENTVXZzd1FiTEdrdUIyeWFZS0xF?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Experts: Warning signs everywhere as climate extremes pummel UK nature - Yahoo",
+    "published_at": "2026-12-27T08:48:40+00:00",
+    "summary": "Experts: Warning signs everywhere as climate extremes pummel UK nature&nbsp;&nbsp;Yahoo",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.9339,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0092,
+      "neutral": 0.0477,
+      "risk": 0.9431
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOTlmSGhVRVF6Qzlnd3NaelNNMThUbmpGV1NNM2owakJXX0JTdzVyd1o1WVctcUNUdFN3aWRpYnllcndRRVEybnlzMEZUVmNPZXMtazlNMklnMnZoX3k1ajFiV2pZOW9NU0FSWjFEYTcyd3dRZGw4QlNiUmQyb1FIX3NjckJiWU4zVTByenJMbGVuUkZ3ckE?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate change is shrinking world’s water supply - Gulf Today",
+    "published_at": "2026-12-27T08:07:16+00:00",
+    "summary": "Climate change is shrinking world’s water supply&nbsp;&nbsp;Gulf Today",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.8282,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0133,
+      "neutral": 0.1452,
+      "risk": 0.8415
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yNXY0WURSMUtYSXJfcWUyTXB3UHcxN0Fxb3pPMXFDOVBzMXNvVXdKdmpNb0F3Q0tyUjFNdlk5VDZOd01HWDFFM1FKNnM4VGF4bmo1SHpKbndKcUE?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Rise in rare bird sightings part of climate change - BBC",
+    "published_at": "2026-12-27T07:08:19+00:00",
+    "summary": "Rise in rare bird sightings part of climate change&nbsp;&nbsp;BBC",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.5184,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0686,
+      "neutral": 0.3444,
+      "risk": 0.587
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmd3aDFHMFZ6VFNHWU9ZTU5uc3ZSbzFoSjRHWk5mcWM1Y0hQcGJ4WUcwdGlWWGRLQ28xZVZoS0JwWU1DUktheDJ1eTBJYTh6VDl4LXZFalQ5NUZVaEpfZUFwaXRNMUM0V0VGbV9EWWN3WjVSZE5qQ1RELUh4bjBYaEhNNzlKLXkzbjhDV0I0VXRfMF9peDN0WUE2LXJaWkdFSXNkc0RFM2J5ekt0ektLVjFR?oc=5",
+    "source_id": "google_news_climate",
+    "title": "What happened in Türkiye? Picking through the wreckage of Cop31 - The Guardian",
+    "published_at": "2026-12-27T07:02:00+00:00",
+    "summary": "What happened in Türkiye? Picking through the wreckage of Cop31&nbsp;&nbsp;The Guardian",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.2328,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1705,
+      "neutral": 0.4262,
+      "risk": 0.4033
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+    "source_id": "guardian_environment",
+    "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
+    "published_at": "2026-12-27T06:21:25+00:00",
+    "summary": "Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s westGet our breaking news email, free app or daily news podcastQueenslanders are bracing for their first cyclone of the season, as households at the other end of the country prepare for catastrophic fire danger forecast for next week.Meteorologist Jonathan How said a tropical low developing off the Cape York peninsula was expected to form a tropical cyclone later on Sunday. ",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.9633,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0059,
+      "neutral": 0.025,
+      "risk": 0.9692
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUkZZSFA0cWJ4clg4eWV3QjlEVkZVbHhKYjF2RlQ2LTEyVm9GZUh6QXhGTXppemRnRXJIanN0b3hySHpxOHgyekdBVUg4N3hyRUZCSGluTGpheTliaGdCMzFVQzZleTZjOG5KNGplUDNpWHZJby1SUXJNX2hSVjNTZkstdUF2NUxueXpabWw3aG4yNExSSmVscDlB?oc=5",
+    "source_id": "google_news_climate",
+    "title": "In Four Peruvian Cities, Climate Patterns Track Allergen Sensitization - Bioengineer.org",
+    "published_at": "2026-12-27T05:29:03+00:00",
+    "summary": "In Four Peruvian Cities, Climate Patterns Track Allergen Sensitization&nbsp;&nbsp;Bioengineer.org",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.26,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3282,
+      "neutral": 0.6037,
+      "risk": 0.0682
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeWVvNFB0VWJ6dXY2SVRxX2hRQWExYjVzSGxrQnBBUzgzR3pMc0FkZFdxai0xM0hOcTR4d3FTSDZzdWJ6Q1owWDd4QW90LVVuNkVrR3pzUGVOWmdoZHZRdTJPZFAtdmtwYXVfVVMyOWlPTVJKNW02T3V3Z2RGd3ZMR2lKLTBIR09xMi1CNDRXNjhZMjV6ZlUyM2tNZWNWSWJNbmJFWTN3VWZsTnA4b083RGl3Y1pOWWZSZHdNdUVfWUZxQTZ5NW5R?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Daily Low Temperature in Minneapolis December 27 2026 - Robinhood",
+    "published_at": "2026-12-27T05:09:09+00:00",
+    "summary": "Daily Low Temperature in Minneapolis December 27 2026&nbsp;&nbsp;Robinhood",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.1402,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3355,
+      "neutral": 0.4692,
+      "risk": 0.1953
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3ZaREtHR1JZcHJ5TktXZzdreml1bW1xUVRBRkRQZVhxalJaT2VLaWcxTVJEV2JWNWRxLXpDT29mQ05Wd2R3cFFBVUJ4SVhvazNRNkhpODZtOGtwRk9LekF2VlVnUnFnSjdiakhHZmFFWUR1UU9zM2twVjZ2S1Rva0dsT3c?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Private equity deal with corporate climate data group causes investor disquiet - Financial Times",
+    "published_at": "2026-12-27T05:01:06+00:00",
+    "summary": "Private equity deal with corporate climate data group causes investor disquiet&nbsp;&nbsp;Financial Times",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.8445,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0264,
+      "neutral": 0.1027,
+      "risk": 0.8709
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYmdJTTJtQkxud09jZUhKQUszS01FY0lkbFllZFVpTzlxU3FTUl9aTmc4SzdCYWVOUWxqcHkzVnpHaWd5em40M2RyTkRXSjVHTklvYTlTMzZfcjNuZ3hQMTlMUFlWOTlJQTUyTl9JcGVza1pBSF9tNXliQ2VBM1FVZkZaU3VTcE9aVmZDY2NoN1oyb0dMemQzVmpMS3FLZ1VaMlhRajBLMmRtMk5rWThNbjZhTFlOTjB5bHVRV0JvTmF0a3JT?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers - CleanTechnica",
+    "published_at": "2026-12-27T04:48:11+00:00",
+    "summary": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers&nbsp;&nbsp;CleanTechnica",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.5311,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.584,
+      "neutral": 0.3631,
+      "risk": 0.0529
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/",
+    "source_id": "cleantechnica",
+    "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
+    "published_at": "2026-12-27T04:48:11+00:00",
+    "summary": "I&#8217;ve been driving electric for 15 years, and lately I&#8217;ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates voters. It sounds especially strange because the current administration has slowed many clean energy initiatives here. But I think   ... [continued]\nThe post Climate Has Won Electricity &#038; Transportation, The Next Phase Needs More Doers, Fewer Talkers appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.7158,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.7358,
+      "neutral": 0.2442,
+      "risk": 0.02
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
+    "source_id": "cleantechnica",
+    "title": "XPENG YoYo Offers Business Class Level Robotaxi Service",
+    "published_at": "2026-12-27T04:11:45+00:00",
+    "summary": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was accompanied by my friend Dan Caesar of Electric Vehicles Global, who you may remember from the Fully Charged Show/Everything Electric. In   ... [continued]\nThe post XPENG YoYo Offers Business Class Level Robotaxi Service appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.8671,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.8811,
+      "neutral": 0.1049,
+      "risk": 0.014
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
+    "source_id": "cleantechnica",
+    "title": "Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)",
+    "published_at": "2026-12-27T04:10:46+00:00",
+    "summary": "A brickworks in the UK plans to replace its gas-fired kilns with green hydrogen, laying the groundwork to decarbonize other facilities around the world\nThe post Europe&#8217;s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too) appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.9473,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.952,
+      "neutral": 0.0433,
+      "risk": 0.0047
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcGw2ZlNhd0IwQUxqenVTLVQyWldTSWZTQm9qMDRYLWRrZjNENGdfRGhld21pUG1PQUIyU0pLSnR4Y3hTeHIyX1hnMVdNWVBwNDg3WDZMbDNtQXVicjVtSzFWdy1XWDhGYWZYX2d6MVdRYmZ4SEprS2JFNHQ0UTN6cHphckVKaDRhVVdqQVZtczNjQncxN0lpMmtlYw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Howard Lutnick Blasts Climate Change Advocates, Says COVID-19 Lockdowns Made Him Question Global Warming: ‘Climate Science Is Climate Religion’ - Yahoo",
+    "published_at": "2026-12-27T03:30:00+00:00",
+    "summary": "Howard Lutnick Blasts Climate Change Advocates, Says COVID-19 Lockdowns Made Him Question Global Warming: ‘Climate Science Is Climate Religion’&nbsp;&nbsp;Yahoo",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.1917,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.129,
+      "neutral": 0.5503,
+      "risk": 0.3207
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
+    "source_id": "cleantechnica",
+    "title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?",
+    "published_at": "2026-12-27T03:24:14+00:00",
+    "summary": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI&#8217;s Colossus in Memphis, and in less than three years the buildout has spread into Mississippi, down to Starbase in Texas, and out to the Arizona desert, with solar-powered data   ... [continued]\nThe post SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate? appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.9491,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.9559,
+      "neutral": 0.0373,
+      "risk": 0.0068
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObUdTcFQxc1J2UXJmdWJtZHY3NElCNXRHa2V0RmJvVFJENHB2MmVLbXNMd1pYVlpwWUJ6TWhDLTc4SHhLNE9VeDVFX01SY2tMM2x2X2ZXVllOTkhWek02MVRETXZfYTdOcHZicGlLY1pMTE1oR3FLSTQxem1ydkx6SS1UY2dURTUxeVZKTkFmSTNZQQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Billionaires Climate Club: Enough $$$ to Save Us? - The Good Men Project",
+    "published_at": "2026-12-27T02:33:03+00:00",
+    "summary": "Billionaires Climate Club: Enough $$$ to Save Us?&nbsp;&nbsp;The Good Men Project",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.7781,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.805,
+      "neutral": 0.1681,
+      "risk": 0.0269
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPV096SW5CR2ttYTdDNDg5RzdHazRHd1hZQWtCUTl2TTZLYTVzeTF0ejE3amIzZGJzZnc3SHk2emdJa1VlN3RtTXlxazlOQ1lFMU9pV3BYQXBnQ2lDSUhBSUhSdTJzdkFKR2dMbWMxd2liOFJVTW9ISUJweE1tNW9KVUg5c0tYLURjYTN1VDlOb0U1ckVhTzYxcDNhbnBncXloV1kyc2lrMlpfbTZMWlJyRmJMRzJ5bVFfUDdQT2hzRmZKWEItdlpDeTlsZ3BSUzNTdC1iVWRjeHJ3THVXQ3ozM3JPTHZobFc5WDBBREttUzhIRHJBN3VManJnbDRxams?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Beyond the Barometer: 2026's notable weather and climate events across southern Wisconsin - Channel 3000",
+    "published_at": "2026-12-26T22:45:00+00:00",
+    "summary": "Beyond the Barometer: 2026's notable weather and climate events across southern Wisconsin&nbsp;&nbsp;Channel 3000",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.3683,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.4092,
+      "neutral": 0.5499,
+      "risk": 0.0409
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHBMVG5COXh1WG9zUkpHU3hLMXVWQmhuaC1vTzdEeXBzZ3BLTl9nN0hsTVJzUHpwdkVZVV9ZU2xQQndNMHlaV2lPYXdRRzJIUVRiX1hlb0NPMWdJQ0luUVdvdDBuOF9GRHd3bmJOdF9DdlhSc2NiVk9CMm9xaVpZWkFyMmxDNmdUWjJv?oc=5",
+    "source_id": "google_news_climate",
+    "title": "12 Months Of Climate Stories For You To Savor - CleanTechnica",
+    "published_at": "2026-12-26T22:39:09+00:00",
+    "summary": "12 Months Of Climate Stories For You To Savor&nbsp;&nbsp;CleanTechnica",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.3829,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.4386,
+      "neutral": 0.5057,
+      "risk": 0.0557
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor/",
+    "source_id": "cleantechnica",
+    "title": "12 Months Of Climate Stories For You To Savor",
+    "published_at": "2026-12-26T22:39:09+00:00",
+    "summary": "As 2026 comes to a close, it would be easy to dismiss climate stories due to the stormy, fierce political climate in the United States. Yet, even though it was often interrupted, climate progress became much more evident as the year progressed. Here are a dozen climate stories that may   ... [continued]\nThe post 12 Months Of Climate Stories For You To Savor appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.2208,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.2924,
+      "neutral": 0.636,
+      "risk": 0.0716
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNTdzR3Zzc3J4Y21Ldl9DR2c5X05NYkFKUF91cDdPeWxKXzgtUGJmTGtQRWo0RGM5MEQyaWZ0SDA2VVp4amQxbnk1aHYyb0VaUUxZZDRycWRrZkJZZllxbHltZXpobm9QbUR6aFVSLTV6VXVROGR2SmNoLV9CaUlISUs5VUpsWlJ0RWg2WEFLWTVHRmJVSjlOZXZaa29MNlBQRWpLSkNNREdLTzA4b1FSQTFMXy1RcnQ4cG52RUdKVV8xTm5XMlU1RDJuLXF3SWIwQXRlR1FMVE1KVHBhMHRYa0NKSkE?oc=5",
+    "source_id": "google_news_climate",
+    "title": "New low-THC hemp fiber cultivar flourishes in NYS climate - TheDailyNewsOnline.com",
+    "published_at": "2026-12-26T22:00:00+00:00",
+    "summary": "New low-THC hemp fiber cultivar flourishes in NYS climate&nbsp;&nbsp;TheDailyNewsOnline.com",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.6594,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.7211,
+      "neutral": 0.2173,
+      "risk": 0.0617
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTFJxYnFCdlhFcXVnaEt6M2c0RkdnOTE2ZHhWN21vZk9IMWlQcHNBbDJmZlFHYzZhM2pWYkJ6OW5kdnhNUWI2WHdoVjU1S2cyTlduVk5VRnpyeFJIQWhYRngwb1pCQ0hja19lNmh6bVhJTmlpb0xtRzA3ZUpoWDgtQ3RsaGpWS3BRemZwZTBnZEpWR1MtU2c?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Why China Deserves Global Recognition for Its Climate Progress - Alwihda Info",
+    "published_at": "2026-12-26T21:41:45+00:00",
+    "summary": "Why China Deserves Global Recognition for Its Climate Progress&nbsp;&nbsp;Alwihda Info",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.0998,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1359,
+      "neutral": 0.8279,
+      "risk": 0.0361
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWUlWRnZBVTl4d3pPN0lSNE1ubUFxREg2d3ZBWEltZ2REOXp4eFlOQlNKcDdQa1BLeWVZaU14QkFId3lHMV9QVGFoZDJ1SGhTYmZjSEpYZXFfYzVNaFdYcWFfZDdKSkE0RGE1WlpjQmo5dFpMQXRvZHNTUEZReTVIZmtZNnI4SVRkV0E?oc=5",
+    "source_id": "google_news_climate",
+    "title": "The UN's next leader must hold the line on climate - Nikkei Asia",
+    "published_at": "2026-12-26T20:05:00+00:00",
+    "summary": "The UN's next leader must hold the line on climate&nbsp;&nbsp;Nikkei Asia",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.0229,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0586,
+      "neutral": 0.9056,
+      "risk": 0.0357
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/26/wind-power-repowering-us-energy-policy/",
+    "source_id": "cleantechnica",
+    "title": "Don’t Count The US Wind Industry Out Yet",
+    "published_at": "2026-12-26T19:20:01+00:00",
+    "summary": "Twenty-five powerful new wind turbines at the Gorganza Ridge Wind Farm in California have replaced 161 older turbines to generate far more wind power from far less land\nThe post Don&#8217;t Count The US Wind Industry Out Yet appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.9237,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.9285,
+      "neutral": 0.0667,
+      "risk": 0.0048
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRldLaTBpM0NPSzh1ZWpjVlNhOWdsUzdMaTlLNVlHRDg3TkZDR0ZGMVBaT0RFMHlULTB5Mmt0OF9qdjhkaE02T3VwdnZZNU5PeTYtd3ZtSkZOeVRpUVBVVURXem1CNjRndWVFek5uWEZjbzVTUzB2QlF3SlBxeWRNemhwLVVVQXJJYnNTR2JScEU5dERCdGZkUkh6OXV0Y3hocnV4aVN6OWpPNGxwVllrdl9fS3V0TmtCb29Id2E1QWZrcUk2VzRWSm1fWGNYcDFqX1dOSW5MWE5qTm9TZ2xSMW5VUUJFZw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate extremes wreaked havoc on Wyoming in 2026 - The Sheridan Press",
+    "published_at": "2026-12-26T19:00:00+00:00",
+    "summary": "Climate extremes wreaked havoc on Wyoming in 2026&nbsp;&nbsp;The Sheridan Press",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.9282,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0131,
+      "neutral": 0.0456,
+      "risk": 0.9413
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CNmZFYUVDOW5FbVFQcXBlQVk1VkczMlJLMnNxVzdsTnN3Q2NBdUpkc1NBWmptSHBJd1hFeTJQb1dsNlpWWDFxMnhKdGdJOWhmbC1iNmg4dHMtU09LcGVfZGp2WS1pYk5BTmM0WTFwYWpxMDU1STJxZUN6U2Y?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Africa – Climate : Only 4% of global funding captured - Africa24 TV",
+    "published_at": "2026-12-26T18:51:27+00:00",
+    "summary": "Africa – Climate : Only 4% of global funding captured&nbsp;&nbsp;Africa24 TV",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.5774,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.6075,
+      "neutral": 0.3624,
+      "risk": 0.0301
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFNaQWloVGhZTzhSekJEVkwyUV82ejROV1pIWm1tTW56dDA3aXFraUNHcVJudGI5a19rVTlPMzhVeS0tb2JMVlk0SE9pQXQ2ZjJRLVNuMU5BWXlWVm5wTExSc3c5blV2dklxLVJZWURoeGdvLThvdTRCcnFsZnVGYi1XSXAxVW1GUEhHV1NIM2ZDQVVKNDVhd3pWSGVGZS1OQW1qWldwOFFHZTNMTE1PUG1n?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Wisconsin climate shattered records in 2026, and an odd ’27 is likely - Wausau Pilot & Review",
+    "published_at": "2026-12-26T18:06:00+00:00",
+    "summary": "Wisconsin climate shattered records in 2026, and an odd ’27 is likely&nbsp;&nbsp;Wausau Pilot & Review",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.48,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0956,
+      "neutral": 0.3288,
+      "risk": 0.5756
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZW9IUzM2cmVHNVpfaUlRUUZEc3U0cWtrcVpFQ0RVZmpYSUR3STJKZ19OV3prcWhWRnZkcmlPaE9YWGt2N0QzQ0xNU2R6X1puNmJFWUdxRndvcjBCazdvRVNQdlRETmxiTTZWRmhaM1VEUGZCWnZZb0FweFZkdTcwNkl2SDMyeHlnTVQyVUk3RWk?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Super El Niño Could End “Climate Hushing” In The US - CleanTechnica",
+    "published_at": "2026-12-26T17:32:28+00:00",
+    "summary": "Super El Niño Could End “Climate Hushing” In The US&nbsp;&nbsp;CleanTechnica",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.8079,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0382,
+      "neutral": 0.1157,
+      "risk": 0.8461
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/26/super-el-nino-could-end-climate-hushing-in-the-us/",
+    "source_id": "cleantechnica",
+    "title": "Super El Niño Could End “Climate Hushing” In The US",
+    "published_at": "2026-12-26T17:32:28+00:00",
+    "summary": "I live in Florida, where the DeSantis administration has banned any discussion of climate change from all official communications. School children in Florida are forbidden to learn about alterations in the Earth’s climate, on the theory that public funds should not be wasted on such “woke” nonsense. DeSantis and his   ... [continued]\nThe post Super El Niño Could End “Climate Hushing” In The US appeared first on CleanTechnica.",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.8124,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0134,
+      "neutral": 0.1608,
+      "risk": 0.8258
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSlJkc0ZiLTlPR0NfRkJTai1EaFV0MzFUNE02REwtUzFfVFJzLVZxUWtLcGNsUTJKbFlickNPcXpVWTZDMU1OZmMtbmhvS1lZd3Jvd1lWZDIxUEN0QU5WQmJHUGxFWHRPTUJOeW1JVmJYSFFsaWxZM0l1TGJLdVVRYjh3dHlWWTByd0ZKZEZsOThtX0ZyTmFFRnhQMnJDMUYyUExJYmhfNVdJUF9E0gGyAUFVX3lxTE5ydm42UTRhcmRXNGtmaTNJY01tU001X1liSW90QTFkQjlFZW5WTVNORWtXbnZMRWZ5YTB5MDQ1dGg5cFI0VDBpR05EbnJVbjNIUEFySU1kai1rZGFDbEpjdlBEbTI5azBsdWhTLUh0MnpTQ1MzbWVyVVFpc2FaZExSTmpHTHFNX1hfZWY1cWtpcHpyZ1VlZVh3d2J3TlAzejFkN0ZkQjVhOXJSQkxiTXdmekE?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Massachusetts schools receive $37K for climate education - WWLP",
+    "published_at": "2026-12-26T16:50:10+00:00",
+    "summary": "Massachusetts schools receive $37K for climate education&nbsp;&nbsp;WWLP",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.8679,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.8796,
+      "neutral": 0.1087,
+      "risk": 0.0117
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM1o0STgtTzJxUGo1VDE4Mm45Z1VTMFo1cVN4eUViaWtqdmpLakZGVWxsLUprNk1tS05GVExnZnNya2xEcWYxZnZTeHRmQm9GRm5GY1NaV013UFNfUVRwQnl2RDRTdnQ4TFl4NkpucEUwZGJOUnRRbnNOeHpoSUFyOXoxN1IyUW9YNDRxMmJEdFN2NmRRTDFrQ2hVWlVGU0dzWEVVSWE5R0VYclJJQTV3d29Sdm53MUhPS0lnYkVpVVBjbWN2T0c3aWR2RmFBS1gyMV83Rzdn?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate-Resistant Crops Like Quinoa and Chickpeas Could Help as Climate Change Threatens Major Crops - Discover Magazine",
+    "published_at": "2026-12-26T15:05:46+00:00",
+    "summary": "Climate-Resistant Crops Like Quinoa and Chickpeas Could Help as Climate Change Threatens Major Crops&nbsp;&nbsp;Discover Magazine",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": -0.4969,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.1534,
+      "neutral": 0.1963,
+      "risk": 0.6503
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQajFXYVlYenctaU41TlBIdDVCU1BORk44N3NOLS1ncVZHM2dBRm5scHJPMkxwZjlMbWVQTjFDSm5nT29Gb0FoOVhqdWxWN3VBZXlkeHlkdEs4V00wdUdPdkdiZUg1SS1aRTdfcXNIaDVNNTY5ZlktTng2WWhSdTU0bmZfU3U1LWNwT3JrVDNoWjNvdjByemhPTG8zRHZtWmlGTUVGRGdsUjVqcVhyZWpyN2JvRk8zNUFrcUZmTm9UU1R6cU1FX3RBWjk5UHNKVVY3SFVPU1ZWTTRUUEFTZE5TZEo3em4yLTNBOU9xN0VycVFRQQ?oc=5",
     "source_id": "google_news_climate",
     "title": "Killeen reader says rapidly changing climate calls for action by officials - The Killeen Daily Herald",
@@ -1472,6 +2240,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeHR5Q253V3Z0NENKX1lER2ZVcHBlazBuekdEMnhlRFg4MGhRQkJ2aTBseE0xYXRwVHpsSjEwRTI4M1AxWXVsZHFpVFFkLXBuS3pSUm9tUG5ObTVDRW5HbERHMldMeGRhaXYzTE5TM0ZIUVdMUndITzFMOG96RVc0NmpqWnVmM2V3ZVlDRVg4cUxtNjdwQXdv?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Just Transition at COP31: Climate Equity Remains Elusive - Frontline Magazine",
+    "published_at": "2026-12-24T15:35:07+00:00",
+    "summary": "Just Transition at COP31: Climate Equity Remains Elusive&nbsp;&nbsp;Frontline Magazine",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.0743,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1433,
+      "neutral": 0.7877,
+      "risk": 0.069
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPR2Ywb2xEN0xBeDNuaFFJYmxSRkxURElYMnF2bElySlh3dDNlNVpDTXV6Z0pKQ3ZfYTlaRm1UbzhKb2FfSVdpc2hQMWticFlrVlM3X0NNdG1LMGhseEhUd0ZNU25XbVRtdjVzYmRSNWNraWUxVWVsZnJFRi1UUU5WYVAwUzRsQ21wNFg2Qjc4Mnk0Ql9tZFdBZlBZdTRYYnFRemFpOHFUVDk1OVFzdklZ?oc=5",
     "source_id": "google_news_climate",
     "title": "MIT at COP31: Progress Beyond the Negotiating Table - MIT Sloan",
@@ -1948,6 +2732,22 @@
       "opportunity": 0.1156,
       "neutral": 0.8519,
       "risk": 0.0325
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWV9wc1VPNUlhMEs3UHFYVDdycEtnbl9qUENRbUhEeml0ZmVrakhDSHJ6MFE1Q3daV0hVTHhQR0dBRGtQdmZBTF8zLVNTcC1DbDFlRFpVMkd1blo2dS1uWUZsWmdCWVhmWFRCYTJneF9zcVRFQUI3NXdpOWpTM01YSm1qZkhxeTQ2WUFOZ3hLZkVCQldYY3NWVVBBSzNGQkFUeXZfZWpyZldvREwy?oc=5",
+    "source_id": "google_news_climate",
+    "title": "As 2026 ends, Maryland is behind on its climate commitments. Here’s what’s next. - News From The States",
+    "published_at": "2026-12-24T11:50:02+00:00",
+    "summary": "As 2026 ends, Maryland is behind on its climate commitments. Here’s what’s next.&nbsp;&nbsp;News From The States",
+    "fetched_at": "2026-12-27T15:06:57.282186+00:00",
+    "sentiment_score": 0.1363,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1616,
+      "neutral": 0.8131,
+      "risk": 0.0253
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
