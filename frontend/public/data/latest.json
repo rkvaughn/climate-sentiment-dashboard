@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T15:07:06.987323+00:00",
+  "generated_at": "2026-12-28T18:38:21.996869+00:00",
   "model": "climatebert/distilroberta-base-climate-sentiment",
   "sources": {
     "carbon_brief": "Carbon Brief",
@@ -19,406 +19,406 @@
     "google_news_climate": "Google News — Climate"
   },
   "aggregation": {
-    "window_date": "2026-12-27",
-    "avg_score": 0.1031,
-    "article_count": 34,
-    "min_score": -0.9633,
-    "max_score": 0.9491,
+    "window_date": "2026-12-28",
+    "avg_score": -0.0598,
+    "article_count": 84,
+    "min_score": -0.9728,
+    "max_score": 0.9269,
     "label_counts": {
-      "opportunity": 11,
-      "risk": 6,
-      "neutral": 17
+      "opportunity": 25,
+      "risk": 28,
+      "neutral": 31
     }
   },
   "articles": [
     {
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaVVPS3hJVE9mM0xRSHpGSk9Jek9OeW8wSlNsQS1ZMlVONHlaenlfNTVMcHp4REQtRFM1ektQOUdZdEJWczNLdGlGX3J5a3QtSGNtTEUwVERmNGtGdm1SOFBGOEZfdjg0YnFVaDVoRkhETDY0bjB2YW1OcWd6WjlVZmxVaXlRM0dxVkl4elZENThER2YyZlJhUm1DMndDZzlDZDRUU2R2ei1yM1htZmJzbS1vWEZ3c3Br?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb3h3S0dhZlliRk9lMTZvcGdlQzRnZm0tRW1RbVN1NXFOeFVhLWR1VDFGTzVmZklWR1F4dXJMXzJ5LVdYTkQ2N3NBMjJzc29NSGpTUHdVdDY0UXFIQ3hKMjBDRndkX0lZVTFZUEpOaVg0TWcydlFjVzVoRXROSUtzNV8yMlJHUWV0dHBpeTloNmN4dUhrUWdZZ0pUQmJHMGwzVTJCbmFXc1c3UC1ocnRVTVEyY3RFS0JucHZaZFRhX1hIMVE?oc=5",
       "source_id": "google_news_climate",
-      "title": "Heated Rivalry: Climate Change Could Produce a Surplus of Male Alligators - The Good Men Project",
-      "published_at": "2026-12-27T15:02:35+00:00",
-      "sentiment_score": 0.7054,
-      "sentiment_label": "opportunity",
-      "probabilities": {
-        "opportunity": 0.7375,
-        "neutral": 0.2303,
-        "risk": 0.0321
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQU2JPU2JCc29hWENNcC0wN3JKazUtZGtmWTA2MXdPeWk2dVdyai1pT1ZBdUhyQjgzb2FtSlN4eE40ZFhMMU1Obm5wdTFNeEwya0xCVWZzQVg3azZEQzdxVDBHU3lUazhhTUktZTNnNjZHUHV5TGd3cS1lRElHdjIycGxJdl9nS2lQYUJzWWd3ekRPdnROMGJaalFTdVRGMkJMZElUcDlPSXZ2cmZ6anQ1ZDYwOW4?oc=5",
-      "source_id": "google_news_climate",
-      "title": "The Late Don McLean On Climate Change, Touring As An Old Guy, More - Forbes",
-      "published_at": "2026-12-27T15:00:55+00:00",
-      "sentiment_score": 0.1274,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.2641,
-        "neutral": 0.5991,
-        "risk": 0.1367
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPUWhIdG82NFQwRm00Y3pXSzBSTEgwWV93UktBS0t1TGpDeGYzTW9tLXVRMnJHWklQSjZMYmpnOFRqb3YzazdPaU5TanNxTm5oWmw4WEZZN2x5TE9LanVrTUFTdzBWcXRjUmJYdXV1TklLNTlxZ3hHdkNYTVQzZWp0MU0wRGtNZ3ZaZFJwLUtGQ29HWDFtY1lqdE4xelNhN1VOMEpsVlk3ZlVnc1h0c0hIdTFseHFmOHppSm11alcxWFk2QUpjS3FGbTkyM0VoajExX1JlUFY2OVU0d3FYTlp0UXpRcUZmaThIa0ZzWGdWVmQ5bnJhamZxMGFpVFdxSGFlcVhxbGQtVTd6Ynh4OTNZUjIxS3dlSzd5V25XelhRWS1QeFFDTlBJaQ?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Strong +SOI = Intense El Nino Climate BUT Subsurface Waters Are Cooling...An End to El Nino on Horizon? - Climate Impact Company",
-      "published_at": "2026-12-27T14:56:25+00:00",
-      "sentiment_score": 0.2826,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.3801,
-        "neutral": 0.5224,
-        "risk": 0.0975
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDVkTFkzeUhXbnNmQTJmVDVzT00tUnZIQ1l4R3l2aUFIeGdNR0xleWlCWXJud09LWTNyXzNiam1YQnlzQjdLVXJCZU8td1F1czVYRU5FZEk4ZC1IQmNwUE1qZWRyQWdkaWNPdkl1dk5QLVRIYjZUQjI5cVZQaXJNMmx0WG0xdzlKSDM2aWlhQzFSZ1E?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Northern Hemisphere Soil Richness Varied With Canopy and Climate - Bioengineer.org",
-      "published_at": "2026-12-27T14:51:05+00:00",
-      "sentiment_score": 0.2058,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.3272,
-        "neutral": 0.5514,
-        "risk": 0.1214
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPblg5UFVnb0RSMXdOQjI2WVpIY3lvYlBfZnl4aFQyWWpYVE5NM19aYVZfUVFZekpTSklFVDlicFE1X3BOUDBvRDZhMlNFd0NHLW1aNWo0aXhIR3BJcFNtbWxHYnZBSTcxdGtYV0I3Q3dhU0RGTEZ2V09ZbkZPUWFpTkVqUm9QR25qbmRyTjl6VkhRMG84d1pvQUtjejZwUGFIWVFHSklJaEpMejhiS01oS2dwOXBib3JEbm9DMGJib2lwd0ZrRXd0aGx6dV9KVEdOc1RfeWh0cTllcUF0Ml84bEEySGZMb05ZdDZfb0tRQ2xOMHNOSzBCSWpTRUF0TWVNUlNqdHgwUHFSbDB4UXFLNGozZVp0MVBSVVRyNHZ3?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Howard Lutnick, Commerce Department Secretary, is seen in a screenshot from a video about climate change posted on his X account on Dec. 21, 2026. - The Lufkin Daily News",
-      "published_at": "2026-12-27T14:34:43+00:00",
-      "sentiment_score": 0.0131,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.1026,
-        "neutral": 0.8079,
-        "risk": 0.0895
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeHUwdkpZZGlBamNNN09ORFZ2Q2lBbVBDU2JtSG1BU0NkVzdrWW9xam4wR3BOS3BiU0doTEVHWnFUbzZCcExqT0NaZGJYQmg5VVRKY0JJRy1QLWstd3NrS3hyTzJldmlGVDU1N21JdDdKQkc5T1lXaWtEc1BQSE5EYnNYVE92MThMekRXOTlRQXZfNFBIV1lTY19jMzN6cDc0N0UxcW01ZW4?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Howard Lutnick mocks climate science. Scientists push back - USA Today",
-      "published_at": "2026-12-27T14:34:00+00:00",
-      "sentiment_score": -0.2808,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.0365,
-        "neutral": 0.6463,
-        "risk": 0.3173
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hSVBFcGRjWTNBZXB5QTg1VVlnV1pueGF0NDh4N0VZemlEMnRkWGgzOU1qejFjaUVUQ2FKdDF2VGE4Q2ktOXlDLUllTGVUTnVBV0pSUHRlNzR2MU1mUWJnbmljX25ZRGtuZHpEaTNacm5FdWVmUHdMOWw0RlFqQQ?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Bangladesh’s climate migrants - New Age BD",
-      "published_at": "2026-12-27T13:15:35+00:00",
-      "sentiment_score": 0.006,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.2421,
-        "neutral": 0.5218,
-        "risk": 0.2361
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORDlrVVpocVROaXd0Sk5iNFZMdGktaEdYM1BlRTd3YWtMSGZnV2ZGYmw4LUREdVUzMlZOZ0w2YXcwWTZMNnFyUUFBa3JlcWZyZHdlbWpUNWFzQU1RUU01RXJnVVJjemR4ZWdicjRDNktXeV9BWmwwLXZnUWRvNEZhS2VWdXI3X1BpMEduWEFRT2RncVJkeHlmSGxCaW9wczRRRG9CN0xfcw?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Cobb climate summary & weather forecast for Sunday, December 27, 2026 - Cobb Courier",
-      "published_at": "2026-12-27T13:01:22+00:00",
-      "sentiment_score": -0.1238,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.1828,
-        "neutral": 0.5106,
-        "risk": 0.3066
-      }
-    },
-    {
-      "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
-      "source_id": "guardian_environment",
-      "title": "Natural return: New Yorkers can now choose to be composted after death",
-      "published_at": "2026-12-27T13:00:51+00:00",
-      "sentiment_score": 0.9245,
-      "sentiment_label": "opportunity",
-      "probabilities": {
-        "opportunity": 0.933,
-        "neutral": 0.0585,
-        "risk": 0.0085
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vdE9jOUJRQXNUQ1puaE5aem1wbEhrTWNzWHVpNXdTTzZ2QkhtOFFRUU9tc2ZOcXZ6Yy1rN2E4Nm1kRllRSUpRT3BZbTJjZVBYNE9JdVkxZjdocDlCZ29DUnJKcGpwUmR1OEs3ZlF2SnNSX3d0T2c?oc=5",
-      "source_id": "google_news_climate",
-      "title": "From Climate Ambition to Delivery: Building Systems Needed for Transition - Business Plus",
-      "published_at": "2026-12-27T12:03:43+00:00",
-      "sentiment_score": 0.341,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.3653,
-        "neutral": 0.6104,
-        "risk": 0.0243
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUUtNTVVnZENsOFcyaFRkUGIycmRKMnRWX0ZEOEhKWFMxT3NGX1ZiejRlNmpGeDZ5M2tMNmx0dTBCQks0RVp0SndTOGJOdVRIbFI3RkE5d01NOTl1Y0g1LTI1SFBLMU9vdUtjV0RudjBkU21HWVJIQmg2Wnp4NmdqVkNNSTdWdzVYMThEeFFVMGpraEFRanhHWlZjNjhfNXZLR3BNeVdTdFgyNFFHaU9RZtIBsAFBVV95cUxOUUtNTVVnZENsOFcyaFRkUGIycmRKMnRWX0ZEOEhKWFMxT3NGX1ZiejRlNmpGeDZ5M2tMNmx0dTBCQks0RVp0SndTOGJOdVRIbFI3RkE5d01NOTl1Y0g1LTI1SFBLMU9vdUtjV0RudjBkU21HWVJIQmg2Wnp4NmdqVkNNSTdWdzVYMThEeFFVMGpraEFRanhHWlZjNjhfNXZLR3BNeVdTdFgyNFFHaU9RZg?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Climate change could reshape where Chinese milk vetch thrives in rice paddies | Newswise - Newswise",
-      "published_at": "2026-12-27T10:55:00+00:00",
-      "sentiment_score": -0.6252,
+      "title": "Diplomatic row erupts between climate change minister and Pakistan High Commission in London - Geo News",
+      "published_at": "2026-12-28T18:08:00+00:00",
+      "sentiment_score": -0.263,
       "sentiment_label": "risk",
       "probabilities": {
-        "opportunity": 0.0643,
-        "neutral": 0.2462,
-        "risk": 0.6895
+        "opportunity": 0.167,
+        "neutral": 0.403,
+        "risk": 0.43
       }
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU0F4bkEtYTB5V2taVnNTcTkyVGl3QmlnTE5Ybk1RU1RhaFVNTEpVN28yN2kyWnE1X21QVGM4ck5CdzlDeXFVLXRyYVdjWVhqT0VvdnB3MzVvX0ZMWF9DVThHUXRaYXZtVWFzOE15eDNCT19qc3ZRbnd1U3VoMjZRNV9R?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWZlQnotNEM1c1dNNjhuWXF3QUl0ZHVhOWlmU085VTFNdElMZ2JodWhiVGQ0T01PaGVaUWRlWHVCMnZOU1RGRkVGWHdHNTh6bVVQWHFsRVdEYTN3Q0MyVzJ2OGlHcjFqcmdxRDJGTC1KT3lDSlktZDJLSTMwSU9mb0lWd2JCTGlyclNTc0pWWWpmdlZrU004LVBTTQ?oc=5",
       "source_id": "google_news_climate",
-      "title": "Climate Change Is Coming for Your Cup of Coffee - WIRED",
-      "published_at": "2026-12-27T10:30:00+00:00",
-      "sentiment_score": -0.1272,
+      "title": "Board of Education Listens To School Climate Presentations - The Newtown Bee",
+      "published_at": "2026-12-28T18:05:40+00:00",
+      "sentiment_score": -0.0228,
       "sentiment_label": "neutral",
       "probabilities": {
-        "opportunity": 0.1597,
-        "neutral": 0.5534,
-        "risk": 0.2869
+        "opportunity": 0.0834,
+        "neutral": 0.8104,
+        "risk": 0.1062
       }
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPN1dXdHp3czQwTUNnZjliUm03Q09JdTZXX2wtQkhXSUZjMHJVcF94UEI4VTdkcDZpSkkwUC1jUllhMmx6Y1VNdlBqYXVDYTJJLUFsbFNVamY3RHBMejg0RS0xLUh5Y2UwZzZNYzN3T0Z3MHRGQVVSeHJuRG9obTdlWkt5M0ptTU9oY1cyRXdOMjVadk5wemtuUHlFRQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeDhyZGh2TWlxZ0thaGdfZllJVG4tVVE1MEx2SWxLZFY2UGFhbVJhTXVWbW8taXg3REZudDJGRHhwT0NkQng4TVlrZ0ZubWdhd2FYSDJXcHkyeWpCUkJuR2VabHkwMkNkTlBWMmNsa04tMi1XR2twdHdCamZObXc2Qk8tc3FOSDREQWFySUkzYkJzTnhSdmhWRVR5VHdSU2ZhdXNBSjVDT05EbVMtUUpvQTc5NjVmbkR0YlRLZjBwQXdKdUozVmVCbGRubzkyWW93NkROQVh6a00zRHd5V0tucWtFbGx3UQ?oc=5",
       "source_id": "google_news_climate",
-      "title": "The U.N., Facing Leadership Crisis, Is About to Lose a Loud Voice on Climate - The New York Times",
-      "published_at": "2026-12-27T10:01:40+00:00",
-      "sentiment_score": -0.4128,
+      "title": "Wisconsin partners with Tribal Nations on new climate framework - WKOW",
+      "published_at": "2026-12-28T17:43:00+00:00",
+      "sentiment_score": 0.2871,
       "sentiment_label": "neutral",
       "probabilities": {
-        "opportunity": 0.0418,
-        "neutral": 0.5036,
-        "risk": 0.4546
+        "opportunity": 0.3274,
+        "neutral": 0.6323,
+        "risk": 0.0403
       }
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNEJGb284bFhsMC16SUxuYlQ3UWk2em1HQ096WkFhUWpxTFYxLTB3aW9lZWhRUjRMMEFlTlJ1ajVSVlE4SDlCRDAyd0lrM2p3SzJSYmszWUI5UzR0VV9GVi1Jak9fcEd6SHdHbkdPTU5ENzFXTjVqNXgzdE5UdV92SmJJWWtPQ3QxcFB2QldqZHdFcV9sbTc5dS1JVWRIb2hwYzlMamJVSEdzWjN5?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaHBGUmVScnNtVXdiTkZXWXZhZklOLXo0NUZXVzNCWVpCUE9nYWxWRE12ZklhdmtwQlByOVRacWtPZWoydEdGRjVzYVZ2ZkpUMUd3U214MVZiOExZT055b2RuNGg1MkVxbHNDeldtM1hEVzdjVF9yQzNZUkFHOUV6WHBtUkZ1aHdSazEzRlRZV3dwM0VWWG5MYkZrVGRSSjVCNTB2YVVoekJfMWYyejlWbzJUUEUweXZZSTlQWlIxbW4?oc=5",
       "source_id": "google_news_climate",
-      "title": "What cuts to agricultural funding mean for your food - The Washington Post",
-      "published_at": "2026-12-27T10:01:35+00:00",
-      "sentiment_score": -0.3335,
+      "title": "Report Highlights Chemlali de Tataouine’s Oil Profile and Arid-Climate Adaptation - Olive Oil Times",
+      "published_at": "2026-12-28T17:28:00+00:00",
+      "sentiment_score": -0.0707,
       "sentiment_label": "neutral",
       "probabilities": {
-        "opportunity": 0.1065,
-        "neutral": 0.4535,
-        "risk": 0.44
+        "opportunity": 0.0725,
+        "neutral": 0.7842,
+        "risk": 0.1432
       }
     },
     {
-      "url": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
-      "source_id": "inside_climate_news",
-      "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
-      "published_at": "2026-12-27T10:00:00+00:00",
-      "sentiment_score": 0.6069,
-      "sentiment_label": "opportunity",
-      "probabilities": {
-        "opportunity": 0.6602,
-        "neutral": 0.2866,
-        "risk": 0.0533
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVGZQa3hYam9ObFdMaHF2RjJ4NDR2MnIyTk5fMFRITnZtOWtiZDVwcWRJdnBfMUZYVU9UMjR3b1A5MS1uQmJhRDJzSnp6TmJpRGJZLUl6TXJpY2VQQXhYQ0pwYXhmTWNlZ1BnNDhYbzVLcFVxMkpVMkpMb09xbDExMkk4WU5GQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUNXTUNVekRnaXVRY0xhT29NOXFxTFJPS1ZPSG5LYnFHY2pvNXhOQVREcWJRNkxqLWlrR3FianQ0MjZ4QnAxWFl6cTJVYmdaSnBZbVRUd0R6TGs0YS1Tb1hhN1hDQTVxWklkNWZMNzFueTBONTlfdDdQOW9vNHpIQWRDempMbGdyT2Q1THhEQ0w2Wi1RQlpOdzIzajl0bEw3YnlWLVRhUUg0SEFMWFN0VjUzZlZpaFhjVHc?oc=5",
       "source_id": "google_news_climate",
-      "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek - Inside Climate News",
-      "published_at": "2026-12-27T10:00:00+00:00",
-      "sentiment_score": 0.4377,
-      "sentiment_label": "opportunity",
-      "probabilities": {
-        "opportunity": 0.5079,
-        "neutral": 0.4219,
-        "risk": 0.0702
-      }
-    },
-    {
-      "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
-      "source_id": "inside_climate_news",
-      "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
-      "published_at": "2026-12-27T09:55:00+00:00",
-      "sentiment_score": 0.8076,
-      "sentiment_label": "opportunity",
-      "probabilities": {
-        "opportunity": 0.8216,
-        "neutral": 0.1644,
-        "risk": 0.014
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbWx4a3prdnF1QjdFb25ZeHl2MmJ3aDU3d1JyWFd1R05xTkIwaWZJblZCbDQ1TU5MbVRGV1dnYmJ1bzRFVExKWkFDX0k1RVZNN0FHaWpLUDIyaUJLYk1PWXRFSXowNWhVTVNfZFJyTkU1bU5MWVhxR2JtTmt0eWo0VEttV1p4UzA0?oc=5",
-      "source_id": "google_news_climate",
-      "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas - Inside Climate News",
-      "published_at": "2026-12-27T09:55:00+00:00",
-      "sentiment_score": 0.182,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.2641,
-        "neutral": 0.6539,
-        "risk": 0.0821
-      }
-    },
-    {
-      "url": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93/",
-      "source_id": "inside_climate_news",
-      "title": "中国大幅扩产全球最强效温室气体",
-      "published_at": "2026-12-27T09:50:00+00:00",
-      "sentiment_score": 0.0942,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.2646,
-        "neutral": 0.565,
-        "risk": 0.1704
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3B6YjdyM3dIbDkzdFNNMW4zU1RnVEtvNDZPbC1BMjRNNWJMVU8tUzlpTVcyelczZGlLdTNOOWQ2ZUk2M0FFMGFZN1dBc1ZyaDNUY3NZTzlRUmdfejgwU0xMYkxwMDV2V0Z1WGhrUWd1VVI5UUZOanZJWEVVekVlbHVKVi01OGpFbzdHUENTVXZzd1FiTEdrdUIyeWFZS0xF?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Experts: Warning signs everywhere as climate extremes pummel UK nature - Yahoo",
-      "published_at": "2026-12-27T08:48:40+00:00",
-      "sentiment_score": -0.9339,
-      "sentiment_label": "risk",
-      "probabilities": {
-        "opportunity": 0.0092,
-        "neutral": 0.0477,
-        "risk": 0.9431
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOTlmSGhVRVF6Qzlnd3NaelNNMThUbmpGV1NNM2owakJXX0JTdzVyd1o1WVctcUNUdFN3aWRpYnllcndRRVEybnlzMEZUVmNPZXMtazlNMklnMnZoX3k1ajFiV2pZOW9NU0FSWjFEYTcyd3dRZGw4QlNiUmQyb1FIX3NjckJiWU4zVTByenJMbGVuUkZ3ckE?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Climate change is shrinking world’s water supply - Gulf Today",
-      "published_at": "2026-12-27T08:07:16+00:00",
-      "sentiment_score": -0.8282,
-      "sentiment_label": "risk",
-      "probabilities": {
-        "opportunity": 0.0133,
-        "neutral": 0.1452,
-        "risk": 0.8415
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yNXY0WURSMUtYSXJfcWUyTXB3UHcxN0Fxb3pPMXFDOVBzMXNvVXdKdmpNb0F3Q0tyUjFNdlk5VDZOd01HWDFFM1FKNnM4VGF4bmo1SHpKbndKcUE?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Rise in rare bird sightings part of climate change - BBC",
-      "published_at": "2026-12-27T07:08:19+00:00",
-      "sentiment_score": -0.5184,
-      "sentiment_label": "risk",
-      "probabilities": {
-        "opportunity": 0.0686,
-        "neutral": 0.3444,
-        "risk": 0.587
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmd3aDFHMFZ6VFNHWU9ZTU5uc3ZSbzFoSjRHWk5mcWM1Y0hQcGJ4WUcwdGlWWGRLQ28xZVZoS0JwWU1DUktheDJ1eTBJYTh6VDl4LXZFalQ5NUZVaEpfZUFwaXRNMUM0V0VGbV9EWWN3WjVSZE5qQ1RELUh4bjBYaEhNNzlKLXkzbjhDV0I0VXRfMF9peDN0WUE2LXJaWkdFSXNkc0RFM2J5ekt0ektLVjFR?oc=5",
-      "source_id": "google_news_climate",
-      "title": "What happened in Türkiye? Picking through the wreckage of Cop31 - The Guardian",
-      "published_at": "2026-12-27T07:02:00+00:00",
-      "sentiment_score": -0.2328,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.1705,
-        "neutral": 0.4262,
-        "risk": 0.4033
-      }
-    },
-    {
-      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-      "source_id": "guardian_environment",
-      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-      "published_at": "2026-12-27T06:21:25+00:00",
-      "sentiment_score": -0.9633,
-      "sentiment_label": "risk",
-      "probabilities": {
-        "opportunity": 0.0059,
-        "neutral": 0.025,
-        "risk": 0.9692
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUkZZSFA0cWJ4clg4eWV3QjlEVkZVbHhKYjF2RlQ2LTEyVm9GZUh6QXhGTXppemRnRXJIanN0b3hySHpxOHgyekdBVUg4N3hyRUZCSGluTGpheTliaGdCMzFVQzZleTZjOG5KNGplUDNpWHZJby1SUXJNX2hSVjNTZkstdUF2NUxueXpabWw3aG4yNExSSmVscDlB?oc=5",
-      "source_id": "google_news_climate",
-      "title": "In Four Peruvian Cities, Climate Patterns Track Allergen Sensitization - Bioengineer.org",
-      "published_at": "2026-12-27T05:29:03+00:00",
-      "sentiment_score": 0.26,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.3282,
-        "neutral": 0.6037,
-        "risk": 0.0682
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeWVvNFB0VWJ6dXY2SVRxX2hRQWExYjVzSGxrQnBBUzgzR3pMc0FkZFdxai0xM0hOcTR4d3FTSDZzdWJ6Q1owWDd4QW90LVVuNkVrR3pzUGVOWmdoZHZRdTJPZFAtdmtwYXVfVVMyOWlPTVJKNW02T3V3Z2RGd3ZMR2lKLTBIR09xMi1CNDRXNjhZMjV6ZlUyM2tNZWNWSWJNbmJFWTN3VWZsTnA4b083RGl3Y1pOWWZSZHdNdUVfWUZxQTZ5NW5R?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Daily Low Temperature in Minneapolis December 27 2026 - Robinhood",
-      "published_at": "2026-12-27T05:09:09+00:00",
-      "sentiment_score": 0.1402,
-      "sentiment_label": "neutral",
-      "probabilities": {
-        "opportunity": 0.3355,
-        "neutral": 0.4692,
-        "risk": 0.1953
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQ3ZaREtHR1JZcHJ5TktXZzdreml1bW1xUVRBRkRQZVhxalJaT2VLaWcxTVJEV2JWNWRxLXpDT29mQ05Wd2R3cFFBVUJ4SVhvazNRNkhpODZtOGtwRk9LekF2VlVnUnFnSjdiakhHZmFFWUR1UU9zM2twVjZ2S1Rva0dsT3c?oc=5",
-      "source_id": "google_news_climate",
-      "title": "Private equity deal with corporate climate data group causes investor disquiet - Financial Times",
-      "published_at": "2026-12-27T05:01:06+00:00",
-      "sentiment_score": -0.8445,
+      "title": "YEAR-ENDER - Climate overshoot comes into focus as scientists warn of hotter 2027 - Anadolu Ajansı",
+      "published_at": "2026-12-28T17:17:32+00:00",
+      "sentiment_score": -0.7519,
       "sentiment_label": "risk",
       "probabilities": {
         "opportunity": 0.0264,
-        "neutral": 0.1027,
-        "risk": 0.8709
+        "neutral": 0.1953,
+        "risk": 0.7783
       }
     },
     {
-      "url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/",
-      "source_id": "cleantechnica",
-      "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
-      "published_at": "2026-12-27T04:48:11+00:00",
-      "sentiment_score": 0.7158,
-      "sentiment_label": "opportunity",
-      "probabilities": {
-        "opportunity": 0.7358,
-        "neutral": 0.2442,
-        "risk": 0.02
-      }
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYmdJTTJtQkxud09jZUhKQUszS01FY0lkbFllZFVpTzlxU3FTUl9aTmc4SzdCYWVOUWxqcHkzVnpHaWd5em40M2RyTkRXSjVHTklvYTlTMzZfcjNuZ3hQMTlMUFlWOTlJQTUyTl9JcGVza1pBSF9tNXliQ2VBM1FVZkZaU3VTcE9aVmZDY2NoN1oyb0dMemQzVmpMS3FLZ1VaMlhRajBLMmRtMk5rWThNbjZhTFlOTjB5bHVRV0JvTmF0a3JT?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOE5KMnE5VjZsZWtaMWNnZGNydVBGczJzU21nRWJsT002ZU5sVjBnU0RQWUpBcm1HRjNBaDVhenFFSzFWRDBfS1JtNXRHSWpMYl9IVFhQaEVycVBwTHJIQmFtYVM3bVYxdi1waG5lcWFocGRDYmNlSlIwX1l4bDJsYWFRUGR2VmdDb0ZJcWpoRVltVnVBc1BZXw?oc=5",
       "source_id": "google_news_climate",
-      "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers - CleanTechnica",
-      "published_at": "2026-12-27T04:48:11+00:00",
-      "sentiment_score": 0.5311,
-      "sentiment_label": "opportunity",
+      "title": "A Just Climate Transition Starts With Indigenous Peoples - Countercurrents",
+      "published_at": "2026-12-28T16:29:30+00:00",
+      "sentiment_score": 0.2731,
+      "sentiment_label": "neutral",
       "probabilities": {
-        "opportunity": 0.584,
-        "neutral": 0.3631,
-        "risk": 0.0529
+        "opportunity": 0.3351,
+        "neutral": 0.6029,
+        "risk": 0.062
       }
     },
     {
-      "url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
-      "source_id": "cleantechnica",
-      "title": "XPENG YoYo Offers Business Class Level Robotaxi Service",
-      "published_at": "2026-12-27T04:11:45+00:00",
-      "sentiment_score": 0.8671,
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOcnlQVDJmN1JyY3RRa0ZZaFBCRk5mLWpRMFRnVmpONmszQ3Q0WmxZZnpOQUcwYnFiN3hkLXp6ODFfYTZpd2RZY0tOTUV0Y2R5WkJsbUVERm9RRDN0ak1uSVpMN0FhWWRLcjFRcEE5b18yUW9YeG9RS2YxRzI3LUEyQ0lWekZSWjhNNlkxcTZFc1BtaGtUc0FTQkVyc2c5Y3BPdkdza2RTRV9fZl9hNE9aVTVYVXlNa3BpTnBoemZxOHNXWFNMeHg4ZG9KakxuaTR4SFNGWDY0LVdoa0pWNkNlakFZenJ2RUNBZVZXMkM3RzlSc3hFTW45X0JCRnlEQWxMX21ISHY2dlZSSEotdlRzTGR6cjh4Nk50cnc?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Gov. Evers Announces Wisconsin’s First Climate Resilience Framework, Developed in Partnership With Local Communities and Tribal Nations Across the State - Urban Milwaukee",
+      "published_at": "2026-12-28T16:29:00+00:00",
+      "sentiment_score": 0.5559,
       "sentiment_label": "opportunity",
       "probabilities": {
-        "opportunity": 0.8811,
-        "neutral": 0.1049,
-        "risk": 0.014
+        "opportunity": 0.5725,
+        "neutral": 0.4108,
+        "risk": 0.0166
+      }
+    },
+    {
+      "url": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/",
+      "source_id": "mongabay",
+      "title": "Four stories of elephants in 2026 and their conservation challenges",
+      "published_at": "2026-12-28T16:10:56+00:00",
+      "sentiment_score": 0.1765,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.294,
+        "neutral": 0.5885,
+        "risk": 0.1175
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzI5cFd3TmRCN3JhVWoxX2FfSFFFWGpWTVVCMHJnbGItb1dnRU9HLXVfNkFxRXl2MnltUnAyU3o1TEYwSmlKamxjZ0xpWEVIOTMzVEhTQ1dKRU1FMlNHeVV1cjZBQ3dKTU5KM0dGN3hRWTFOU3kxRGdXRDRCaWdYWEhtb096azlTWlJqMlYybWY4UGRXMG9Pd1lfOC1sSFJQZkxnSjA3Z09obzFxbVE?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Dry climates may raise nitrate levels in rivers even where few people live - Earth.com",
+      "published_at": "2026-12-28T16:02:03+00:00",
+      "sentiment_score": -0.9349,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.0098,
+        "neutral": 0.0455,
+        "risk": 0.9447
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdHBublhOUjMwTGZRazh0UnY3MUIzTWx2QmJvRnp5UHJoZVh3ekVfSU5PdmJxRTVNZ18zV2Naa19UWTZsdHBjRHR5WTk0R1dKRDVENU5CZ3JKMWMwa2dUQjRwMXBsNm9mNmhMY0h0bHVCd0FoM0d3Ymg5dUtNanJkMHpsR1pTRmNwNFFjV2VCXzJUWF9zZ19MXy1oWnRnTVA5NDNPbVh3WjljVFVzaFlGVWlPc3k3Ry1yeHlpVGUwOUR4Zm1wRW5pX1BwRG1vbzRQa1dBaWJhZi1qRXd6T01JV3Bvd1NxZUV3R0F3d1hYbzZGQWtlTndFa0dFOGVsdjUtYzNkLXRvNNIBjwJBVV95cUxOVl9xWGJmSFhzaHZYMmVWMU82dDlGbHFzTEgwNlBvaS1fM3B2Q3JjcHR3RDQtc2dtSk9tMFNXS3FBcExzbWU4NWhjWXhtdkJvWmZxdzJ5MEhWY1FITEt2ZXloR1RrcTBzRkFLRF9IWHZXMm5xWXJBVVg4TTk0eWNxbm9FNXk1dDBYZTdhUGV6Y0VlbHNhRkN3VENDeDd2V3Z5MHZXNWN0cW5TeVZmczk0S1hhNjh5SmtmTzRJN0JjOE1MdDlzVE1fb2p0c1BpTTRERlcwSmlCQmNOV21oMjFwRDVOR1hQUm9vU1BVUHBSLWk2RDVoc2NzUTNhcG1UZjNsTFFLVDAxN0xnZ1RPeEc0?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Gina Hinojosa keeping Texas’ longtime disaster chief as she confronts risks from climate change - Houston Public Media",
+      "published_at": "2026-12-28T15:39:25+00:00",
+      "sentiment_score": -0.9307,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.008,
+        "neutral": 0.0533,
+        "risk": 0.9387
+      }
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/28/lucid-motors-affordable-evs-cosmos-earth-us-market/",
+      "source_id": "cleantechnica",
+      "title": "Hope Springs Eternal For Tesla Rival Lucid Motors",
+      "published_at": "2026-12-28T15:07:05+00:00",
+      "sentiment_score": 0.9269,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.935,
+        "neutral": 0.0569,
+        "risk": 0.0081
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13cXgzRWp2UnVoUUwtM0FfYklBZHZWYTNDR3hLTi1nLXNTRUw5eVlPaHl2bG5BeTZFMExkTU1SYm1Ea1R4WGY1TE5sSW04d2lDcS1kYV9sd2dHN2s?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Power the Future founder exposes blue state, city climate suit agenda as 'MONEY GRAB' - Fox Business",
+      "published_at": "2026-12-28T14:48:02+00:00",
+      "sentiment_score": 0.2241,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.3424,
+        "neutral": 0.5392,
+        "risk": 0.1183
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ2F4YmpnVGVPMWItNF9rWjBjbkJOZUkyQ1FudjVBRVBjUHJQTWFGOWVUTTR1ZUpOMUVUZlJxVDYzeFlRODBpQmg2dHEzT1hBLS1rQnhVcU1lbmZGVjRDa05qRFJrYVNqWEptNVk1Q1Vic3Fld0xRUV9QTHhjeElUR2tkZFdXaGhTdG96YnBPYy1JazhiaUR3NzluVGI?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear - The New York Times",
+      "published_at": "2026-12-28T14:46:31+00:00",
+      "sentiment_score": -0.8318,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.0372,
+        "neutral": 0.0938,
+        "risk": 0.869
+      }
+    },
+    {
+      "url": "https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance/",
+      "source_id": "cleantechnica",
+      "title": "New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test",
+      "published_at": "2026-12-28T14:46:24+00:00",
+      "sentiment_score": 0.4764,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.5547,
+        "neutral": 0.367,
+        "risk": 0.0783
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR2FvQ3BFWl9jdnEydTJVNTJua2dlOXoweHNjRk03V3FLd01pZ1hUM1dvQXBkWF9IMUFpNnlNNng1b182OWxqa0o2SE1rblRFWlBIWVlNYUc1VW1iaTRmcFJkSXFMdnpxOGxyTlBRQy1BXzdjX2lOUFRYa1hESzZpU2dfR3ZYcWZxb0FjczNpSmZvQ0FqN1lDNmhBNXFtNVRDVWgyVXNvRVpHamFwNjBSb2RQU2lHUVFnQmlBY2UtTHJlcl9SZnpGT180M3JyOTJHTWfSAdcBQVVfeXFMTzFuWDBIT2tDR1RHYXdtZWhuX0NVUWU2YlR3ME1WZ2cwOW5CMWlsV3U2NlFZWGRUa2s3OV9uN3ZOanEwMFZDM3g0NlRVcndxRW10aU42cmdEdUpGSjFBVzYyMU5OM2FCTkU1THdkbl9HWWZyc0NaRkppQm9hUUI0ZUxSbEF5VjVnNjRBTGJnajltRHRWNjVXVHVycFBvbzl6Q3R3SmdKNktsNFVkRnBSc3VzOHlLUGRDZ2ljanBiYzJxQXpWZzc4S0R5dGY0OEFqc0RZeldTdVU?oc=5",
+      "source_id": "google_news_climate",
+      "title": "India’s climate adaptation costs could touch Rs 72 trillion by 2030: Govt - The Economic Times",
+      "published_at": "2026-12-28T14:32:23+00:00",
+      "sentiment_score": -0.1793,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.2248,
+        "neutral": 0.3711,
+        "risk": 0.4041
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVZ4VkJTM3ZVNkNvTHhITFlHLUJ4V0ZJTl9WbzJKVWszX0lOemRLT3hCcHNZSG9pZ1F6ZWFvdWQ0cEpxU05ZRmc3TkwxLS1ZazJqMlI5a2J4ZWYtRU1lWGh6cWFGVVFxNndERGFPSGhRcXlDUE1zbjZ0VVM1TTNSNEI0RDBhQjVQN3hHZ0ppaEFWbklPSFNRM2YtQzFVVS03bk1TMDlMWVlKUElSa3JsbFJEUUtBY0huRXlkRF80WWFWWGVy?oc=5",
+      "source_id": "google_news_climate",
+      "title": "It was carnage: Climate extremes wreaked havoc on Wyoming in 2026 - Oil City News",
+      "published_at": "2026-12-28T14:26:38+00:00",
+      "sentiment_score": -0.8978,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.02,
+        "neutral": 0.0622,
+        "risk": 0.9178
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEhYTjNtdG1kdGJ2OHRLalRKMGg2d1c4ZUllbnB6Y25QbTRHV3A3YUtYQVktLXdZVmhFcDVGYkpram1ySnN0SVRrdE1rT3RyazZKMlRINkZfSk83cWVvcHF1TnQ5c2RHSmcxWWhONUF3MTctemVxeTVPZGlHblF6SkZLRmRQUUxGaF80UHBsNzg5OFU0?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Climate Change Made Spain's Wildfires 20 times More Likely in 2026. Here Are 4 Other Disasters It Amplifies - ZME Science",
+      "published_at": "2026-12-28T14:26:24+00:00",
+      "sentiment_score": -0.9018,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.0128,
+        "neutral": 0.0725,
+        "risk": 0.9146
+      }
+    },
+    {
+      "url": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
+      "source_id": "mongabay",
+      "title": "Women farmers in India revive threatened Himalayan medicinal plants",
+      "published_at": "2026-12-28T13:51:10+00:00",
+      "sentiment_score": 0.4703,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.5765,
+        "neutral": 0.3173,
+        "risk": 0.1062
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRS1ua3YyaUlzRGRXa1ZtcjgxeG5RNm95SzI2UjdKcnFhbUNNenZzLUNDWmdqVDlKdi1SdHJZbHh5elVXZzNBUkFxeVdHUGxpQnF2dkZGbF9CalFBV0NyY19pajNVQ1ZGWXpjX3ZtWmcxcTdnLUQ2TktQcVhRNG14aFRFNWFFUnpmbDVXS3dB?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Climate lawsuits will drive up energy prices, expert warns - Yahoo",
+      "published_at": "2026-12-28T13:43:26+00:00",
+      "sentiment_score": -0.8952,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.0195,
+        "neutral": 0.0659,
+        "risk": 0.9147
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pVE1CUVFfbnNZVk9acEdWTW5xU0xBaFpkTi04YldLano5WmE4RXZER3ZVMzhPbzRKMjBMLUh4RWoxNVRJQ0pwVWxodXFlT1VQV3dKNXhuTXl1X3dOazU2QTQ1el96dHNQWFUzSEF1azduUzRKSE9HYWZvNDE?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Some Mountain Clouds Contain Almost As Much Microplastic as Some Bottled Water, Scientists Discovered. Now They're Worried About What It Does to the Climate - ZME Science",
+      "published_at": "2026-12-28T13:36:06+00:00",
+      "sentiment_score": -0.3113,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.0872,
+        "neutral": 0.5143,
+        "risk": 0.3985
+      }
+    },
+    {
+      "url": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
+      "source_id": "mongabay",
+      "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
+      "published_at": "2026-12-28T13:30:36+00:00",
+      "sentiment_score": -0.2669,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.0604,
+        "neutral": 0.6123,
+        "risk": 0.3273
+      }
+    },
+    {
+      "url": "https://news.mongabay.com/short-article/2026/12/anglo-american-avoids-class-action-over-alleged-lead-poisoning-at-zambian-mine/",
+      "source_id": "mongabay",
+      "title": "Anglo American avoids class action over alleged lead poisoning at Zambian mine",
+      "published_at": "2026-12-28T13:20:28+00:00",
+      "sentiment_score": -0.6776,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.041,
+        "neutral": 0.2404,
+        "risk": 0.7186
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRRFNCaUlTR2xZRHAzTDhObXVQZndrbWFBaDVPLWMwLW1iRHR6WmhqaDktb2hCYlo0LUV1eGJfeGF3OWN5aHJEX2dlQXFNU19rdWNkNFk0eEUxMDB0aG9fZUFsQmJWUVFGcEs4?oc=5",
+      "source_id": "google_news_climate",
+      "title": "From devastating floods to an El Niño-fueled winter: The top weather and climate stories of 2026 - CNN",
+      "published_at": "2026-12-28T13:11:58+00:00",
+      "sentiment_score": -0.8308,
+      "sentiment_label": "risk",
+      "probabilities": {
+        "opportunity": 0.0274,
+        "neutral": 0.1144,
+        "risk": 0.8582
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOek4xajN3TGlnTWcxZG9MN2o2Y082UWJaSkp6MkRHZEVuZDU1Ym03eEdidkRuYWFRV3BxbzVWdDNXY1lMS1VpM2Q4UUg3SXBrR1FEU2h6T05mSU81UWRBRUlsVUtUSTB6TjdOT2d0Q3JSM2pjaFQ3QWdkdzZ3dnJ0NzhIZEhPMEhMR1k0OTBLSlQtQWRSVVo1TlA4RjRqd0locGNtRFF4VW1tTFpiRTFBY2JWY3NoTkg1ZFFzQk9LTmZEUzdzR0p6MzAyZDLSAcwBQVVfeXFMTnpOMWozd0xpZ01nMWRvTDdqNmNPNlFiWkpKejJER2RFbmQ1NWJtN3hHYnZEbmFhUVdwcW81VnQzV2NZTEtVaTNkOFFIN0lwa0dRRFNoek9OZklPNVFkQUVJbFVLVEkwek43Tk9ndENyUjNqY2hUN0FnZHc2d3ZydDc4SGRITzBITEdZNDkwS0pULUFkUlVaNU5QOEY0andJaHBjbURReFVtbUxaYkUxQWNiVmNzaE5INWRRc0JPS05mRFM3c0dKejMwMmQy?oc=5",
+      "source_id": "google_news_climate",
+      "title": "Book Shook | Sustainable Development is Crucial in the Face of Climate Change: Nitin Desai - TheWire.in",
+      "published_at": "2026-12-28T13:08:14+00:00",
+      "sentiment_score": 0.1533,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.2921,
+        "neutral": 0.5691,
+        "risk": 0.1388
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd2wyVlBYbFRIT3BMZkxqNVpVcDYxVGdia2JDdkktNW5KSXU2bFdpNjd0bVdVLTFXWEhoOG9PS3JoaXBJOUdQYXV1Sk9GOFE4Y0RhTmNMOUdMY1BEcVVObHozX0ZESkxPaXFNa2taZmxrN0JRczA2ak54X1Q2WE5iZjdreTA3OG1NOTRRSUp1d3prZVphRDlkeDlRYWs0MEFQRmpVbjk3YUhCZzg?oc=5",
+      "source_id": "google_news_climate",
+      "title": "British Council and Villa Karo Offer £1,000 Climate Design Residency in Benin - The Voice of Africa",
+      "published_at": "2026-12-28T13:01:04+00:00",
+      "sentiment_score": 0.9101,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.9201,
+        "neutral": 0.07,
+        "risk": 0.01
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS01IdTNLSHg3WUVMaXJlQVotNUsxLTNMLVVVVndtNXQ2UkdDbTRjSjRabE9RVE90Q0xoU0R0UFVEdGR6ZC1udndsX05TZWIxWW8yX09CTk9OX0ctU1hIZ2NfWEQ5NTFmREhZTmtqY2JyaHBKak8tQnJEd3dQTHhKamV6Zk9SVkNxWXZWX2xXeHFOc1YwaVdHYW1HUFh6b3BWdXNuODFYSWxtdWc2ZXk3SGx6aTBEQXhNQXNoQnduMDhqaVFK?oc=5",
+      "source_id": "google_news_climate",
+      "title": "How much do Washington's climate policies impact your energy bill? - NewsBreak: Local News & Alerts",
+      "published_at": "2026-12-28T13:00:42+00:00",
+      "sentiment_score": -0.1209,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.0355,
+        "neutral": 0.8081,
+        "risk": 0.1564
+      }
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+      "source_id": "guardian_environment",
+      "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
+      "published_at": "2026-12-28T13:00:22+00:00",
+      "sentiment_score": 0.4206,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.5012,
+        "neutral": 0.4182,
+        "risk": 0.0806
+      }
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+      "source_id": "guardian_environment",
+      "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
+      "published_at": "2026-12-28T13:00:21+00:00",
+      "sentiment_score": 0.5263,
+      "sentiment_label": "opportunity",
+      "probabilities": {
+        "opportunity": 0.5919,
+        "neutral": 0.3425,
+        "risk": 0.0656
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80d1VtV1VnMVl5NElicEdiX2p3UFdHaUhZcVJhcDN4bFoyTXdwTGpodmEtQ0tRQTNWbG11cGliejcxTTJyWjlVVmdHVld0TW90b0xjRk1ybkNuaEpyRXVoYnk3YktlbHhnMUdBRtIBbEFVX3lxTE4tVlByNFBxRnlpQ01vdnI0R1hzRFAtT1RFRExNMzRsWnFnYkZQTVlPczdERzhyYll5WWd4b005VEZnYjhUaVR1eG1zcm5DVzJPdlIyRkk3QnhhUjE5Q2xkNDNiVkF4cEEzMF9UZg?oc=5",
+      "source_id": "google_news_climate",
+      "title": "How much do Washington’s climate policies impact your energy bill? - The Olympian",
+      "published_at": "2026-12-28T13:00:00+00:00",
+      "sentiment_score": -0.0802,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.0284,
+        "neutral": 0.863,
+        "risk": 0.1086
+      }
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WYzJ5a2pFRXcwVUFCVGVXWVUwTy1wTkYtM21TQnNmQjNfUm5oN1g2OTlVSlBSZWNGUnFlX21qTG5DS0NZUjZSTFRjMGNmeEhXdWR3NlNLNFBuZzMwQ3AzOXQwcVBlZXRuTjFTcWtHa3NTNF9QcmkwVEM1VlNyQjQ?oc=5",
+      "source_id": "google_news_climate",
+      "title": "AG Nick Brown on how WA climate mandates affect power rates (Video) - The Olympian",
+      "published_at": "2026-12-28T12:55:00+00:00",
+      "sentiment_score": -0.289,
+      "sentiment_label": "neutral",
+      "probabilities": {
+        "opportunity": 0.0691,
+        "neutral": 0.5727,
+        "risk": 0.3581
       }
     }
   ]
