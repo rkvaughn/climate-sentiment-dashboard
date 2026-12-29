@@ -1096,20 +1096,32 @@
       "max_score": 0.9491,
       "label_counts": {
         "opportunity": 16,
-        "neutral": 20,
-        "risk": 9
+        "risk": 9,
+        "neutral": 20
       }
     },
     {
       "window_date": "2026-12-28",
-      "avg_score": -0.0598,
-      "article_count": 84,
+      "avg_score": -0.0441,
+      "article_count": 101,
       "min_score": -0.9728,
-      "max_score": 0.9269,
+      "max_score": 0.9502,
       "label_counts": {
-        "opportunity": 25,
-        "risk": 28,
-        "neutral": 31
+        "risk": 33,
+        "neutral": 38,
+        "opportunity": 30
+      }
+    },
+    {
+      "window_date": "2026-12-29",
+      "avg_score": -0.0331,
+      "article_count": 97,
+      "min_score": -0.9783,
+      "max_score": 0.9668,
+      "label_counts": {
+        "risk": 38,
+        "opportunity": 35,
+        "neutral": 24
       }
     }
   ]
