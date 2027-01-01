@@ -1,5 +1,549 @@
 [
   {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMHRLNHVOVFJ0Zk9VUmRqYmE5R3dtdFQ3d0x3OWFCV0tRbVNRMHpGM0t0dGduTzNwU0tfZUp5eXowOVh3aFlTeEE5cFJ3enpwN3o0OUtRTTlUZEpaYmk3S3N1MU85cGZwZzVJNVJOX212eUN1TGMxblRrM3pFSU9JOHFEanFDUzgtX1Ruem1wRllWcmhYWU10VWRPYUtjWXU5T3FxamdOLXlmYW1TMGJFakhn?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Opinion: Why climate is a kitchen table issue for single mothers - Chattanooga Times Free Press",
+    "published_at": "2026-12-31T23:30:00+00:00",
+    "summary": "Opinion: Why climate is a kitchen table issue for single mothers&nbsp;&nbsp;Chattanooga Times Free Press",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.0426,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.162,
+      "neutral": 0.7186,
+      "risk": 0.1194
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+    "source_id": "guardian_environment",
+    "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+    "published_at": "2026-12-31T22:48:10+00:00",
+    "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretaryDonald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations.The announcement comes after Trump appointed Mike Waltz, the outgoing UN ambassador, to become the next White House Press secretary. Waltz is due to take up his role as Trump’s third press secretary of his second term on 1 Ja",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.2376,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.2879,
+      "neutral": 0.6618,
+      "risk": 0.0503
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPY0hCTHFqUVRzWTZleE5fMnBuQTYwZ2dJM3JuSnZfeDBuX3Q5Y3RRZkpobzdpVDZfM1N0cWtmR05tbjFrNnJFVklpQkdBNllJR0xCcDdqdGhMczJ3NHB2bnpVX1d1RXlBY0t0b2ZfTDJvRnpFZm4wVkhjQWJvLWpVNjBicUNfamV2RmZvSTZZa2V0cWxRcVpDVQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Albany seeks resident input on draft climate action plan - WAMC",
+    "published_at": "2026-12-31T22:38:00+00:00",
+    "summary": "Albany seeks resident input on draft climate action plan&nbsp;&nbsp;WAMC",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.0679,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.122,
+      "neutral": 0.8239,
+      "risk": 0.0541
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVozUUtwSHJoRnVxMWF2MHJjRXZPbXJzbWRVNTROaW5OdExSNGFqNzJSUk4zNGpTVFhicDdZVEFLdUVESEdzZnhyaXVNTV9UNVFPSzUwQ0RsRGhVbFVabVdHVjJ4clc2LVRDMWF5ckRleXdXeDg5d0E3dXdhVE91MXh2WTREckNhMlNVYzZVUUo3RWs?oc=5",
+    "source_id": "google_news_climate",
+    "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say - The New York Times",
+    "published_at": "2026-12-31T21:26:24+00:00",
+    "summary": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say&nbsp;&nbsp;The New York Times",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.215,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1785,
+      "neutral": 0.428,
+      "risk": 0.3935
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lUVpqVDFKdnNZc1FlcWJHU1BLanpiazZIQ202UllOdmp1alpmbE5aUFhBbHJkRk1UWVRCZWprekx2bVFTZ3dVM1JsZzZFRGxpQjRBcTYxc3QyVWVjaFU5cGtnRDNNX0VPREJZNg?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Connections: Year-end, year-beginning reflections - Missoula Current",
+    "published_at": "2026-12-31T21:21:24+00:00",
+    "summary": "Climate Connections: Year-end, year-beginning reflections&nbsp;&nbsp;Missoula Current",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.1038,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1588,
+      "neutral": 0.7862,
+      "risk": 0.055
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa2ljUkEtd0pmT2p4UVpxcDBZbFR0dE81VTRLeHZMTHRkOXU5ZF9HVlMxYWo2Ym9Pazl5RWxnM183RHh3NmFOYURNbjhNSWtiWDJySDRGSVJSZ3pjdzdDUEsxOFhlTm1zY1lOeUtpWWRBYVBlQ0JDYlNVNFJmM0NqcDhwWUhzeWh3bmNWaTV4U3ltY3ZhN0tsTlViUGhjcjNXcTRKOHJKZFozeWZWMUE?oc=5",
+    "source_id": "google_news_climate",
+    "title": "What To Watch For In 2027 In Energy And Climate Finance - Forbes",
+    "published_at": "2026-12-31T20:45:07+00:00",
+    "summary": "What To Watch For In 2027 In Energy And Climate Finance&nbsp;&nbsp;Forbes",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.1583,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1995,
+      "neutral": 0.7594,
+      "risk": 0.0412
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027/",
+    "source_id": "cleantechnica",
+    "title": "What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?",
+    "published_at": "2026-12-31T20:38:01+00:00",
+    "summary": "Predictions for 2027 trends are everywhere in the media this week. It makes sense, after the largesse of the December holiday season, for us all to pull back, settle down, and regroup for a better self as the new year rings in. We make New Year&#8217;s resolutions to set goals   ... [continued]\nThe post What New Year&#8217;s Resolutions Should We Make About The Food We&#8217;ll Eat In 2027? appeared first on CleanTechnica.",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.7965,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.8064,
+      "neutral": 0.1838,
+      "risk": 0.0099
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa/",
+    "source_id": "cleantechnica",
+    "title": "Trump & Congress Ban Chinese Cars in USA",
+    "published_at": "2026-12-31T20:32:17+00:00",
+    "summary": "If you can&#8217;t compete with a major product that&#8217;s very popular around the world, what do you do? If you&#8217;re the USA, you ban the competition. One of the top cleantech stories of the year (see video below) has been the rapid, broad adoption of electric vehicles in various markets   ... [continued]\nThe post Trump &#038; Congress Ban Chinese Cars in USA appeared first on CleanTechnica.",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.6982,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.7171,
+      "neutral": 0.264,
+      "risk": 0.0189
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGg2WDAtY3V2QjlWTFpqamhkZU5pVWtBb0I1SDlHR1l6bGRPMzRwQm1sVFc1RDM2X21QUUcwZGpqNWlfT0hlVjRydGw1bXZRZjcwOUVhc3FKdDEyTjRBRU02QmNNdmVXMGlhRmtteTJmenhrZml0VlpDYnVlZmZKTEF5QjhRanQ5ZjBPYW55MmtVWlFWTVBtUnhVZ3lnOFpU?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Learn How to Grow a Climate-Smart Garden with UMass Amherst - Amherst Indy",
+    "published_at": "2026-12-31T19:33:47+00:00",
+    "summary": "Learn How to Grow a Climate-Smart Garden with UMass Amherst&nbsp;&nbsp;Amherst Indy",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.6882,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.7367,
+      "neutral": 0.2147,
+      "risk": 0.0485
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb2dHM3BKcVNheEd1YzJRMmRkdHBETGhXTVNRUUdybTBLN0ozekhOVzNwS1dtRy1seDEwUUx0OG9JNU1FSlhjODRkY18tcWlXUHNHdW9vbGlNZjZOeTJQX2RQY0RpVnhzNWtYT00zdUNpMXRRTVhIcmcwTmEtU2ppRmIxODZRSnA2NlJEX21SVE5zaDg?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Trump loses bid to derail Minnesota’s Big Oil climate suit - Courthouse News",
+    "published_at": "2026-12-31T19:10:17+00:00",
+    "summary": "Trump loses bid to derail Minnesota’s Big Oil climate suit&nbsp;&nbsp;Courthouse News",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1916,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1794,
+      "neutral": 0.4496,
+      "risk": 0.371
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant/",
+    "source_id": "cleantechnica",
+    "title": "Sans AI Type Face Is AI Resistant",
+    "published_at": "2026-12-31T19:08:05+00:00",
+    "summary": "AI is eating our brains &#8212; and everything else that makes humans the strange and mysterious creatures we are! As you read this, the US National Security Agency is warning everyone who will listen that artificial intelligence will soon be able to break virtually all the computer encryption systems that   ... [continued]\nThe post Sans AI Type Face Is AI Resistant appeared first on CleanTechnica.",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.1779,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3587,
+      "neutral": 0.4605,
+      "risk": 0.1808
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2026/12/31/high-gas-prices-push-americans-toward-electric-vehicles-but-market-policies-still-way-behind/",
+    "source_id": "cleantechnica",
+    "title": "High Gas Prices Push Americans Toward Electric Vehicles, But Market & Policies Still Way Behind",
+    "published_at": "2026-12-31T18:36:38+00:00",
+    "summary": "Scott Cooney recently sat down with Chris Harto of Consumer Reports to talk about Americans&#8217; increasing interest in greater fuel efficiency — thanks to high gas prices — but also the fact that much of the population is still very uninformed and inexperienced when it comes to electric vehicles, leading   ... [continued]\nThe post High Gas Prices Push Americans Toward Electric Vehicles, But Market &#038; Policies Still Way Behind appeared first on CleanTechnica.",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.4547,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.5117,
+      "neutral": 0.4312,
+      "risk": 0.057
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbHRMaUthWnBwaGpiXzc1YXRkNUN0TzRsdmMtcXYxd2x3OFNkdnQzWl9yaWU5R3JTbFBxNEhnckctR2pEOXRGWTd4M1kwcFIwRnVYVU9mRVJqSGVfQzM4aHQyR1BTdDJrUjZTdTRzZFZnVjF3U01NTkJ6Y2MxdnhyMkV3Z0dhT1Y2QV9iRll3VE5JRnZjelF4d3lkLU8wNjVZRWRhQ0xoX0UzeFZKNUNkdEJrMkk0NnRyRHd0czg1MVFOWFJYUWdYZ09nNFQ3Y0Z6cUxZTGl3?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - kare11.com",
+    "published_at": "2026-12-31T18:27:01+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;kare11.com",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1206,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1389,
+      "neutral": 0.6016,
+      "risk": 0.2595
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkRHJPeHI3bHNGZmxqaXBsejViZ1hxaE9ocGVHZk1VaUFDWU5pYi03OHBNRWdJMVp4Rk0ydFdYN3VnYnhRb3VoYWVpRlY5V0pvdW5VNUkyMm5ObFVteklKU1lVWWloTklOREdrOG9qbjQ4Zw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "The Climate Brink 2026 Wrap Up - The Climate Brink",
+    "published_at": "2026-12-31T18:23:31+00:00",
+    "summary": "The Climate Brink 2026 Wrap Up&nbsp;&nbsp;The Climate Brink",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.0183,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0637,
+      "neutral": 0.8909,
+      "risk": 0.0454
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcGQzME13RE9GTUpMZ01sblBPdEJ6VnAxNTd0Y0hVa3U4ZkxNc3BOZktJbWd0MURKc2JQWjgyVXF0RVRuWGFSMFhDOV9xWU44bXNqZ0ExR0dfSG13eFVTQWxrX1plUFZuZnVxdVMxV1RmcmVFRTRQOUp0QjNsWEZmWDFHMVZFVTNHcXdlVFJqdXZ6RFBmNmZDZXFUVUprZjVLeUp5SDF0S3FVZjh2NUtnUWlReTFJNUlCQjJ1MDJSamN1SW9GVl9yZVdWXy1fYjZKN1QwWWhR?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - kiiitv.com",
+    "published_at": "2026-12-31T18:06:39+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;kiiitv.com",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1649,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1197,
+      "neutral": 0.5956,
+      "risk": 0.2846
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdjNiMzRydURqVVVUN1ZGWXJab2dkTkxwbndTeWFCNmg2OVFhSUNUbVNhY0NHRGNtRy1IajFtMjZwR0FJaEpuMHhaeUxLTkJmdThBdEJ3WEVsQUFjYU5OZ0xYVy1scDdQSUpESkIzRjA4OUY5eWNGS2ljQWhfTjljdjhIREZRd3p5MVM4VlExOXZyU2o2OGRnTHV5N3hLR3ZGY1ExUmY3dFF1dThRbXh6ZlJxbHBjNEtncTgxaWwtN0swNzZ5ZUJ3U3c1YTV4SWR4bENr?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - KVUE",
+    "published_at": "2026-12-31T18:06:10+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;KVUE",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1487,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1272,
+      "neutral": 0.5969,
+      "risk": 0.2759
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZkQwQkp5eG93QzBHMG9nMXZJdXBHNkxJR2dxenp1WWhmU1RweV9EUXJQUTBOZk1fYTZZVHlEZUJIdFRLdk1ZSnN1bjBOWHBpREpaazhuSFZ0Uld2WVpQV3Bkejk2SnN1QUVKVnNFd3ZveTB6UXZkdlJTWG9vZnZNbHlYYW1CaEE4VElaOGU5b1NhZFNUUzU0UTduZDI2b2RIQUZBT1BhWG0zRm1aQkZEVWdVcHJJYUd2Y2x6cmRpYk92eE9xNWFoUHFVazhsN2ZkTExj?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - cbs19.tv",
+    "published_at": "2026-12-31T18:06:10+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;cbs19.tv",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1941,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.143,
+      "neutral": 0.5199,
+      "risk": 0.3371
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRVY3NS1kZG5sLTVnOEJHakFJWEh1MFA3TEJSZzlzZ2g1LWVldzNRRXlNRzBDcHFNUUhKNmxFV1A5cFFmN3c4cXhYQkpHOUx2WXg5ME1yZk1NMHFzVElCbm14UzlzRlgxeV9jNVZvRXRlOXlCZ3E0X0N6a19weDA5Q3RsNW0tTk9SMUl0Q002VmM4QnJYZW5wVHQtaWh6Z3VkeDdvazNleUJTa29ZWF9BMDlqZVlNS2tCbzRlaXQ0VHRTMmxGVGN2UzY1dXNxd0pEREkw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - WQAD",
+    "published_at": "2026-12-31T18:05:01+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;WQAD",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1993,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1217,
+      "neutral": 0.5573,
+      "risk": 0.321
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX21IUXZIeGNOYkdCazd5UjNvTmx3RV9rT2hkdzliVVRZN05VWFJpV0dTZGNtUmd6R2t0YS1RUUgwOVozZTh5ZkFvR1QzSzFhNFV1aS1Mam9OTVliU29sdjhMSTF6Z1I1cG1IRWp2SkZkeFVWZDJSSkM5UXdOcnowS25yZ21GTHMzLWJ1dkR6OGNmNUxCYTNEejJoeF91Q3BUQWVOVkpmQWZFbWlxSkczeVAzRXZFSHM0VWhrVFZfZlh4SzdmdndCQzl6YTFJenJOV3hERUdIcGlKQ0MzMXNIdw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - firstcoastnews.com",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;firstcoastnews.com",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1542,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.12,
+      "neutral": 0.6058,
+      "risk": 0.2742
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd1ZfcGFGZ1ZPM2xCOU54a3JRakpzMzVEVExHRzBYYXJRUnRXVzBHX29EbHJmaEZhUHR5bDZiVW1oT28wZHNVSnZiS25YN0ozdHRFaTZHM1dwaEMybUpqT0txOTZmMnl0ZFRPUnBPNENySjNjZDNPaEJqWmdaakJoQ0gzNUEzckZZSlZjTEVzUTM0ZnU3XzhRY3V5b01oSXVvNnVtRVNERlI2RndhU2syT1ZyV3ItMENhUURERW1KRE90Z1NKazB2VF9sa0J0Njh0V0xrSzZvWkxlc0Q5U1E?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - localmemphis.com",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;localmemphis.com",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.0771,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.184,
+      "neutral": 0.5549,
+      "risk": 0.2611
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNY1R1czdVc180OWhNNWpRWmJjUjhNZGNWZFFqZHBYajVtRXBQcVc4a2xvTFFNYnVTQy1BM01vWG5xa09uUW92R1BObjRiTlA0cEFqMlRBdlZQZmpnb0VFN2dvOXI4azN2Y1hlcEdpS0ZwZFFjd3pPdDVnZjhHbkp4alY5Slh1RkhZazJBVWp1RWRtbktRQ1RpZXNwR0pYOWhEQThhV3ZCejJadktmcVdfMUhGSTRiQnZPcGxqYUMwb2RuMV9BbENXQ3J4d1N4a2hKLXpYSUFkaVVuQQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - 13newsnow.com",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;13newsnow.com",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1408,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.145,
+      "neutral": 0.5692,
+      "risk": 0.2858
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVjVKaXBMTjUwMldXbnVWME84am9sekw2SDdtYjU1WE8ydTRIZF96aVB5OW1yb3ZOREhRTUtiWGtVUmlMUElqVGloemRmSVN6c1N0M0pOOTlEczVLX0tyRlphZ2RzOHlRc0JkUmFScnFUSU5aWktGaXpEMndVYXF5TDVNdjF0cnVhc3Q0RFQ5LTZCYkRqQ3diTGprMXlkRW41N2pibU9YSVJfM2pHM0dKaWZLVjJmU2ZTSWN3N3I4X0VGYktOajZ2azNVT0lwandMWU03Umd5VQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - 11Alive.com",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;11Alive.com",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1525,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1186,
+      "neutral": 0.6103,
+      "risk": 0.2711
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc1llZWZiSXpwYWpjdkQxaklkN3FtSzFSd1BQRHpSY0Yyd2JJa016YzdoQ3cxaC1YQlAtR2VDeVBZMVpTc1htcWRWeHZGWnNLUUtCeld5YkhFS1BWbUVxOU5xSjJlS044VzBVNjBRN2VtMEdVNXVZczJjOUF2eWtOMzVCbWhPM0dBY2YwWXhFc0s4RzZMOVBld0pmMHNMYXpKQS1VMVJUaDRiOGE0b21iSUIyRXRIVmh2c3pPVGdtT2FoOVJaS1BDVVp4ajVwTzJlQmJkLWFB?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - 13WMAZ",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;13WMAZ",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.18,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1385,
+      "neutral": 0.543,
+      "risk": 0.3185
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORFpyb1hmS3RjNlRNN2dTNGo0SW9pcVh6SHhWbFZjX2ZuSE9YUDh1a1JqbU1Kb2pYZlFFQ0psQVlOM0RWTDdabjlBSW1OX0Rlb2IxVDhLdGxHVm1lb1pxY0EzMDNRLWhRMTlVV0FpZ0IzTnd3UUh2cTRvcUZGOUZRNW5lSnU2LWZxa1BlTldnZzQzWmN0WUl6VlVmandvdlRzWlhhcW5fcEZVV1paOHpTbWJjZURLYnBIT3pDRkhkZkl5XzQ2NnBiTjNpd053OU5WNEZLbE1n?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - WHAS11",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;WHAS11",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1706,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1292,
+      "neutral": 0.571,
+      "risk": 0.2998
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOEUtRl9JSG02UlRxUTVyWjAyMHFYNlRRbkxoX1JFMklNRXNxLW4wZ0xPdjhVb2FpQWpETGd0RTJLaDBzeTlPeWphZzhOSk5ZX1BvUEQyNVlQMlExcmxSU3F1U2VBT19vR2Y2OGI5LV9Wdy1WaXg1cjlzUzJUNWpaT0hIbFlFc1BzWFJuY2NFQ0thZEpIazlORFV1eXhBT3VMOWdkcm1IMDYxZHFIeTlnQlpVQ1k2UnowVXVLMWdfbG1LWVk0Sm92ZlRIU2pGMmNncTJNdg?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - WUSA9",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;WUSA9",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1552,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1335,
+      "neutral": 0.5778,
+      "risk": 0.2887
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMDBUMldHVzNqcEVGY3RadDE2M3FUWmxKZHdOVzRucTZ3bTNDMUxOR3lQbzBQc1hjemd2UnhrVmhJbEdxRlBHanZQaU5nUzlmd1VMX3JDUG9rVXhFR25oZGhWTkNXSmoyMGhPQktDdEYycmo5dXdLTTNIT3hYbjQ1ME0yeWtzdHY1Vm94YVE2ejRwdktINjRHc3NJSkRoQjdrSU9FVlZRQ2g3RG9lcWtoY3lYbVI0NFZxTWREYnNIWXdIQXFTT2ZDMUloRDJPSHR3R1V4SA?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - fox61.com",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;fox61.com",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1148,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1369,
+      "neutral": 0.6114,
+      "risk": 0.2517
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVG93WTNUWXpwR2ZCVC0xUjRMTm9KWEFVck5TaEdRc2FjZERRb3hCWGdkODkzTV9Fb2hmNkh0dnJXM1BMdlN3RVpnV2FkdDBMTTBBNlBONlVfTloxRXpDcXZXb3dlM2NYMTF3QmtGOEk2S05GcmtVOUIwdHBRYzUtcmY1dTdpNXVFeEJuQ3FCR01zR0dZNkZ0NG45Yzhza3FFSmVZV0RkdTBCd2RtbGVDbi1zWUFNTkdsMTNKM1ZMcVlseHJoRFpXanlfS1l6SjVHdXBV?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - KREM",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;KREM",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1869,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1162,
+      "neutral": 0.5807,
+      "risk": 0.3031
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd1M4T2NEWG92cnJxYnVUVTJNTDQ2RS1YcWRZWGgtdjNxc3ZVTk9jcThBbjluRHdMb3YtRDZjb2FTemdVR0xMazJvX0VhT1pPUm9wQUZBaExlbHQ2N0U4NU1xeVZGdGloY29FZ2NaQTQyYmlZOHA2bVFDQkJiVm14OFdQRWZmcWxmZE1yZ0xod19udVdPUWtyckdKSlBiVkF4NE5PbUxSQjhFQ3dpVUJraGt6R0tsSkNnZFJUSUozVDF6WVlhOHVXT1hyTHhYa2FNQk5B?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - KTVB",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;KTVB",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.2417,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1025,
+      "neutral": 0.5533,
+      "risk": 0.3442
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVjBjT0RhdlZWTHR5V3dhWFQ4NjdOZ3dJOS00MUc1QTZaVGV2YzRKdTZ4dlVGVmItUFRDUFp1aW5TVGlEaDRkV0VyTHBleUF3TnFsaXk3UEVObjRFSXFId2hhYTZzb3l2STJJbFRnQVVJSEFuZ2dNSkg3UDJXWGliYm1xa3lXWVVkRl9ZQk53TE5kWVhvX3RzR2xnM19kQWhwaGllRExkLVl5M3Q5UzZ0S0ZuOFNqdFllMXNrOG5qd0ZLZGVQZlo4Vm01XzBHM1ZDRS1r?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - wtsp.com",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;wtsp.com",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1769,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1055,
+      "neutral": 0.6121,
+      "risk": 0.2824
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObkpDZzVYZFptdmJ4dzFtckJXdGFIcXJmZ19PeTNZckdpVlRkNzAyQzZCY1pDd2t6UmhrYk1weDV4QnY1VG0tRmlHUC1KZ1VUOENHY2I4SjhmX28wQWtXREFSeHo4NXc2Z2hEUHFLRVVzcFJlTUtzWFhDTXNOM2lYT2JVcWhJdTVOVFB6UHhZVlRjekJWcjNZYXlOTE9VM3o1QjZJOGJxLXJSUHphMG9jcG45RDlxUDVEa3FMRU01Q2VMX0ZjZGNCcWEyWl9zVVNmTUFj?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - cbs8.com",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;cbs8.com",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1536,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1179,
+      "neutral": 0.6105,
+      "risk": 0.2715
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY2hFMm9ETm1JOHliVFZ1ejFQY0R0d2JrMXFMYmVuQjhJT3FnM04tOXJOblRKbjdMTmNqSUtXVFQ1cVhPRjZZVkZoZjVFcUxTQ3pfOWZPVHVLWWtKOHdIalpkMHFVN19DQmpoa09ZazlhOVdWMnU5OFRXZW4tVExEUTU3VFNKWXUzOE9nT2hHXzU2N25nMXF3MkxFVVhkcFNDdnVNVkNOc2NLRElub2tPSkh1X0lyUmJxYlFGdDVVOU5SUTM0aVJadmppYWxveTVJUFY4?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - WCNC",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;WCNC",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1924,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1237,
+      "neutral": 0.5602,
+      "risk": 0.3161
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRmdvY0g4bmZwcGdFZlI1ZFlRX3lRTDRocEJDbGtfNk9mY3NlQjRUMUd0UGNYb3BqSHBmMkdzdGVrNno4aTFkZ1VNc2lkVVZ4Rm9oc2xDTlUtVXVfQ1lmWEhHWjR5UU91QXBuakU1YmluY2VZdWV5SjR4Z0NNODg5dUludlVRd01QaWRva3k5MUZvMlk2SkJBdkhMbXhEektTN2NKRkt5QXVkMGxWc3RmaHVpdmhVb0UtN0hVMXJIRGVReGRrUEpZWWZFaDd1THJPa0RR?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - WBIR",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;WBIR",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.1926,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1301,
+      "neutral": 0.5472,
+      "risk": 0.3227
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdnNyOXNaZU1XUEt2T252ZUpaX1BhUmxxa0pLUVNsTEhlRGNpSXhaM2pvWEdmV2cxeXpwT3JRUVBaR2ZsdWVvMnJVU2UxSmVQblZ5THBqSFBoVXZWZVAwdXZyenFzVHlwbnB2VFlORUhKWk1HazFNR0VRQy1PQkVlU01nZ1d4ZGM3b0x0TUtJeXg0czNycG9vaWZ5RWxyXy1RVFJTSFBlYU5FN2g3NHJISzNrNU55UUlQeUNqenZXa2pBOTUzcjJsaVBFUk9kcy1zS3c?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Change IQ | Earth's warming winters - KGW",
+    "published_at": "2026-12-31T18:04:00+00:00",
+    "summary": "Climate Change IQ | Earth's warming winters&nbsp;&nbsp;KGW",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.13,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1429,
+      "neutral": 0.5842,
+      "risk": 0.2729
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSV9EZTRpREpqWnBnNU5yMDdaakx4cURqUlV1OVNtdHU5bFlnUW95d3h5TFVVZ2F4SU5XVUd5cGZCajNVNmhDdm5LM2ZjazV0bklac0E0bHNnNHdUQk9vTHh5TzJWc0REOWc1aTZud21VNVQ4c0hqX1owZ3NpZUR5cEl5RGxsX1pfRzJVanpFU3BIYVBLeEJyam9xMWU1aFl2ZlJiWGJjYXlWOVJBc0E?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Opinion: Why NYC’s New Climate Plan Must Protect Longtime Residents from Gentrification - City Limits",
+    "published_at": "2026-12-31T17:05:51+00:00",
+    "summary": "Opinion: Why NYC’s New Climate Plan Must Protect Longtime Residents from Gentrification&nbsp;&nbsp;City Limits",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.0645,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.2463,
+      "neutral": 0.572,
+      "risk": 0.1818
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV0JkX2RtNmFicTdPNlNXeXdCd2xFLWRrNF9LRHN5ZW9pQkxzVTF0SDZIN3VYN0xIUnNVU0NxWVFyMHItUERsTzY5cWVMM3V6RzBqSXN0SDI0NUUtZy1GT19meURfVFRqTXdkTjJPYnNIVkVkcnFwc1VYaHkxaGFzcEUzZ3hRMXFRLVFkVzNMTFZWdTlfbGdMdVFycHNjUDBranFORXRKX3pzdG5UUlFBSWxZdHNSLU0xVDFYNGg5QXU?oc=5",
     "source_id": "google_news_climate",
     "title": "Mia Mottley Made Barbados a Powerful Voice for Small Islands Facing Climate Change - Shockya",
@@ -16,6 +560,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/",
+    "source_id": "cleantechnica",
+    "title": "China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In",
+    "published_at": "2026-12-31T15:59:45+00:00",
+    "summary": "E-methanol from China -- made with green hydrogen, captured carbon, and wind power -- will help relieve EU gas supplies when a new ban on imported Russian LNG begins in 2027.\nThe post China&#8217;s E-Methanol Gain Is Russia&#8217;s LNG Loss As EU Ban Kicks In appeared first on CleanTechnica.",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.7677,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.7827,
+      "neutral": 0.2023,
+      "risk": 0.015
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oR29BSmFSb1JZeDY5UDlYelVMM3JUWHhtMV80RFo4VTB6S2hXQnpvdG5HVlREMFkwZ0gwel95MzQtYm1LMEJLMFlza3ViVUlPTm5CbmtxcmNWelE?oc=5",
     "source_id": "google_news_climate",
     "title": "30 Climate Books to Read in 2027 - Heatmap News",
@@ -28,6 +588,22 @@
       "opportunity": 0.3383,
       "neutral": 0.5479,
       "risk": 0.1138
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+    "source_id": "mongabay",
+    "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
+    "published_at": "2026-12-31T15:54:23+00:00",
+    "summary": "KATHMANDU — Human-wildlife conflict has become a day-to-day reality for many in Nepal as the country confronts challenges posed by mass migration, natural disasters, and a changing climate. Throughout 2026, reports rolled in of conflicts involving a wide range of wildlife: from monkeys and antelopes and boars, to leopards, tigers, and even snow leopards. The [&#8230;]",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.8764,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0277,
+      "neutral": 0.0683,
+      "risk": 0.9041
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
@@ -416,6 +992,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZkczSFFBSlNoeXl3NGtFYU12dkk3RENNaWFRRGduV2NhMURBdk9WNGljTmtRc0FZekhoWmVxY1ZkTXloV3VKeEJ0THZsbk4ycy1KRS1yY0taYU8wZnNVSVFaWkpSTjY0WjhBX1VCQmhZYU1zT0l2UkJMQ0dhY1g2cENmV1BaSWZaZTFSUjkxYXJsbDU2ZDNFTg?oc=5",
+    "source_id": "google_news_climate",
+    "title": "The Caviar Industry’s Criminal Underbelly - Inside Climate News",
+    "published_at": "2026-12-31T10:00:00+00:00",
+    "summary": "The Caviar Industry’s Criminal Underbelly&nbsp;&nbsp;Inside Climate News",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.4179,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0393,
+      "neutral": 0.5035,
+      "risk": 0.4572
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
     "source_id": "inside_climate_news",
     "title": "The Caviar Industry’s Criminal Underbelly",
@@ -764,6 +1356,22 @@
       "opportunity": 0.7715,
       "neutral": 0.2169,
       "risk": 0.0116
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNnBCYWxlbGpWVkh0Y21aU2pOeDBYc2tDX25nZVJMWjVlZG5Gcm5tZ1h6N1VsQ0otOEFlNGJUbFpUdG9tMFp4OXMtLVNJckdERUh3Z3dELTdnWUxUTF9oU0FBTXZNMkNvMl8zLWlvdTJSaVliMEVzX25WcmVYQ05kSQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate change combines with oil and gas development to threaten the Pecos River - KUNM",
+    "published_at": "2026-12-31T05:44:00+00:00",
+    "summary": "Climate change combines with oil and gas development to threaten the Pecos River&nbsp;&nbsp;KUNM",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": -0.9482,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0065,
+      "neutral": 0.0388,
+      "risk": 0.9547
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
@@ -1724,6 +2332,22 @@
       "opportunity": 0.0135,
       "neutral": 0.0607,
       "risk": 0.9258
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVGhIcXJGbF8xdTJibW9jWFBNRkt2NW5tdS05UFNQcE5kaDljZHN2dGh1WXRWbFFGQU1VdzNac245bjYzN0lCbXUzOEdVcy16djRPc3RVc3Z0LVhscXFxTzhmSVA4TDNDR3hIdUR4VnI0bk1ycE52UG9SbFBJOTNEODB3?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Our favorite cartoons of 2026 - Yale Climate Connections",
+    "published_at": "2026-12-30T13:00:00+00:00",
+    "summary": "Our favorite cartoons of 2026&nbsp;&nbsp;Yale Climate Connections",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.4591,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.4923,
+      "neutral": 0.4745,
+      "risk": 0.0332
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
@@ -4252,6 +4876,22 @@
       "opportunity": 0.144,
       "neutral": 0.5704,
       "risk": 0.2856
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XUXRfcUFBa3ppVjJfSnVZakdsLS11N0RRWUstd1plMGlIMGluMll5Q3U1dlRPWEtUZ2k4NklRZ1haUVZaUUNfeXV5dFh6dW5nMmk0UzNtOWdWbk91TXpj?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Distinct types of urban area require separate sets of climate solutions - Nature",
+    "published_at": "2026-12-29T08:00:00+00:00",
+    "summary": "Distinct types of urban area require separate sets of climate solutions&nbsp;&nbsp;Nature",
+    "fetched_at": "2027-01-01T16:24:33.566781+00:00",
+    "sentiment_score": 0.6061,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.6301,
+      "neutral": 0.3459,
+      "risk": 0.024
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
