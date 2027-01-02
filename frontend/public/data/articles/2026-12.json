@@ -80,6 +80,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZnV4R3R6b0hyeUltUGZUa3U5WDVPXzExZmM1a01TajdiRmd4RGhBdmhXSnNDX3V0SzlRckdJcGwxWmZRSEZNUkxKRkVEWkx0aWgtbUgwN0ZnbF9qcjN4eFgyUG5CU0NQY3pvQ2MxdzkzTmc3Z2Q2MDE1QThNZ0lmRURjdjgyMVc0a0xFUjhn?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Could Juneau be a climate refuge? - Alaska Public Media",
+    "published_at": "2026-12-31T21:00:00+00:00",
+    "summary": "Could Juneau be a climate refuge?&nbsp;&nbsp;Alaska Public Media",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.1623,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3255,
+      "neutral": 0.5113,
+      "risk": 0.1632
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa2ljUkEtd0pmT2p4UVpxcDBZbFR0dE81VTRLeHZMTHRkOXU5ZF9HVlMxYWo2Ym9Pazl5RWxnM183RHh3NmFOYURNbjhNSWtiWDJySDRGSVJSZ3pjdzdDUEsxOFhlTm1zY1lOeUtpWWRBYVBlQ0JDYlNVNFJmM0NqcDhwWUhzeWh3bmNWaTV4U3ltY3ZhN0tsTlViUGhjcjNXcTRKOHJKZFozeWZWMUE?oc=5",
     "source_id": "google_news_climate",
     "title": "What To Watch For In 2027 In Energy And Climate Finance - Forbes",
@@ -560,6 +576,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjhpN24yYjdnRlNLVEdDYkphY1p1eHVIT0ZNRXdHcUcydE03YzVBYnNMM29adW5rM3J5Z2EyYkJnbVd1U3h4S3pwS2tKdFdfaWJCVEIwN1liUE5DS0hhR2J4T1BKdG05dDFIWXBBalNiQ3N0STFnZkJVeVVqSVZrUjA1ODc2RndfM3E1WEJJZUdnMExaeENXbmJ5d0h6SVZNaVp1b3R3Zm5xc2tscTFWTmFEQzU?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Resiliency Project funding announced for Jay, Lewis and Warren Co. - Sun Community News",
+    "published_at": "2026-12-31T16:00:00+00:00",
+    "summary": "Climate Resiliency Project funding announced for Jay, Lewis and Warren Co.&nbsp;&nbsp;Sun Community News",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.854,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.866,
+      "neutral": 0.1221,
+      "risk": 0.012
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://cleantechnica.com/2026/12/31/russia-lng-eu-ban-china-methanol-renewable-ukraine-war/",
     "source_id": "cleantechnica",
     "title": "China’s E-Methanol Gain Is Russia’s LNG Loss As EU Ban Kicks In",
@@ -912,6 +944,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZUwxQXc5ak9pdmtHRzNyVGMwWUJGWUVCQW5xMTBXUllNcW5xUDhjeWJnNWczaG1iZ3k5U1FmNU5iN2p6THhBNUZBRWltYUlJZ3VjQ200RS1kQzZmRFNsRDBIemlWYUVfSVVRYlEtRklyaTQ0QkNrcUNJS1lNSWtmMldSNURjb3RjVTc4MTlaQW9OcC0yaU40aEZKR3pjOUs2djZWMXVacTlFdVhpMVRqYk9xazdEdjlvd3dOdV93?oc=5",
+    "source_id": "google_news_climate",
+    "title": "It was a bad year for climate disasters — and an even worse year for preventing them - KVIA",
+    "published_at": "2026-12-31T11:25:17+00:00",
+    "summary": "It was a bad year for climate disasters — and an even worse year for preventing them&nbsp;&nbsp;KVIA",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.9496,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0066,
+      "neutral": 0.0372,
+      "risk": 0.9562
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.mongabay.com/2026/12/climate-change-puts-migratory-animals-ecosystems-and-local-economies-at-risk/",
     "source_id": "mongabay",
     "title": "Climate change puts migratory animals, ecosystems and local economies at risk",
@@ -924,6 +972,22 @@
       "opportunity": 0.5849,
       "neutral": 0.2623,
       "risk": 0.1528
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMVBNUkg4ME9uV3RZWVh2MXQwWmVnekY5czctbkZyWXRfQWFQb3o4VXZwN3loNnEwUUlnb3NVdjVqRFdySHJuTXAzYkd3MC1xX3pldnU4MUh0ZngzZm5LYjBkZ1dab3M0NEswZHRoaTFkREN6cmRVZndzajFybFNBcEFCR1FOTk55LUtGVENQNGtLV1k2d203ZERudG1QazhMc1FheXRELUVOUW1yWlI2NHBlYXAyZmc?oc=5",
+    "source_id": "google_news_climate",
+    "title": "COMMENTARY: The year security trumped climate in the energy transition - Reuters",
+    "published_at": "2026-12-31T11:02:23+00:00",
+    "summary": "COMMENTARY: The year security trumped climate in the energy transition&nbsp;&nbsp;Reuters",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.2163,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.2524,
+      "neutral": 0.7115,
+      "risk": 0.0361
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
@@ -2160,6 +2224,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLLXhDNFFubDlwck9uVXI4eE9uMDJiUEM4NVpIaWQ5T0otVTZYVUUybk1MVXFhMXFXYzg1ejVWcC11ODVESWc3NWt1YUJSM2J2Y3hkUXFreGZRai1kaktiOEpFWEp1Y1ZGYWcxek9xQ09BbFZlZ29mWg?oc=5",
+    "source_id": "google_news_climate",
+    "title": "How climate change is complicating lending to some of the world's poorest - Phys.org",
+    "published_at": "2026-12-30T14:40:04+00:00",
+    "summary": "How climate change is complicating lending to some of the world's poorest&nbsp;&nbsp;Phys.org",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.8305,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0211,
+      "neutral": 0.1273,
+      "risk": 0.8516
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVDdwNjZlaTR3YkhucngyRTEwQUhCbVdyMjJMMG5MVkRBb19GcEJuTko2dWJ0RjB0XzdmbWhycjA1UllhQmVGYzF5Wkg4emFCNFpJMFVUM2ZNRkphbmNLYUt4VE1QU0trMUE1X3poMlNRenFHSm5NMnVobkFWSGR2ODcyaUVoME5vb2R4VGNSQ0hJWW9yTk1TNnY4UjBGakdQSEZWcUhUbw?oc=5",
     "source_id": "google_news_climate",
     "title": "Roundtable on Climate Change and Health Resilience - New Age BD",
@@ -2780,6 +2860,22 @@
       "opportunity": 0.4805,
       "neutral": 0.4999,
       "risk": 0.0196
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1FyblR5ZWhGMDhsN09IMk5lWUZzeTRJZUFpNVlZN21ZT05aS3hrN0pZN25Fa0RaemhTWHVvY0xUM0lLUjV0amNNMkViS3l6bGtwWHZmMjVDSmU3SlBMUnBYRjA0RDNLclJqVy15c1hDRjZ6bm42OW4xSjFkVnpfSXlJODFXR2ktS3ZKVdIBkgFBVV95cUxNSzllZU9DcG1uRlFWQmk4eFNReklTSkstcjNLTWE1MUdDcFdzTWxicV9kemFwSGNwZWQtbWhOVXZDOVZ4RnlEck96bGZXMllmSWpseUF6Mm4yZ1ZwbG9tSEx3aWl1ZjYwSklxUGxXMmVMeDc4V0hJMHdSeGo5N08zNW9KYnJwRHhWSUZVRWdqVGNldw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Here are the climate highs and lows of 2026 - MIT Technology Review",
+    "published_at": "2026-12-30T10:00:00+00:00",
+    "summary": "Here are the climate highs and lows of 2026&nbsp;&nbsp;MIT Technology Review",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.0211,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0504,
+      "neutral": 0.8782,
+      "risk": 0.0715
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },

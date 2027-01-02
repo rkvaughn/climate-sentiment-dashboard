@@ -1,5 +1,645 @@
 [
   {
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQemxha013RTVESVJPSzV4QlJNWklvMTFLRTN1VVNnNktJM04zQzRzeF85Q3JpMjhoUkNRSDFxcTllOEkxak9fZThkZTRXZ0d2QnZaQTFfeWZUbS0wQ1RGOWUtZTNMc25fQ3hVSXVsakZNWExwUWpHdlF1X29makdUQjU1cVhqeThYM24yczhlRVhHYXliTUhjTTFxY3hwZ2Q4WW1IM1dTWjRtUDdud0drcl9mS1JWaHo3NXh1Sm9ZTlJZY2RJUVB5WDVRTGQ4LVh5emhLRkRmeFRocEQ5NVVmYUt1QXJJb08yQUdKV2o2eVpYRld6UzNtTWdpckVSQ3Za?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Commentary: Why climate is a kitchen table issue for single mothers - Union-Bulletin",
+    "published_at": "2027-01-02T13:00:00+00:00",
+    "summary": "Commentary: Why climate is a kitchen table issue for single mothers&nbsp;&nbsp;Union-Bulletin",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.0369,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0984,
+      "neutral": 0.7663,
+      "risk": 0.1353
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVUxhX2xJdm92aFhpR0ctWWtKaFUtZmRJTzVLMU1DY3Zuek1XWERaNU96Q2Y0OVY1ZXdGcGtwaEN1b2x3b2tQLWM5VVJvU0JqVTA3N3diSVlTS0N5SGRfdjNDTDlnOE11WnZPVUlxaEJ0SDB3NUtOSm5EZE90YmJkaEVvcUEwWU5HU2J2NDBjZFlOZFctVG9kTmU1cw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Ghanaian Health Workers Report Formal and Informal Climate Adaptations - Bioengineer.org",
+    "published_at": "2027-01-02T12:46:01+00:00",
+    "summary": "Ghanaian Health Workers Report Formal and Informal Climate Adaptations&nbsp;&nbsp;Bioengineer.org",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.0802,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0892,
+      "neutral": 0.7414,
+      "risk": 0.1694
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOam9Ga285OXlERHhPTmtRaV9CQXc1bFI0VDJtemV2Uk1RTW1zZDF6STRSbGV3NGk5LVBYdHRISGM5WjZJUFNCaldIRDRqWmJnM3I5SWhDbGVMb1ZGTEhCbnhFX3hlMmJfdTdXZG5VbUZfSzN3MXlTcmdSMHJpdXd6R2RsUGpFb1hQRmJlNQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate change is a kitchen table issue for single mothers | Rhiana Gunn-Wright and Chastity Lord - Wisconsin State Journal",
+    "published_at": "2027-01-02T12:40:00+00:00",
+    "summary": "Climate change is a kitchen table issue for single mothers | Rhiana Gunn-Wright and Chastity Lord&nbsp;&nbsp;Wisconsin State Journal",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.0533,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.17,
+      "neutral": 0.6066,
+      "risk": 0.2233
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWjJQRURIaF9XNktwYTFuNGE1cmVMTUJ2T21JNXRTSjhodVlKZF9CSVNLb19IUmtneVg2alF6WkkxTWJUZmRtV2dhcVdHR0RWWk5xZWlYSGZ4cW5odVMyVGZrTDVkUEJSWHNlT3NfelNzenY3VVR0aGJwWHV6R1B1WXlkSC14QlY2X1FVRGJvTE00T0hVSUxhUDduZ1U?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Before Gavin Newsom Runs on Climate, Check the Math - Mother Jones",
+    "published_at": "2027-01-02T12:39:06+00:00",
+    "summary": "Before Gavin Newsom Runs on Climate, Check the Math&nbsp;&nbsp;Mother Jones",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.0525,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0892,
+      "neutral": 0.7692,
+      "risk": 0.1417
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnFRNkZMYUJqUkpRemszem9FZkU2SkFxTzY5NEFOaVNxOHhBQmZjTmNlT0hUMXZVNElMRDFKNTdjWUV1ckxfSmVMTUlYdHQ4cDhBS01ERVdKZ043THNCbDY5YUJWb0RCX0I4X0lMQ2c5OFctN083NldYQUVYNktjSHJyTmpKUTQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Where the New Congress Members Stand on Clean Energy - Time Magazine",
+    "published_at": "2027-01-02T12:00:07+00:00",
+    "summary": "Where the New Congress Members Stand on Clean Energy&nbsp;&nbsp;Time Magazine",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.1385,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1797,
+      "neutral": 0.7791,
+      "risk": 0.0412
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONFRMb3h0SUY3cEQyeTczcVVmSEdHaU9iVXJNWG5vX3BnQ0wzN252ZE1Za2dCcHFxM2h1UC1jbU1xUHZXdTJwaUpwVjBNZjQ4NUdxS2FuaWlILXE2dVp0ZHFoZTh3ZVdVbEVVMDVvSGtBRThxNHhFbWh5emtBN2NNckdNNHRZeHc4NlpTdGxvcnVuZW12Yk00d3NnQUpDZw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Ethiopia unveils COP32 logo featuring coffee bean as national symbol - The Climate Watch",
+    "published_at": "2027-01-02T11:51:05+00:00",
+    "summary": "Ethiopia unveils COP32 logo featuring coffee bean as national symbol&nbsp;&nbsp;The Climate Watch",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.5192,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.545,
+      "neutral": 0.4292,
+      "risk": 0.0258
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcHZ4ZmNFTGo1RE9MaUFveFFmM0FWNk5vM2xVNVNiMEFrdGtBMTlZUTVLdEZhRXcxV0lEalZvRTBUNzdoYVZuaXVYcDB1OVA5SEk0SzhncFRLTXZuLVloQ0pBSkNzaTQtZEtYM19zNkptbm43SzFOWWxMR09ZT3BPVlRqRDRwSm9hQ0RIQkZPSENOdHZHbkdwTVFEUDB0RjJ0ZGR6Z2x1RQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Cobb climate summary & weather forecast for Saturday, January 2, 2027 - Cobb Courier",
+    "published_at": "2027-01-02T11:28:21+00:00",
+    "summary": "Cobb climate summary & weather forecast for Saturday, January 2, 2027&nbsp;&nbsp;Cobb Courier",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.1033,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1938,
+      "neutral": 0.5091,
+      "risk": 0.2971
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUFVUTEFRaEZ4OGEyZnc3ci1WamY4eTZOclZUNUtOb0xab0pEd1ZWUmpDem05OTE4WlRnc3RsNnFPLXkwcnZrNmdTS2ZHd0hkcm9IQ1p3WEdEWUd0SGR1VTkwb2RBZEcxYi1VcndMWENPcVdCazl2Tzg5aktPRTM4SURJaHdpWnRqaWx3X0NWOEhreVBMTmFTRndhRTFwSVpOMG1abnlTSnM?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate Funds Approached for Antigua Coastal Restoration Funding - Shockya",
+    "published_at": "2027-01-02T11:03:45+00:00",
+    "summary": "Climate Funds Approached for Antigua Coastal Restoration Funding&nbsp;&nbsp;Shockya",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.6492,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.7036,
+      "neutral": 0.242,
+      "risk": 0.0544
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN0otbkdFR190LVdZWUk4cmpKSzR4QzFLUjJHZW5LekNENnpSbVl0ZDBZbHA2RHFFQldEWjJzc0ZUU3IwMXZQeHdTdHpkbmt1UnQ5SjhaN0JTVld4MXZrQTJ1RlJhbWgtTS1BYklYWVZUNVhqTjhybEZ2b3RBcFEtclV5cWtybVgt?oc=5",
+    "source_id": "google_news_climate",
+    "title": "AXA Climate and Orange launch telecom climate risk service - Coverager",
+    "published_at": "2027-01-02T11:02:25+00:00",
+    "summary": "AXA Climate and Orange launch telecom climate risk service&nbsp;&nbsp;Coverager",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.6714,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0301,
+      "neutral": 0.2684,
+      "risk": 0.7015
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZnBtVXZEZDY0Ynp6ODUtc0s0RkJuWElCYzJKaWk3NnU4VEFVSXpNNk9JbFZxWVJOenB3NjdjQk13S3N3N0k4XzREQzFPY2ZnS2JZcFR1a0h0aHhWU0JwdjNKYTdNSXZreGJTZG1rZjg1ZVkwSmxoS3VBM1hBUHhZemV6RWJnUTk1d0NMU2tlbmdvQjJuQVV5NXVOUVBuMzRNcmNWV1VPMGZ1RElTaXI4?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate change left its mark on 19 of 24 extreme weather events studied in 2026 - The Watchers - Watching the world evolve and transform",
+    "published_at": "2027-01-02T10:47:00+00:00",
+    "summary": "Climate change left its mark on 19 of 24 extreme weather events studied in 2026&nbsp;&nbsp;The Watchers - Watching the world evolve and transform",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.6472,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0202,
+      "neutral": 0.3124,
+      "risk": 0.6674
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQREhZRkJ4NWFpY2dCTGI5NXJXaU1LMndwWTk2ZnBxUnRwYnBkVm1FMmhURXE2X25jaGxodktxTGFiUl9uYXFiRV9KRHB3RGFYcFM2Z1VLYWc1bmkxb3N0aTJ3TVJqZVI5NGx2V1NGUWIxdER4ZzcxMmtuZVNWYzJ3UVJVbzQ5NUlkN2Z4QWxSMmUwdS1XaVBFSHF0elFqT0xsVktHMndRZkxlUzVzeTNjeUdDNzNoQXZ2US1RRWs1QUZ5VG5zaHo0U3RlRVpLS0V4Wld2Z202SQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Curiosity on Tap: Climate Change and National Security, with Josh Busby — Jan 10, 2027 - Community Impact",
+    "published_at": "2027-01-02T10:25:26+00:00",
+    "summary": "Curiosity on Tap: Climate Change and National Security, with Josh Busby — Jan 10, 2027&nbsp;&nbsp;Community Impact",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.4149,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.4526,
+      "neutral": 0.5097,
+      "risk": 0.0377
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNc1NTYk9OSS1NNVFaZWpoeGpwbURfMjItZXdjREFnWjhtUzJSclB0U2FHUi1vY3UtMVdSZHQ2Mi0zcnNSZExkclI5cjkzTlJjbGdBRldwVndHVlEtZDUtUzZXRTFLNy1tLVJicEpSb2tkcUVOWkpQRHZvSjJkNjAxVkxhZEdWaElBQkw0YlVBNTJpSnBOOVh1R2hkbGJ2a19xWHdBN1JXamdjZUVLU0dFYlp6LWpBLW1MUS1zbFN3ZVpLMTlPdll4SHBEY1JUSlZTNEpUMVlRLUNFdWtMOHB5MFpZNlg0c3UwaUFlcl83SjNINWhSNzJXMDV4RXBZTnJMLUpF?oc=5",
+    "source_id": "google_news_climate",
+    "title": "A sometimes savage climate: Photographers capture weather events, and wonders, of 2026 - Eagle-Tribune",
+    "published_at": "2027-01-02T10:00:00+00:00",
+    "summary": "A sometimes savage climate: Photographers capture weather events, and wonders, of 2026&nbsp;&nbsp;Eagle-Tribune",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.1948,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3117,
+      "neutral": 0.5714,
+      "risk": 0.1169
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BOHFGdTA1elpYZzhxV1pVS3Q4cWNPU3htNk55VWhjUm80RzZjOGpKM0dNQklWRWNuSkhDOHlSYzh6WFRYMzNMcEJ3MHlTTmJ0SEtqRVBTQ2UwcHlfVjR2SU9MVXNpS0dIS202RjJzdkhBZGVQSUNXYmF3?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Can Plant-Based Meat Make a Comeback? - Inside Climate News",
+    "published_at": "2027-01-02T10:00:00+00:00",
+    "summary": "Can Plant-Based Meat Make a Comeback?&nbsp;&nbsp;Inside Climate News",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.3236,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.4188,
+      "neutral": 0.486,
+      "risk": 0.0952
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://insideclimatenews.org/news/02012027/plant-based-meat-comeback/",
+    "source_id": "inside_climate_news",
+    "title": "Can Plant-Based Meat Make a Comeback?",
+    "published_at": "2027-01-02T10:00:00+00:00",
+    "summary": "When the plant-based meat company Beyond Meat first went public in 2019, investors went bonkers, sending shares of the start-up soaring.&#160; But within a few years, it all toppled, in part because of high costs and slumping consumer demand. The stock crashed. The company restructured this year, dropping “meat” from its name.&#160; The company’s fortunes [&#8230;]",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.8645,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.8913,
+      "neutral": 0.0819,
+      "risk": 0.0268
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSld4Z24wWmdxVmhfUzdSU2dSalVRdW1ZRHhjVHVfRUhmR1VMeDlsQWJPcUtNREN6cDc4SFdGX1NycFhYc01KeVhhMEhwYUJGVk9odjZGMzZMdHY4ZUNucHp2SzZMdHo4d1NlVU1CM2pDcTFTd3k4UXBvekVrcm8tRThUY1I0VG9rZUh5dk9zZ2pjSUtpNUtkemVPNVIzR2UxeTJFcEV0RzgwdzNLQlFVRzFR?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Trump tops UK’s five climate voices of 2026 despite his opposition to climate action - The Climate Watch",
+    "published_at": "2027-01-02T09:27:20+00:00",
+    "summary": "Trump tops UK’s five climate voices of 2026 despite his opposition to climate action&nbsp;&nbsp;The Climate Watch",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.0077,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0794,
+      "neutral": 0.8335,
+      "risk": 0.0871
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNazJwSlc2RXVzbGtQaXlvWG51Q0pzeTZFeHRCN3FGN3pfZk5TS0hueGRSVkk5OXZIaU1aNUUydTdESlhyeFNRNVRsOGpjQm9NblFMSVl1ZmJLejZVSVFaSXFZNHZ4cEVST08taGdrZ1doRWRFS21lUzBXbzZzNXF0bUh2NDNiVHJvQWY0LUxDbDJDQVBQYm9CTmNBdEM?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Nepal climate expert Manjeet Dhakal named among 2026 climate voices - The Climate Watch",
+    "published_at": "2027-01-02T09:07:08+00:00",
+    "summary": "Nepal climate expert Manjeet Dhakal named among 2026 climate voices&nbsp;&nbsp;The Climate Watch",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.0947,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1745,
+      "neutral": 0.7457,
+      "risk": 0.0798
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRnJkcVJkWExmaGdRUUJHLVV0Q0NWMVVmVkJyRjFaSnVGeXhUcG1QTlJ2c2ZIc0prNGNSYVk5WHB5ZklUOFVFMTQySkRXZ0l3UVRqcW9HZ0d3VS1RbURtNDlCYkNrbGtmUVFJaEJ6NG5qNnFkaEtzUEtxTlJxZlB6bjZsOA?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Why COP31 may not have been a big disaster - Channel 4 News | Substack",
+    "published_at": "2027-01-02T08:00:55+00:00",
+    "summary": "Why COP31 may not have been a big disaster&nbsp;&nbsp;Channel 4 News | Substack",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.6444,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0372,
+      "neutral": 0.2812,
+      "risk": 0.6816
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+    "source_id": "guardian_environment",
+    "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+    "published_at": "2027-01-02T08:00:45+00:00",
+    "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisisA global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned.If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable com",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.2993,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.1933,
+      "neutral": 0.3141,
+      "risk": 0.4926
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ3gwN21Zb1o5VXNzM0g5X0YxRVdxcjA3ZFhmS2RzTTEtTlFPZHhlekJ5eGJhWEVnQzZWQWRuRThzUHJCYV9JLUhjWHF0TmhObDFzSXBIOS04UGtKN3FFckhaS0htTExnNWFxVlY5NW9YcERWOVd6dk90TXpmaFNwdVZmMFM3c0piN0xORW9hQ05yNHRLOEdMSlJ1eG5VNzJpN0l1eWhlekp5TVlRckloa3E2dk85dkJKSDY3cmFuVzNPbC05TXRF?oc=5",
+    "source_id": "google_news_climate",
+    "title": "The ocean breathes out dozens of unexpected gases that help shape our climate - Earth.com",
+    "published_at": "2027-01-02T06:37:26+00:00",
+    "summary": "The ocean breathes out dozens of unexpected gases that help shape our climate&nbsp;&nbsp;Earth.com",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.4301,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.4684,
+      "neutral": 0.4933,
+      "risk": 0.0383
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQ1BuejZUQjN4eXZielA5WUJsMjBpcnhkb05zaFNNendQdF9SZTFkQVQxSTU3bjhKdXAtXzRrVUpFOTduS1FNUUJBZ3ZSdmtKRVFsd1h3NzV2M2NaZ1gxZXNXMl9Vazc3UGFINDdESktnT05VRzJkUHFUNGhwMEZHLWN6S2VsRjFKOHQtLTQ1SmxlNkhVaVFxOQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Infographic of: Pricing of Climate Risk Insurance: Regulation and Cross-Subsidies - Buttondown",
+    "published_at": "2027-01-02T05:25:20+00:00",
+    "summary": "Infographic of: Pricing of Climate Risk Insurance: Regulation and Cross-Subsidies&nbsp;&nbsp;Buttondown",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.8125,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0282,
+      "neutral": 0.1311,
+      "risk": 0.8407
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLUdJb0lmWEpzcXo0N19kLUFleHNfS2lhTkQ3NmVjclgxbHh2dHRMRTloa3hEU2xTWmJOSG1xMWRGbW50ZGliek9Zc0FsZzlWVkh0WEhrVlhjMzRkSS1OVHZJQ0g0RXZLbTBjQnZ6OTlnaHRoWllUdFZQWXZWREkwc1BFc041MFg1VEthWldKMEt6eXYwUi1vVDZMQnFDVFlYVGFnbTFBN2FBUjIyUEV0Rkl1UDJNSXlidXNxbVQ1OA?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Daily Low Temperature in Houston January 2 2027 - Robinhood",
+    "published_at": "2027-01-02T05:03:09+00:00",
+    "summary": "Daily Low Temperature in Houston January 2 2027&nbsp;&nbsp;Robinhood",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.1646,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3635,
+      "neutral": 0.4376,
+      "risk": 0.1989
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaXFjUXo5bzdaX3FpNzJaZy0zbHVBS2I3NEVWZFNjYUZ6WE8xN1hkakNvSXJwTVZwVllGWHo3UEpxazRzZDRuZ3ctSFZNZE8yTXdjNWpveV9pRG15YVdxTm52R045RjRJdDM3VnlLNXVVd2E3cll1XzZpa1JSVjM4aFNINDZhTXVPbm9NaEl3WmwtbDNBS2c5WjVxOEhscnhfMEw5TERkOVJOejFM?oc=5",
+    "source_id": "google_news_climate",
+    "title": "January 2, 2027: Las Vegas Temperature at 12 AM CT Climate Prediction Market - Robinhood",
+    "published_at": "2027-01-02T05:03:09+00:00",
+    "summary": "January 2, 2027: Las Vegas Temperature at 12 AM CT Climate Prediction Market&nbsp;&nbsp;Robinhood",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.2093,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3565,
+      "neutral": 0.4964,
+      "risk": 0.1472
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2027/01/01/top-selling-electric-vehicles-in-the-world-record-month-26-bev-share-in-november/",
+    "source_id": "cleantechnica",
+    "title": "Top Selling Electric Vehicles in the World — Record Month, 26% BEV Share in November!",
+    "published_at": "2027-01-02T04:58:50+00:00",
+    "summary": "BEVs are ramping up, while PHEVs slowly walk down to extinction. Plugin vehicle registrations were up 13% year over year (YoY) globally in November, ending the month at around 2.25 million units. That beat the all-time record set in December 2025 (2.17 million). Once again, BEVs (+25% YoY) and PHEVs   ... [continued]\nThe post Top Selling Electric Vehicles in the World — Record Month, 26% BEV Share in November! appeared first on CleanTechnica.",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.9182,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.9255,
+      "neutral": 0.0672,
+      "risk": 0.0073
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2027/01/01/chinese-automakers-have-already-reshaped-philippine-auto-market/",
+    "source_id": "cleantechnica",
+    "title": "Chinese Automakers Have Already Reshaped Philippine Auto Market",
+    "published_at": "2027-01-02T04:01:34+00:00",
+    "summary": "Rules in the Philippines encourage zero-tariff imports rather than local assembly, for now WHILE Chinese automakers have built nearly 1 million units of annual vehicle manufacturing capacity across Thailand and Indonesia, their expansion in the Philippines relies almost entirely on finished-vehicle imports under the country&#8217;s zero-tariff regime. Under Executive Order   ... [continued]\nThe post Chinese Automakers Have Already Reshaped Philippine Auto Market appeared first on CleanTechnica.",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.3403,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3525,
+      "neutral": 0.6353,
+      "risk": 0.0122
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSmN1ckZ3ZXhEdWxRVDNHR29yQV94ZDBkOXNSMWlhT2F3MVBDR2lHcXJFMUJCUlh3cnlZOElxWjFPdkNXSk1LcGc2YnZrLWgybTZrdXVWOGE1U1l2aWxjbThvaG1mUzl2bWVHNDdQR0VOQi1QbFh0WjRoaXF4amVPZWVQMWdDQXp5WFVRQnBtWUR0dUxYQTVlNg?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Young people urged to lead climate action at Bangladesh dialogue - The Climate Watch",
+    "published_at": "2027-01-02T04:00:00+00:00",
+    "summary": "Young people urged to lead climate action at Bangladesh dialogue&nbsp;&nbsp;The Climate Watch",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.2039,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.2709,
+      "neutral": 0.6621,
+      "risk": 0.067
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/",
+    "source_id": "cleantechnica",
+    "title": "Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars",
+    "published_at": "2027-01-02T02:58:26+00:00",
+    "summary": "t's not an EV, but that doesn't mean it will never be an EV: Toyota will launch the new KEI-01 tiny utility truck in the US in 2027 under its new \"Scion by Toyota\" innovation-centered brand.\nThe post Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars appeared first on CleanTechnica.",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.8717,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.8843,
+      "neutral": 0.1031,
+      "risk": 0.0126
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQlZ3bHlQSW5KU3JNNFpZRDY0aUFkbGE1eDhEbVdwQmVyM3RwMkVnWmFRTUppaW5uV1BWMTFJWEZOVzU5Q3cxdFpHMWNLUkpSbnJPazFySXNYend3OEdUNmdKSDR1OUNoTmxabDRSWEVUWEZTeHBtZUNMdXlZTGtRekJJd1RQSW5JaW9neTBjbm0tbUxKZEg3eTVwemhFaVZlRnREVUpCQTdtNVNac0hhaA?oc=5",
+    "source_id": "google_news_climate",
+    "title": "January 1, 2027: San Francisco Temperature at 9 PM CT Climate Prediction Market - Robinhood",
+    "published_at": "2027-01-02T02:08:41+00:00",
+    "summary": "January 1, 2027: San Francisco Temperature at 9 PM CT Climate Prediction Market&nbsp;&nbsp;Robinhood",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.2238,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3596,
+      "neutral": 0.5046,
+      "risk": 0.1358
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjZXcjRBd2tDMTFINWdLXzd4aVBSTjhtZjdDQVhUVTJUV3ItdU9ieTgzcDMtRjhxVDBkdDNFaHFNeko3TXNvaUx3NVIzN2JrbXo2U3V4VWxlbmJhdHo1REJvY0I0V05vajFYUjU4NWliVENzQkpVYjAyajFILV92OEVJTG9TSFdBaFg4WkRQM192WXpqSjI3YVFsTTExcmZ3eEIxWU9rVk1NazB6RVBGZ1BkT0VUQ2s?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Sterling Wilder handed gavel as Lynchburg’s mayor amid new political climate - Cardinal News",
+    "published_at": "2027-01-02T00:33:44+00:00",
+    "summary": "Sterling Wilder handed gavel as Lynchburg’s mayor amid new political climate&nbsp;&nbsp;Cardinal News",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.2044,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.341,
+      "neutral": 0.5223,
+      "risk": 0.1366
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT0IxLWp6ZTFONVVwdHlYM0k2WWlGN25ockR6YjVQeGNhN0xJX2plT1gyaFprM0ktc1lSRVUwNmhBM2s5RHFpcjAzVFppQVhlUE43Ykdxa1huOW9WYUNGT2xuUWk2Xzd6NUZCVHpJWURVUVc4cGs4dWNma2ZJYnJIQi1CN0JrZDQtNTNMd0RucUhOVWxSRTBzc2ZVdVI?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Santa Clarita Student Climate Advocate Nominated for 2027 Nobel Peace Prize - SCVNews.com",
+    "published_at": "2027-01-02T00:33:20+00:00",
+    "summary": "Santa Clarita Student Climate Advocate Nominated for 2027 Nobel Peace Prize&nbsp;&nbsp;SCVNews.com",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.4642,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.5121,
+      "neutral": 0.44,
+      "risk": 0.0479
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wckZyQ2J3RGh4MENLcHMxMWlES3VIc1paODBQZWpINEpaNU1QN0RfNHEzTmE0UHBvaEdyYWxyc0ZITTIwMENzYVNLN1BVUTFWZjlfOURCa0x3WjFvU1NReU5TaEhleHJmUkFpbVpOY1YwRVBxX2IxN0F2Sm1qY2s?oc=5",
+    "source_id": "google_news_climate",
+    "title": "After COP31, What Is Climate Cooperation Worth? - International Policy Digest",
+    "published_at": "2027-01-01T23:44:12+00:00",
+    "summary": "After COP31, What Is Climate Cooperation Worth?&nbsp;&nbsp;International Policy Digest",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.1478,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.2211,
+      "neutral": 0.7056,
+      "risk": 0.0733
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVzJ1em5JSDRrZVFxZEtpTFJlenFwRHVmRFlTM2N5T2FWVE9CWWFkTW1VbXBMQUlkakt5MTlHRFJPWUtKaVJTQ0s0Z1U0YmtySDNRM0NMbTVmWkNOQTZfWFVCYWNMTEszMDdmS2FjazI2NkRUWXlxcV9lbHJzYnloMWkwM0pvNk9OVzJ6MnBWZGFNVFdFa3NHYVZ3clpWVWl3ZVA1VnhEQ09RVS1aTUE?oc=5",
+    "source_id": "google_news_climate",
+    "title": "January 1, 2027: Los Angeles Temperature at 6 PM CT Climate Prediction Market - Robinhood",
+    "published_at": "2027-01-01T23:14:06+00:00",
+    "summary": "January 1, 2027: Los Angeles Temperature at 6 PM CT Climate Prediction Market&nbsp;&nbsp;Robinhood",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.1921,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3423,
+      "neutral": 0.5075,
+      "risk": 0.1502
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNOFF2djljNE5ZdWdZQTJsdFJ1YVdyMFp1SnNZREFxa0VoOENVV19QRnBpeGt6N1c3UFRsSVVMbEVTMm9EWnhJZkM5OHQ3NzdBaGVyQXlkN19MOUkwQURBc0pBamZocm41Um1HenNJbHhSaWVHZ2ZHUGp0elI0YzRPZ243dlJkQQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Five ways climate tech will grow in 2027 - Fast Company",
+    "published_at": "2027-01-01T23:10:10+00:00",
+    "summary": "Five ways climate tech will grow in 2027&nbsp;&nbsp;Fast Company",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.8614,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.8732,
+      "neutral": 0.115,
+      "risk": 0.0118
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORFlTWE05RDZoTzRYZnVLb2h6YnQxU3NZOUdkOEltX3hYdF9mZzZoM1RBTTNESUlmRU4zdjlIRG5mTzJad3pRQndTRWx6UkR5UUdwdi1RNmVpcW1HRl9MdWdWT0c4RjlYdkZWUGJkVXJBMmhZM3prQW81aHZNVzdzWUNRSnBtd3YySk9aTW9vTEREXzlTU3RLOUgtNDFPWS1DcUZzM0ppcWJMQURQWFk2cjJReTN4UFU1cmg0TGo4N1hzUQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "123126_battery_1600 - Yale Climate Connections",
+    "published_at": "2027-01-01T23:05:32+00:00",
+    "summary": "123126_battery_1600&nbsp;&nbsp;Yale Climate Connections",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.3802,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.4802,
+      "neutral": 0.4198,
+      "risk": 0.1
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/",
+    "source_id": "cleantechnica",
+    "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
+    "published_at": "2027-01-01T21:30:18+00:00",
+    "summary": "XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&#38;P Global Energy, Kehua Tech ranks No. 1 in global PCS (&#62;750 kW) shipments among Chinese brands and No. 2 globally. This recognition highlights its strong position in utility-scale energy storage, backed by decades of power   ... [continued]\nThe post Kehua Tech Ranks No. 1 in Global PCS (&gt;750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage appeared firs",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.8982,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.906,
+      "neutral": 0.0862,
+      "risk": 0.0078
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMDNvQzZBWTI5emRYWDF5WEYzM2NLb0hUUE1YZ0VXMWp5ZFB0OXk2RXotNzFmZ19RX01sNzlrTWNhek9TOEk4TEVKb3Zjc1NkY1FUM2VYY0pmTlIzYUM1MWgxX3FXSFdjaGpjRzJLZXp4MTBVYkM4Y2V2dFJQOU9ESXpvdFppSzUxekVXNUhBUlcyTkE2N2hra21pOA?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Earl Zimmerman | First Climate and Energy News Roundup of 2027 - Augusta Free Press",
+    "published_at": "2027-01-01T21:23:56+00:00",
+    "summary": "Earl Zimmerman | First Climate and Energy News Roundup of 2027&nbsp;&nbsp;Augusta Free Press",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.2133,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.3548,
+      "neutral": 0.5037,
+      "risk": 0.1415
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNi1Ra21BeURMX3M2NzFqTlg0RGpzTE5YQ3VEY1paU1pVemVrS0xGU1NQZEZFTU5ZNUJFSk1YTnZ0WXpnSzl2NDlDc3FlVzg3bldUSko0dU40dlFTUDBpemJ3ODNyWENBekZGa3R4Vjc1S1E1b0s4Q2FrWWdvTHRXcDVNemxJVkxEOS1YRkNsUDVpVURPLTdnWUFOclZjVHRrTjFrOGRKLThCYlJheUtuMzFSZ3RTamw5Z1E0OEhVaEtaWUxyX0JIc3ZNVEZzQQ?oc=5",
+    "source_id": "google_news_climate",
+    "title": "MINNEAPOLIMEDIA NEWS | Federal Court Dismisses Justice Department Challenge to Minnesota's Landmark Climate Deception Lawsuit - MinneapoliMedia",
+    "published_at": "2027-01-01T18:57:05+00:00",
+    "summary": "MINNEAPOLIMEDIA NEWS | Federal Court Dismisses Justice Department Challenge to Minnesota's Landmark Climate Deception Lawsuit&nbsp;&nbsp;MinneapoliMedia",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.1872,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.1492,
+      "neutral": 0.5143,
+      "risk": 0.3364
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOXc3UFROUWhaWV9ZX2lmUk5aTEFuVE1wdW14elJ4U3VxS1VFWUF0R05veTVlVnREQzVtUVYwYU9YYk1PeHQ2TTNzUHM5Q25mSkpXdndsUU1hbGU0ajFVTHV6cmQ5RXNBUGJpRkNNMUgyaEpOUEJBcURvN0U5NURiTWk0U3hrQmJpMURDTnJsVlRabER4YUZiZGs3T0lyWlhCUmVoOThwUWpyTzF4emJjc3R4RXZIbmhYUU1ad2pYV2tIS29wNkx2bXl5WHFYdw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "For 1.6 Million Years, China's Qinling Mountains May Have Offered Ancient Humans Climate Refuge - Discover Magazine",
+    "published_at": "2027-01-01T18:04:51+00:00",
+    "summary": "For 1.6 Million Years, China's Qinling Mountains May Have Offered Ancient Humans Climate Refuge&nbsp;&nbsp;Discover Magazine",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.4009,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.5323,
+      "neutral": 0.3363,
+      "risk": 0.1314
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://cleantechnica.com/2027/01/01/electric-aircraft-solar-powered-us-army-navy-airforce-marines-drones-votl/",
+    "source_id": "cleantechnica",
+    "title": "US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft",
+    "published_at": "2027-01-01T17:38:24+00:00",
+    "summary": "The US Army is taking another step on its journey into all-electric solar powered un-crewed aircraft, with the Air Force, Navy, and Marine Corps also on board with zero emission flight.\nThe post US DoD Banks On Un-Crewed Fully Solar Powered Electric Aircraft appeared first on CleanTechnica.",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": 0.9243,
+    "sentiment_label": "opportunity",
+    "probabilities": {
+      "opportunity": 0.9313,
+      "neutral": 0.0617,
+      "risk": 0.007
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQajNicXZwWE5Hcnpfb3pJOUxyMXo1S0Q0SG1xdWhTWG9Fb0FjNkF1TzViSEFLVWtxRHYtcWdmS3A4MzlzeEVhMFlWTWwtSXNIdnFvM0w1MkxUdk9Lb3lzQWV4VEU4UFl1YlhIbEhMSThsU01MYlhmS1d2NGd6VHNMekp3aWwxVWh5bk1JZnNmVHF3RzMxX0dHaW45Zw?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Climate disasters in 2026 expose mounting stress across the planet - The Climate Watch",
+    "published_at": "2027-01-01T17:23:37+00:00",
+    "summary": "Climate disasters in 2026 expose mounting stress across the planet&nbsp;&nbsp;The Climate Watch",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.9707,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0044,
+      "neutral": 0.0204,
+      "risk": 0.9751
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQnQ3LW96WDl5OHVqb3VjQXh3V0xkWVg1eS03SUUzRko0em5scVNnRzdQeXFFaGw0QXZqSlJPTUxxLW5IY0hNR1NhaXBFTktRTW1EX01FWkptYm04amQxdnJDbXRGZnhoTi0yaVFXMWJPR1FYOE03ZUV2djhRNnBWNGNmc3JYR1YydGx5R3RiSXd6Sk40R3lFZndQWU9McnhPSFNuX2Z3?oc=5",
+    "source_id": "google_news_climate",
+    "title": "Trump says climate change is a hoax. His administration is trying to shape a climate measure. - Politico",
+    "published_at": "2027-01-01T17:00:00+00:00",
+    "summary": "Trump says climate change is a hoax. His administration is trying to shape a climate measure.&nbsp;&nbsp;Politico",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.0461,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0705,
+      "neutral": 0.8128,
+      "risk": 0.1166
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdmJBZVdYeko2eHlmMEdzX0dwcG9PdWdQYXZ5MjdpbHJpazhsSHdyUC01WnUyNGFlekd6cVNPdXB6UXVudDA2bDZSdzdUSk9zOFVuWXFMdVpHODdoVnkwYU9RNEZkeW5WR29reXlaMnVvSmRDbjl3ZkI3UDFtbm1pNUNfRW1qbjk1OG4xTTZGaW93WDZhWnlFM2lhWHB5QVdud01BVGhYdThkTmR3TkZB?oc=5",
     "source_id": "google_news_climate",
     "title": "Could we fix the climate crisis by 2050? This is what it would take - The Guardian",
@@ -144,6 +784,22 @@
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
   {
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4wRUY3N21GcDZhQnBRaXA0Q2VLUXlIYjB0aDZGNHE5YnhQMDdzaEhidTBZYWZkd1BuWm8yTGlnUTQyU00wNk5MeTEtd3ZvVXowVktPZmNBNHFZcWY4bm1sM28tbldsUi1MUWh0a3FmY1ltVkNmalE?oc=5",
+    "source_id": "google_news_climate",
+    "title": "December and 2026 Climate Summary and Outlooks for January and January through March - National Weather Service (.gov)",
+    "published_at": "2027-01-01T12:38:15+00:00",
+    "summary": "December and 2026 Climate Summary and Outlooks for January and January through March&nbsp;&nbsp;National Weather Service (.gov)",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.0694,
+    "sentiment_label": "neutral",
+    "probabilities": {
+      "opportunity": 0.0865,
+      "neutral": 0.7576,
+      "risk": 0.1559
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
     "url": "https://cleantechnica.com/2027/01/01/china-pushes-local-car-sales-with-revival-of-ev-purchase-rebates/",
     "source_id": "cleantechnica",
     "title": "China Pushes Local Car Sales with Revival of EV Purchase Rebates",
@@ -172,6 +828,22 @@
       "opportunity": 0.0276,
       "neutral": 0.1383,
       "risk": 0.8341
+    },
+    "model": "climatebert/distilroberta-base-climate-sentiment"
+  },
+  {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pNW1rbVRCU1VBZWdjUVd3UjhFOVpYS1dpbkV6eHJYWUFxUmN5dHFsYTR3SGExWi1FOGh2RXA5NUdPUG5vcTM1dllLWkFDX2dZM0xuWFB0NC1ZZkJZajhGbjZBWHdVVk0xVWhMa296ODdKQmxpdWpv0gF3QVVfeXFMTXIzalBONzN4aE1ENjZVMjQ0akpaTEsyMGNIS0VXUjZHMWRReXBLWmtNMmRZcjRTWkJOQzBWRUUxQWR6aDBhM1Z5OEdjc0s1RzEzSGMxWVhiYjRJeHAwc1Y1ZzRfdkVocjM4dzBuMFRGNUVaMy1VdE0?oc=5",
+    "source_id": "google_news_climate",
+    "title": "The year in climate change: Storms, a drought and record-high temperatures - Raleigh News & Observer",
+    "published_at": "2027-01-01T12:30:00+00:00",
+    "summary": "The year in climate change: Storms, a drought and record-high temperatures&nbsp;&nbsp;Raleigh News & Observer",
+    "fetched_at": "2027-01-02T15:07:47.889174+00:00",
+    "sentiment_score": -0.7813,
+    "sentiment_label": "risk",
+    "probabilities": {
+      "opportunity": 0.0347,
+      "neutral": 0.1493,
+      "risk": 0.816
     },
     "model": "climatebert/distilroberta-base-climate-sentiment"
   },
